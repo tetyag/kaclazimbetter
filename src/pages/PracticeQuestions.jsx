@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react';
 import chestQuestions from '../data/chest-medicine.json';
 import cardioQuestions from '../data/cardiology.json';
+import pharmaQuestions from '../data/pharmacology.json';
 import './PracticeQuestions.css';
 
 // Add future courses to their committee here; keep stable IDs for saved progress.
 const curriculum = Array.from({ length: 6 }, (_, i) => ({
   number: i + 1,
-  courses: i === 1 ? [{ id: 'chest-medicine', name: 'Chest Medicine', questions: chestQuestions }, { id: 'cardiology', name: 'Cardiology', questions: cardioQuestions }] : [],
+  courses: i === 1 ? [{ id: 'chest-medicine', name: 'Chest Medicine', questions: chestQuestions }, { id: 'cardiology', name: 'Cardiology', questions: cardioQuestions }, { id: 'pharmacology', name: 'Pharmacology', questions: pharmaQuestions }] : [],
 }));
 const progressKey = courseId => `kaclazim:practice:term3:committee2:${courseId}:v2`;
 function readProgress(questions, storageKey) {

@@ -1,0 +1,3002 @@
+[
+  {
+    "id": 1,
+    "q": "A drug suppresses renin secretion directly from its principal renal source. Which cells are the relevant target?",
+    "options": [
+      "Juxtaglomerular cells of the afferent arteriole",
+      "Macula densa epithelial cells",
+      "Efferent arteriolar endothelial cells",
+      "Glomerular podocytes",
+      "Collecting-duct principal cells"
+    ],
+    "answer": 0,
+    "explanation": "Renini afferent arteriyol duvarındaki jukstaglomerüler hücreler sentezler ve salgılar. Makula densa salınımı düzenler; reninin başlıca kaynağı değildir.",
+    "file": "1Pharmacology of RAS.pdf",
+    "page": 10
+  },
+  {
+    "id": 2,
+    "q": "A patient receives a beta blocker and plasma renin activity falls. Which receptor blockade most directly accounts for this effect?",
+    "options": [
+      "Alpha1 receptors on adrenal cortical cells",
+      "AT2 receptors on collecting-duct cells",
+      "Beta2 receptors on macula densa cells",
+      "M3 receptors on afferent arteriolar muscle",
+      "Beta1 receptors on juxtaglomerular cells"
+    ],
+    "answer": 4,
+    "explanation": "Jukstaglomerüler hücrelerde beta1 uyarısı renin salınımını artırır. Beta1 blokajı bu kolu baskılar; aldosteron salgısı üzerindeki etki daha aşağı basamaktadır.",
+    "file": "1Pharmacology of RAS.pdf",
+    "page": 14
+  },
+  {
+    "id": 3,
+    "q": "Angiotensin II is applied directly to juxtaglomerular cells while renal perfusion pressure is held constant. Renin secretion decreases. Which feedback mechanism is demonstrated?",
+    "options": [
+      "Aldosterone-mediated potassium feedback",
+      "AT2-mediated stimulation of angiotensinogen synthesis",
+      "Macula densa-independent beta1 activation",
+      "AT1-mediated short-loop feedback",
+      "Baroreceptor-mediated long-loop feedback"
+    ],
+    "answer": 3,
+    "explanation": "Perfüzyon basıncı değişmeden Ang II'nin JG hücrelerindeki AT1 üzerinden renini azaltması kısa döngü geri bildirimidir. Basınç artışının etkisi uzun döngüye girer.",
+    "file": "1Pharmacology of RAS.pdf",
+    "page": 15
+  },
+  {
+    "id": 4,
+    "q": "An inhibitor prevents endothelial conversion of angiotensin I to angiotensin II. Which enzyme is inhibited?",
+    "options": [
+      "Catechol-O-methyltransferase",
+      "Aldosterone synthase",
+      "Renin",
+      "Angiotensin-converting enzyme",
+      "Neprilysin"
+    ],
+    "answer": 3,
+    "explanation": "ACE endotel yüzeyinde Ang I'i Ang II'ye dönüştürür. Renin ise daha önceki basamakta anjiyotensinojeni Ang I'e çevirir.",
+    "file": "1Pharmacology of RAS.pdf",
+    "page": 17
+  },
+  {
+    "id": 5,
+    "q": "An ACE inhibitor reduces albuminuria partly by changing glomerular arteriolar tone. Which change is most relevant?",
+    "options": [
+      "Efferent arteriolar constriction with increased filtration pressure",
+      "Afferent arteriolar constriction with increased intraglomerular pressure",
+      "Equal constriction of both arterioles without pressure change",
+      "Afferent arteriolar dilation with increased filtration pressure",
+      "Efferent arteriolar dilation with reduced intraglomerular pressure"
+    ],
+    "answer": 4,
+    "explanation": "Efferent dilatasyon glomerül içi basıncı azaltır ve albuminüriyi düşürmeye katkı sağlar. Efferent konstriksiyon bunun tersine basıncı korur veya yükseltir.",
+    "file": "1Pharmacology of RAS.pdf",
+    "page": 24
+  },
+  {
+    "id": 6,
+    "q": "Losartan prevents most pressor effects of angiotensin II while leaving a second angiotensin receptor subtype relatively unblocked. Which receptor is selectively antagonized?",
+    "options": [
+      "Alpha1",
+      "Beta1",
+      "V1a",
+      "AT1",
+      "AT2"
+    ],
+    "answer": 3,
+    "explanation": "ARB'ler AT1'e çok daha yüksek seçicilik gösterir. Ang II'nin bilinen vazokonstriktör ve aldosteronla ilişkili etkilerinin çoğu AT1 üzerinden gerçekleşir.",
+    "file": "1Pharmacology of RAS.pdf",
+    "page": 26
+  },
+  {
+    "id": 7,
+    "q": "A drug lowers both angiotensin I and angiotensin II by inhibiting the first enzymatic step of the cascade. Which drug fits?",
+    "options": [
+      "Losartan",
+      "Enalapril",
+      "Sacubitril",
+      "Spironolactone",
+      "Aliskiren"
+    ],
+    "answer": 4,
+    "explanation": "Aliskiren doğrudan renin inhibitörüdür ve Ang I oluşumunu azaltır. ACE inhibitörü daha sonraki Ang I→Ang II basamağını, losartan ise reseptörü hedefler.",
+    "file": "1Pharmacology of RAS.pdf",
+    "page": 28
+  },
+  {
+    "id": 8,
+    "q": "Renal hypoperfusion activates the RAAS. Which paired response most directly restores pressure through both resistance and volume mechanisms?",
+    "options": [
+      "Angiotensin II vasodilation and aldosterone-mediated sodium loss",
+      "Angiotensin II vasoconstriction and aldosterone-mediated sodium loss",
+      "AT2 blockade and inhibition of renin secretion",
+      "Angiotensin II vasoconstriction and aldosterone-mediated sodium retention",
+      "Angiotensin II vasodilation and suppression of aldosterone"
+    ],
+    "answer": 3,
+    "explanation": "Ang II damar direncini artırırken aldosteron sodyum ve su tutulmasını artırır. Böylece direnç ve hacim aynı yönde basıncı yükseltir.",
+    "file": "1Pharmacology of RAS.pdf",
+    "page": 5
+  },
+  {
+    "id": 9,
+    "q": "A patient taking quinidine develops hypokalemia after an antihypertensive is added. Which new drug most plausibly amplifies the risk of torsades through potassium loss?",
+    "options": [
+      "Hydrochlorothiazide",
+      "Spironolactone",
+      "Losartan",
+      "Lisinopril",
+      "Amiloride"
+    ],
+    "answer": 0,
+    "explanation": "Tiyazidler hipokalemi yapabilir; bu, kinidin gibi QT uzatan ilaçların proaritmik riskini artırır. Diğer seçenekler potasyumu koruma veya yükseltme eğilimindedir.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 12
+  },
+  {
+    "id": 10,
+    "q": "A patient with ischemic heart disease abruptly stops long-term propranolol and develops tachycardia and angina. Which adaptation best explains the rebound?",
+    "options": [
+      "Depletion of myocardial beta receptors",
+      "Downregulation of postsynaptic alpha1 receptors",
+      "Persistent blockade of coronary L-type calcium channels",
+      "Upregulation of beta receptors during chronic blockade",
+      "Irreversible inhibition of catecholamine synthesis"
+    ],
+    "answer": 3,
+    "explanation": "Kronik beta blokajı reseptör duyarlılığını/sayısını artırabilir. Ani kesilmede endojen katekolaminlere artmış yanıt oluşur; ilaç kontrollü azaltılır.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 20
+  },
+  {
+    "id": 11,
+    "q": "Verapamil is added to metoprolol in a patient with a prolonged PR interval. Which adverse effect is the principal pharmacodynamic concern?",
+    "options": [
+      "Potassium wasting from distal tubular blockade",
+      "Excessive AV nodal suppression",
+      "Reflex tachycardia from unopposed beta2 activation",
+      "Bradykinin-mediated angioedema",
+      "Reduced anticoagulant response through enzyme induction"
+    ],
+    "answer": 1,
+    "explanation": "Her iki ilaç AV iletimini baskılar; kombinasyon bradikardi veya AV blok riskini artırır. Bu, metabolizma etkileşiminden çok birleşen farmakodinamik etkidir.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 21
+  },
+  {
+    "id": 12,
+    "q": "A patient develops persistent dry cough after starting enalapril, without evidence of infection or congestion. Which mechanism best explains the symptom?",
+    "options": [
+      "Increased renal potassium excretion",
+      "Direct activation of airway beta2 receptors",
+      "Reduced degradation of bradykinin",
+      "Blockade of pulmonary muscarinic receptors",
+      "Inhibition of leukotriene synthesis"
+    ],
+    "answer": 2,
+    "explanation": "ACE kininaz II olarak bradikinini de parçalar. ACE inhibisyonunda birikimi kuru öksürüğe katkı sağlar; ARB'ler bu yıkımı doğrudan engellemez.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 29
+  },
+  {
+    "id": 13,
+    "q": "Creatinine rises markedly after an ACE inhibitor is started in a patient with bilateral renal artery stenosis. Which mechanism is most likely?",
+    "options": [
+      "Increased aldosterone-mediated sodium retention",
+      "Increased glomerular filtration pressure from efferent constriction",
+      "Increased afferent arteriolar constriction from AT1 stimulation",
+      "Loss of angiotensin-dependent efferent arteriolar constriction",
+      "Direct obstruction of tubular ENaC channels"
+    ],
+    "answer": 3,
+    "explanation": "Renal arter darlığında GFR, Ang II'nin efferent konstriksiyonuna bağımlı olabilir. ACE inhibisyonu bu desteği kaldırarak filtrasyon basıncını düşürür.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 29
+  },
+  {
+    "id": 14,
+    "q": "An ACE inhibitor is replaced by an ARB because of troublesome cough. Which pharmacologic difference supports this change?",
+    "options": [
+      "The ARB increases aldosterone to offset vasodilation",
+      "The ARB stimulates AT2 to increase bradykinin breakdown",
+      "The ARB blocks AT1 without directly inhibiting bradykinin breakdown",
+      "The ARB selectively blocks ACE only in the kidney",
+      "The ARB inhibits renin rather than angiotensin receptors"
+    ],
+    "answer": 2,
+    "explanation": "ARB'ler AT1'i bloke eder ancak ACE aracılı bradikinin yıkımını doğrudan engellemez. Bu nedenle öksürük daha az görülür; hiperkalemi gibi ortak riskler sürer.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 30
+  },
+  {
+    "id": 15,
+    "q": "Exposure to a RAAS-blocking drug later in pregnancy is associated with oligohydramnios. Which fetal effect best explains this association?",
+    "options": [
+      "Increased placental catecholamine degradation",
+      "Reduced fetal renal function",
+      "Excessive fetal insulin secretion",
+      "Accelerated fetal hepatic bile synthesis",
+      "Increased fetal surfactant production"
+    ],
+    "answer": 1,
+    "explanation": "RAAS blokajı fetal böbrek işlevini azaltabilir; fetal idrar azalması oligohidramniyosa yol açar. Sorunun temeli yalnız annenin basıncının düşmesi değildir.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 32
+  },
+  {
+    "id": 16,
+    "q": "A hypertensive patient with marked AV conduction disease needs consideration of a calcium-channel blocker. Which drug is least attractive because of its direct nodal effect?",
+    "options": [
+      "Verapamil",
+      "Nicardipine",
+      "Felodipine",
+      "Nifedipine",
+      "Amlodipine"
+    ],
+    "answer": 0,
+    "explanation": "Verapamil nondihidropiridin olarak AV düğümünü belirgin baskılar. Dihidropiridinler ağırlıkla damar düz kasında etkilidir; aynı derecede doğrudan nodal baskı yapmaz.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 38
+  },
+  {
+    "id": 17,
+    "q": "A patient faints on standing after the first dose of prazosin. Which action most directly explains the event?",
+    "options": [
+      "Direct inhibition of aldosterone synthesis",
+      "Beta1 blockade with reduced renin release",
+      "AT1 blockade with bradykinin accumulation",
+      "Alpha1 blockade with reduced vascular tone",
+      "Central M2 stimulation with vagal activation"
+    ],
+    "answer": 3,
+    "explanation": "Prazosin arter ve venlerde alfa1 blokajı yapar; ilk dozda postüral hipotansiyon/senkop görülebilir. Bu tablo beta blokajı veya bradikinin birikimiyle açıklanmaz.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 39
+  },
+  {
+    "id": 18,
+    "q": "Hydralazine is paired with a beta blocker and a diuretic. What is the main rationale for the two adjuncts?",
+    "options": [
+      "Limit reflex tachycardia and sodium-water retention",
+      "Increase hydralazine absorption and inhibit its clearance",
+      "Prevent cough and bradykinin-mediated angioedema",
+      "Counteract alpha2 stimulation and cholinergic excess",
+      "Prevent AV block and excessive potassium loss"
+    ],
+    "answer": 0,
+    "explanation": "Arteriyoler dilatasyon refleks taşikardi ve sıvı tutulumunu tetikler. Beta bloker taşikardiyi, diüretik hacim artışını azaltır.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 42
+  },
+  {
+    "id": 19,
+    "q": "A prolonged high-dose sodium nitroprusside infusion causes suspected cyanide toxicity. Which antidote is specifically named in the slides?",
+    "options": [
+      "Protamine sulfate",
+      "Sodium thiosulfate",
+      "Vitamin K",
+      "Pralidoxime",
+      "Digoxin immune Fab"
+    ],
+    "answer": 1,
+    "explanation": "Nitroprussid metabolizmasında siyanür oluşabilir; slayt sodyum tiyosülfatı antidot olarak verir. Protamin heparin, Fab digoksin için kullanılır.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 45
+  },
+  {
+    "id": 20,
+    "q": "An IV antihypertensive lowers systemic pressure while maintaining or increasing renal perfusion through dopamine receptors. Which drug is most likely?",
+    "options": [
+      "Nitroprusside",
+      "Nicardipine",
+      "Hydralazine",
+      "Labetalol",
+      "Fenoldopam"
+    ],
+    "answer": 4,
+    "explanation": "Fenoldopam periferik D1 agonistidir. Diğer ilaçlar basıncı düşürse de bu renal dopaminerjik mekanizmayı paylaşmaz.",
+    "file": "2Antihypertensive Drugs.pdf",
+    "page": 46
+  },
+  {
+    "id": 21,
+    "q": "Before choosing an antihypertensive, which evaluation best matches the three objectives in the lecture?",
+    "options": [
+      "Confirm hypertension, seek secondary causes, and assess cardiovascular risk",
+      "Measure renin, start two drugs, and reassess the diagnosis later",
+      "Measure cardiac output, exclude valve disease, and classify angina",
+      "Confirm hypertension, measure drug levels, and exclude all coronary stenoses",
+      "Assess symptoms, choose a drug, and defer risk assessment until symptoms persist"
+    ],
+    "answer": 0,
+    "explanation": "İlk değerlendirme tanıyı doğrular, sekonder nedenleri araştırır ve kardiyovasküler risk/eşlik eden hastalıkları belirler. İlaç seçimi bu bilgilerin üzerine kurulur.",
+    "file": "3Hypertension treatment guidelines.pdf",
+    "page": 14
+  },
+  {
+    "id": 22,
+    "q": "An anxious patient walks into the clinic and immediately has BP measured once. Which repeat procedure matches the slide protocol?",
+    "options": [
+      "Take two seated readings without an interval before any rest",
+      "Rest seated for 3–5 minutes, then take at least two readings 1–2 minutes apart",
+      "Take three readings during walking and average them",
+      "Rest supine for 30 seconds, then use one reading",
+      "Measure standing immediately and use the highest value"
+    ],
+    "answer": 1,
+    "explanation": "Slayt oturarak 3–5 dakika dinlenme ve 1–2 dakika arayla en az iki ölçüm önerir. İlk tek ölçüm kalıcı hipertansiyonu güvenilir biçimde temsil etmeyebilir.",
+    "file": "3Hypertension treatment guidelines.pdf",
+    "page": 15
+  },
+  {
+    "id": 23,
+    "q": "Using the ABPM protocol presented in the slides, which daytime dataset meets the stated minimum for calculating the diagnostic average?",
+    "options": [
+      "Six measurements obtained only during sleep",
+      "Four daytime measurements obtained in one hour",
+      "One office measurement every morning for a week",
+      "At least 14 waking measurements, with at least two scheduled per hour",
+      "Seven measurements selected because they were the highest"
+    ],
+    "answer": 3,
+    "explanation": "Slayt uyanıklık döneminde saatte en az iki ölçüm ve en az 14 ölçümün ortalamasını belirtir. Yalnız en yüksek değerleri seçmek ortalamayı yanlılaştırır.",
+    "file": "3Hypertension treatment guidelines.pdf",
+    "page": 16
+  },
+  {
+    "id": 24,
+    "q": "A patient records two seated BP readings morning and evening for seven days. According to the slide's HBPM protocol, which values form the diagnostic average?",
+    "options": [
+      "Only the evening readings from days 1–7",
+      "Only the highest reading each day",
+      "All readings including day 1 without exclusion",
+      "Only the final day's two morning readings",
+      "All readings from days 2–7"
+    ],
+    "answer": 4,
+    "explanation": "Slayttaki ev ölçümü protokolünde ilk gün atılır; kalan günlerin ölçümleri ortalanır. Yüksek veya belirli saatlerdeki değerlerin seçilmesi uygun değildir.",
+    "file": "3Hypertension treatment guidelines.pdf",
+    "page": 17
+  },
+  {
+    "id": 25,
+    "q": "After phentolamine, an epinephrine challenge lowers rather than raises systemic pressure. Which mechanism best explains epinephrine reversal?",
+    "options": [
+      "Reflex renin suppression after beta1 stimulation",
+      "Unmasked alpha1-mediated vasodilation after beta blockade",
+      "Unmasked beta2-mediated vasodilation after alpha blockade",
+      "Increased muscarinic activation by epinephrine",
+      "Selective inhibition of epinephrine metabolism"
+    ],
+    "answer": 2,
+    "explanation": "Alfa aracılı vazokonstriksiyon engellenince epinefrinin beta2 vazodilatasyonu baskın hale gelir. Phentolamin beta reseptörlerini bloke etmez.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 9
+  },
+  {
+    "id": 26,
+    "q": "A patient's alpha blockade persists despite falling plasma drug concentrations because recovery requires new functional receptors. Which drug best fits?",
+    "options": [
+      "Prazosin",
+      "Doxazosin",
+      "Phenoxybenzamine",
+      "Tamsulosin",
+      "Phentolamine"
+    ],
+    "answer": 2,
+    "explanation": "Fenoksibenzamin kovalent ve geri dönüşümsüz alfa blokajı yapar. Fentolamin geri dönüşümlüdür; etkisi ilaç düzeyiyle daha doğrudan değişir.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 19
+  },
+  {
+    "id": 27,
+    "q": "Why can nonselective alpha blockade produce more tachycardia than selective alpha1 blockade?",
+    "options": [
+      "Alpha2 blockade reduces acetylcholine degradation",
+      "Nonselective alpha blockade prevents all baroreflex activation",
+      "Alpha1 blockade suppresses norepinephrine synthesis",
+      "Alpha2 blockade directly inhibits myocardial beta1 receptors",
+      "Presynaptic alpha2 blockade removes inhibition of norepinephrine release"
+    ],
+    "answer": 4,
+    "explanation": "Alfa2 otoreseptör blokajı noradrenalin salınımının frenini kaldırır. Refleks sempatik yanıtla birlikte taşikardiyi artırabilir; seçici alfa1 bloker alfa2 frenini korur.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 19
+  },
+  {
+    "id": 28,
+    "q": "A man with BPH and vulnerability to postural hypotension is considered for an alpha blocker with greater alpha1A/alpha1D than alpha1B activity. Which drug matches?",
+    "options": [
+      "Doxazosin",
+      "Tamsulosin",
+      "Phentolamine",
+      "Terazosin",
+      "Prazosin"
+    ],
+    "answer": 1,
+    "explanation": "Tamsulosin alfa1A/alfa1D ağırlıklı seçiciliğiyle prostat etkisini damar etkisinden kısmen ayırır. Bu, ortostatik riskin sıfır olduğu anlamına gelmez.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 13
+  },
+  {
+    "id": 29,
+    "q": "An antihypertensive combines competitive alpha1 blockade with beta blockade and can be administered intravenously. Which drug is described?",
+    "options": [
+      "Nebivolol",
+      "Atenolol",
+      "Esmolol",
+      "Labetalol",
+      "Prazosin"
+    ],
+    "answer": 3,
+    "explanation": "Labetalol alfa1 ve beta antagonizmasını birleştirir. Esmolol IV kullanılabilse de alfa1 blokajı yapmaz; nebivololün vazodilatasyonu NO ile ilişkilidir.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 24
+  },
+  {
+    "id": 30,
+    "q": "A patient with low CYP2D6 activity develops unusually high metoprolol concentrations at a standard dose. Which explanation is most likely?",
+    "options": [
+      "Increased renal secretion of unchanged drug",
+      "Accelerated conversion to an inactive conjugate",
+      "Reduced hepatic metabolic clearance",
+      "Reduced oral absorption due to intestinal metabolism",
+      "Increased plasma renin-mediated drug activation"
+    ],
+    "answer": 2,
+    "explanation": "Metoprolol CYP2D6 ile metabolize edilir; yavaş metabolizörlerde maruziyet artar. Bu durum reseptör seçiciliğinden değil farmakokinetikten kaynaklanır.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 28
+  },
+  {
+    "id": 31,
+    "q": "Which beta blocker would be expected to reduce resting heart rate less because it has intrinsic sympathomimetic activity?",
+    "options": [
+      "Atenolol",
+      "Metoprolol",
+      "Bisoprolol",
+      "Pindolol",
+      "Propranolol"
+    ],
+    "answer": 3,
+    "explanation": "Pindolol parsiyel agonisttir ve ISA gösterir. Düşük sempatik tonda kısmi uyarı bıraktığı için saf antagonistlere göre istirahat bradikardisi daha az olabilir.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 36
+  },
+  {
+    "id": 32,
+    "q": "A hydrophilic beta1 blocker with limited CNS penetration accumulates when renal function declines. Which drug fits best?",
+    "options": [
+      "Atenolol",
+      "Nebivolol",
+      "Carvedilol",
+      "Metoprolol",
+      "Propranolol"
+    ],
+    "answer": 0,
+    "explanation": "Atenolol büyük ölçüde değişmeden böbrekten atılır ve CNS geçişi düşüktür. Metoprolol ve carvedilolde hepatik metabolizma daha önemlidir.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 40
+  },
+  {
+    "id": 33,
+    "q": "During surgery, rapid titration and rapid offset of beta1 blockade are desired. Which drug best matches this pharmacokinetic goal?",
+    "options": [
+      "Bisoprolol",
+      "Esmolol",
+      "Nadolol",
+      "Atenolol",
+      "Acebutolol"
+    ],
+    "answer": 1,
+    "explanation": "Esmolol IV uygulanır ve slaytta yaklaşık sekiz dakikalık çok kısa yarı ömrü vurgulanır. Uzun etkili beta blokerler aynı hızlı geri dönüşü sağlamaz.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 41
+  },
+  {
+    "id": 34,
+    "q": "Which beta blocker adds alpha1 antagonism and antioxidant effects to beta1/beta2 blockade?",
+    "options": [
+      "Carvedilol",
+      "Nebivolol",
+      "Metoprolol",
+      "Bisoprolol",
+      "Pindolol"
+    ],
+    "answer": 0,
+    "explanation": "Carvedilol beta1, beta2 ve alfa1 blokajı yapar. Nebivolol vazodilatasyon sağlasa da alfa1 blokajıyla değil NO üzerinden etki eder.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 47
+  },
+  {
+    "id": 35,
+    "q": "A beta1-selective antagonist produces vasodilation without alpha1 blockade or ISA. Which additional mechanism identifies nebivolol?",
+    "options": [
+      "Nitric oxide-mediated vascular relaxation",
+      "Irreversible vascular alpha blockade",
+      "Direct ENaC inhibition",
+      "Inhibition of angiotensin-converting enzyme",
+      "Partial beta2 agonism as its defining action"
+    ],
+    "answer": 0,
+    "explanation": "Nebivololde NO aracılı vazodilatasyon vardır. Carvedilolün alfa1 blokajı ve celiprololün beta2 parsiyel agonizmasıyla karıştırılmamalıdır.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 49
+  },
+  {
+    "id": 36,
+    "q": "A patient with chronic stable HFrEF is starting a mortality-benefit beta blocker. Which initiation strategy best matches the slide?",
+    "options": [
+      "Begin at a low dose and titrate as tolerated",
+      "Begin at the target dose to obtain maximal immediate inotropy",
+      "Select an ISA-containing agent to avoid any chronic beta blockade",
+      "Start during newly developed unstable decompensation at a high dose",
+      "Use only intermittent doses during episodes of dyspnea"
+    ],
+    "answer": 0,
+    "explanation": "Stabil kronik HF'de düşük doz başlanır ve toleransa göre artırılır. Akut instabil dekompansasyonda yüksek doz başlama, başlangıçtaki negatif inotropi nedeniyle aynı yaklaşım değildir.",
+    "file": "ADRENERGIC RECEPTOR BLOCKERS 26 (2).pdf",
+    "page": 44
+  },
+  {
+    "id": 37,
+    "q": "UFH accelerates inhibition of thrombin and factor Xa primarily by interacting with which endogenous protein?",
+    "options": [
+      "Protein S",
+      "Fibrinogen",
+      "Protein C",
+      "Antithrombin",
+      "Plasminogen"
+    ],
+    "answer": 3,
+    "explanation": "Heparin antitrombine bağlanarak serin proteazların inhibisyonunu hızlandırır. Plazminojeni aktive ederek pıhtı eritmez; bu trombolitiklerin mekanizmasıdır.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 7
+  },
+  {
+    "id": 38,
+    "q": "Compared with UFH, shorter heparin chains show relatively greater anti-Xa than anti-IIa activity. Which explanation is most appropriate?",
+    "options": [
+      "Short chains are less able to bridge antithrombin and thrombin",
+      "Short chains irreversibly acetylate thrombin",
+      "Short chains directly block the vitamin K binding site",
+      "Short chains selectively antagonize platelet ADP receptors",
+      "Short chains preferentially activate plasminogen"
+    ],
+    "answer": 0,
+    "explanation": "Trombin inhibisyonu için zincirin köprü oluşturabilecek uzunlukta olması gerekir. LMWH'nin anti-Xa etkisi görece baskındır; bu doğrudan Xa inhibisyonuyla aynı değildir.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 8
+  },
+  {
+    "id": 39,
+    "q": "Which property explains why heparins do not readily cross the placenta?",
+    "options": [
+      "Large molecular size and strong negative charge",
+      "Extensive binding to fetal beta receptors",
+      "Rapid placental activation to an inactive metabolite",
+      "Selective inhibition of maternal but not fetal thrombin",
+      "High lipid solubility and neutral charge"
+    ],
+    "answer": 0,
+    "explanation": "Heparinlerin büyük ve negatif yüklü yapısı plasental geçişi kısıtlar. Warfarin bu özellikleri paylaşmaz ve fetal risk taşır.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 9
+  },
+  {
+    "id": 40,
+    "q": "An IV UFH infusion needs laboratory assessment of its anticoagulant effect. Which test is the conventional choice described in the slides?",
+    "options": [
+      "INR as used for warfarin",
+      "Serum fibrinogen alone",
+      "Platelet count as the sole measure of anticoagulant intensity",
+      "aPTT",
+      "Bleeding time alone"
+    ],
+    "answer": 3,
+    "explanation": "Slayt UFH izlemi için aPTT'yi belirtir. Trombosit sayısı HIT izlemi açısından önemli olsa da antikoagülasyon şiddetinin yerine geçmez.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 10
+  },
+  {
+    "id": 41,
+    "q": "Excessive bleeding occurs during UFH treatment. Which drug directly neutralizes heparin?",
+    "options": [
+      "Vitamin K",
+      "Alteplase",
+      "Argatroban",
+      "Aspirin",
+      "Protamine sulfate"
+    ],
+    "answer": 4,
+    "explanation": "Protamin heparini nötralize eder. Vitamin K, vitamin K antagonizmasını düzeltir; argatroban ise antikoagülandır ve bir heparin antidotu değildir.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 11
+  },
+  {
+    "id": 42,
+    "q": "Platelets fall substantially during heparin therapy and HIT is suspected. Which listed replacement avoids further heparin exposure?",
+    "options": [
+      "Unfractionated heparin at a lower dose",
+      "Argatroban",
+      "Tinzaparin",
+      "Dalteparin",
+      "Enoxaparin"
+    ],
+    "answer": 1,
+    "explanation": "Slayt heparinin kesilmesini ve argatroban gibi alternatif kullanılmasını belirtir. Başka bir heparine geçiş immün HIT sorununu çözmez.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 11
+  },
+  {
+    "id": 43,
+    "q": "Which anticoagulant requires antithrombin but selectively enhances inhibition of factor Xa rather than directly inhibiting thrombin?",
+    "options": [
+      "Dabigatran",
+      "Argatroban",
+      "Rivaroxaban",
+      "Apixaban",
+      "Fondaparinux"
+    ],
+    "answer": 4,
+    "explanation": "Fondaparinuks antitrombin aracılı anti-Xa etki gösterir. Rivaroksaban/apiksaban Xa'yı doğrudan, dabigatran/argatroban trombini doğrudan inhibe eder.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 14
+  },
+  {
+    "id": 44,
+    "q": "An oral anticoagulant occupies factor Xa's active site and prevents prothrombin activation. Which agent fits?",
+    "options": [
+      "Apixaban",
+      "Clopidogrel",
+      "Warfarin",
+      "Fondaparinux",
+      "Dabigatran"
+    ],
+    "answer": 0,
+    "explanation": "Apiksaban doğrudan oral Xa inhibitörüdür. Fondaparinuks da Xa'yı hedefler ancak parenteral ve antitrombine bağımlıdır.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 15
+  },
+  {
+    "id": 45,
+    "q": "Which oral drug inhibits thrombin directly rather than reducing its synthesis or inhibiting factor Xa?",
+    "options": [
+      "Dabigatran etexilate",
+      "Rivaroxaban",
+      "Warfarin",
+      "Ticagrelor",
+      "Apixaban"
+    ],
+    "answer": 0,
+    "explanation": "Dabigatran eteksilat oral doğrudan trombin inhibitörünün ön ilacıdır. Warfarin aktif faktör sentezini azaltır; rivaroksaban ve apiksaban Xa inhibitörüdür.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 16
+  },
+  {
+    "id": 46,
+    "q": "Why does warfarin not provide the same immediate anticoagulant effect as IV heparin?",
+    "options": [
+      "Warfarin acts only after platelets complete their lifespan",
+      "Warfarin requires renal conversion to heparin-like fragments",
+      "Previously synthesized functional clotting factors must decline",
+      "Warfarin must first bind circulating antithrombin",
+      "Warfarin must activate plasminogen before affecting coagulation"
+    ],
+    "answer": 2,
+    "explanation": "Warfarin mevcut faktörleri doğrudan inhibe etmez; vitamin K'ya bağımlı yeni faktörlerin işlevini azaltır. Önceden sentezlenen faktörlerin azalması zaman alır.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 19
+  },
+  {
+    "id": 47,
+    "q": "Which set contains the vitamin K-dependent coagulation factors highlighted in the lecture?",
+    "options": [
+      "VII, VIII, XI, XII",
+      "I, IX, XI, XIII",
+      "II, VII, IX, X",
+      "II, V, VIII, XI",
+      "I, V, VIII, XIII"
+    ],
+    "answer": 2,
+    "explanation": "Slaytta II, VII, IX ve X vitamin K'ya bağımlı faktörlerdir. Warfarin vitamin K epoksit redüktazını inhibe ederek bunların işlevsel sentezini etkiler.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 19
+  },
+  {
+    "id": 48,
+    "q": "Painful purple toes develop shortly after warfarin initiation. Which process is associated with the slide's purple-toe syndrome?",
+    "options": [
+      "Excessive fibrin degradation by plasmin",
+      "Cholesterol microembolization",
+      "Isolated vitamin K-induced vasospasm",
+      "Immune destruction of platelets by heparin antibodies",
+      "Direct muscarinic vasodilation"
+    ],
+    "answer": 1,
+    "explanation": "Purple-toe sendromu kolesterol embolileriyle ilişkilendirilir. Warfarine bağlı cilt nekrozu ve HIT farklı mekanizmalardır.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 23
+  },
+  {
+    "id": 49,
+    "q": "Aspirin's platelet effect persists after the drug has left plasma. Which property best explains this duration?",
+    "options": [
+      "Long-term occupancy of circulating antithrombin",
+      "Reversible competitive P2Y12 blockade",
+      "Irreversible COX-1 acetylation in anucleate platelets",
+      "Irreversible inhibition of hepatic factor II synthesis",
+      "Direct fibrinogen degradation"
+    ],
+    "answer": 2,
+    "explanation": "Aspirin trombosit COX-1'ini geri dönüşümsüz inhibe eder. Çekirdeksiz trombosit yeni enzim üretemediğinden etki trombosit ömrü boyunca sürer.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 27
+  },
+  {
+    "id": 50,
+    "q": "Clopidogrel impairs platelet aggregation upstream of GP IIb/IIIa activation. Which signal does it block?",
+    "options": [
+      "ADP receptor signaling",
+      "Vitamin K recycling",
+      "Thrombin catalytic activity",
+      "Cyclooxygenase-1 acetylation",
+      "Plasminogen conversion to plasmin"
+    ],
+    "answer": 0,
+    "explanation": "Klopidogrel ADP reseptörü üzerinden trombosit aktivasyonunu engeller. GP IIb/IIIa'yı doğrudan bloke eden ilaçlar abciximab, eptifibatid ve tirofibandır.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 28
+  },
+  {
+    "id": 51,
+    "q": "An IV adjunct during PCI blocks the final platelet receptor involved in fibrinogen bridging. Which drug matches?",
+    "options": [
+      "Prasugrel",
+      "Dabigatran",
+      "Dipyridamole",
+      "Aspirin",
+      "Eptifibatide"
+    ],
+    "answer": 4,
+    "explanation": "Eptifibatid GP IIb/IIIa inhibitörüdür ve fibrinojen aracılı agregasyonu engeller. Prasugrel daha yukarıdaki ADP reseptörünü hedefler.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 31
+  },
+  {
+    "id": 52,
+    "q": "Which mechanism distinguishes alteplase from heparin and antiplatelet agents?",
+    "options": [
+      "Irreversible inhibition of platelet COX-1",
+      "Blockade of ADP-induced platelet activation",
+      "Acceleration of antithrombin-mediated factor Xa inhibition",
+      "Conversion of plasminogen to plasmin to promote fibrin breakdown",
+      "Reduction of vitamin K-dependent factor synthesis"
+    ],
+    "answer": 3,
+    "explanation": "Trombolitikler plazminojen→plazmin dönüşümünü artırarak fibrini parçalar. Heparin yeni pıhtı oluşumunu baskılar ama bu mekanizmayla mevcut fibrini eritmez.",
+    "file": "Anticoagulant, antiplatelet, thrombolytic drugs.pdf",
+    "page": 33
+  },
+  {
+    "id": 53,
+    "q": "Which cholinesterase inhibitor is more likely than neostigmine to produce central effects because it is a tertiary amine?",
+    "options": [
+      "Physostigmine",
+      "Echothiophate",
+      "Edrophonium",
+      "Ambenonium",
+      "Pyridostigmine"
+    ],
+    "answer": 0,
+    "explanation": "Fizostigmin lipitte çözünür tersiyer amin olarak CNS'ye geçebilir. Neostigmin ve diğer polar kuaterner ajanların geçişi sınırlıdır.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 10
+  },
+  {
+    "id": 54,
+    "q": "A rapidly reversible AChE inhibitor forms short-lived electrostatic and hydrogen-bond interactions rather than a long-lived covalent enzyme complex. Which agent fits?",
+    "options": [
+      "Parathion",
+      "Echothiophate",
+      "Neostigmine",
+      "Edrophonium",
+      "Physostigmine"
+    ],
+    "answer": 3,
+    "explanation": "Edrofonyum kısa ömürlü nonkovalent bağlarla inhibisyon yapar. Karbamatlar daha uzun, organofosfatlar çok daha uzun süren kovalent kompleksler oluşturur.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 12
+  },
+  {
+    "id": 55,
+    "q": "Why does an organophosphate generally inhibit AChE much longer than edrophonium?",
+    "options": [
+      "It blocks only neuronal nicotinic receptors",
+      "Its phosphorus–enzyme covalent bond is highly stable",
+      "It has greater selectivity for cardiac M2 receptors",
+      "It rapidly activates acetylcholine synthesis",
+      "It is excluded from lipid membranes"
+    ],
+    "answer": 1,
+    "explanation": "Organofosfatın enzimle oluşturduğu kararlı kovalent bağ yavaş hidrolize olur. Etki süresini reseptör alt tipi seçiciliği değil enzim kompleksinin dayanıklılığı açıklar.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 12
+  },
+  {
+    "id": 56,
+    "q": "Pralidoxime reactivates peripheral cholinesterase but has limited direct efficacy at central sites. Which property explains this limitation?",
+    "options": [
+      "Poor penetration of the blood–brain barrier",
+      "High affinity only for muscarinic receptors",
+      "Rapid conversion to atropine in plasma",
+      "Irreversible inhibition of central nicotinic receptors",
+      "Selective destruction by central acetylcholinesterase"
+    ],
+    "answer": 0,
+    "explanation": "Pralidoksim kuaterner yapısı nedeniyle kan-beyin bariyerini iyi geçmez. AChE reaktivasyonu periferde etkilidir; atropin gibi reseptör antagonisti değildir.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 13
+  },
+  {
+    "id": 57,
+    "q": "Neostigmine improves weakness caused by a competitive neuromuscular blocker. Which synaptic change explains the benefit?",
+    "options": [
+      "Blockade of postsynaptic Nm receptors",
+      "Prolonged availability of acetylcholine at the motor end plate",
+      "Inhibition of presynaptic calcium influx",
+      "Accelerated enzymatic removal of acetylcholine",
+      "Reduced acetylcholine synthesis in the motor neuron"
+    ],
+    "answer": 1,
+    "explanation": "AChE inhibisyonu ACh'nin etkisini uzatır ve kompetitif blokla yarışmasını artırır. Nm blokajı veya salınımın azalması güçsüzlüğü artırırdı.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 16
+  },
+  {
+    "id": 58,
+    "q": "Why can increasing synaptic acetylcholine improve myasthenic weakness even though the primary disease is autoimmune?",
+    "options": [
+      "It immediately replaces destroyed receptors with new ones",
+      "It converts muscarinic receptors into motor end-plate receptors",
+      "It eliminates circulating receptor antibodies directly",
+      "It bypasses the motor end plate by activating cardiac beta receptors",
+      "It helps activate the reduced population of functional nicotinic receptors"
+    ],
+    "answer": 4,
+    "explanation": "MG'de işlevsel Nm reseptör sayısı azalır. ACh artışı kalan reseptörler üzerinden iletimi güçlendirir; antikorları ortadan kaldıran bir tedavi değildir.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 19
+  },
+  {
+    "id": 59,
+    "q": "A longer-acting reversible AChE inhibitor is selected for chronic symptomatic management of myasthenia gravis. Which listed drug best fits?",
+    "options": [
+      "Edrophonium",
+      "Atropine",
+      "Pralidoxime",
+      "Echothiophate",
+      "Pyridostigmine"
+    ],
+    "answer": 4,
+    "explanation": "Piridostigmin kronik MG'de kullanılan geri dönüşümlü inhibitördür. Edrofonyum çok kısa etkilidir; atropin ve pralidoksim aynı terapötik mekanizmayı taşımaz.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 25
+  },
+  {
+    "id": 60,
+    "q": "Amifampridine improves transmitter release in Lambert–Eaton syndrome. Which mechanism is described in the slide?",
+    "options": [
+      "Irreversible inhibition of acetylcholinesterase",
+      "Blockade of vesicular acetylcholine loading",
+      "Inhibition of presynaptic voltage-gated calcium channels",
+      "Presynaptic potassium-channel blockade prolonging depolarization",
+      "Postsynaptic muscarinic receptor blockade"
+    ],
+    "answer": 3,
+    "explanation": "Potasyum kanal blokajı sinir ucundaki depolarizasyonu uzatarak ACh salınımını artırır. Presinaptik kalsiyum girişinin engellenmesi ters etki yapardı.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 26
+  },
+  {
+    "id": 61,
+    "q": "A patient with a seizure disorder and prolonged QT is being evaluated for amifampridine. Which adverse-effect pair is most relevant?",
+    "options": [
+      "Thrombocytopenia and vitamin K antagonism",
+      "Increased seizure activity and further QT prolongation",
+      "Hyperkalemia and irreversible deafness",
+      "Hypoglycemia and miosis without CNS effects",
+      "Bronchodilation and shortened QT"
+    ],
+    "answer": 1,
+    "explanation": "Slayt amifampridinin CNS ve kardiyak potasyum kanalları üzerindeki etkileri nedeniyle nöbet ve QT risklerini vurgular. Bu riskler neostigminin tipik periferik profiliyle aynı değildir.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 27
+  },
+  {
+    "id": 62,
+    "q": "Which Alzheimer drug has the long elimination half-life of approximately 60–90 hours listed in the pharmacokinetic table?",
+    "options": [
+      "Neostigmine",
+      "Donepezil",
+      "Galantamine",
+      "Edrophonium",
+      "Rivastigmine"
+    ],
+    "answer": 1,
+    "explanation": "Tabloda donepezil 60–90 saatlik yarı ömürle ayrılır. Rivastigmin ve galantaminin yarı ömürleri çok daha kısadır.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 29
+  },
+  {
+    "id": 63,
+    "q": "Which older cholinesterase inhibitor's use in Alzheimer disease was particularly limited by hepatotoxicity?",
+    "options": [
+      "Tacrine",
+      "Rivastigmine",
+      "Galantamine",
+      "Donepezil",
+      "Pyridostigmine"
+    ],
+    "answer": 0,
+    "explanation": "Slayt takrinin yüksek hepatotoksisite sıklığını vurgular. Aynı gruptaki ilaçların farmakokinetik ve toksisite profilleri birbirinin aynısı değildir.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 33
+  },
+  {
+    "id": 64,
+    "q": "A farm worker has lacrimation, miosis, bronchial secretions, diarrhea, and muscle weakness after insecticide exposure. Which action of atropine is expected?",
+    "options": [
+      "Prevent acetylcholine synthesis in motor neurons",
+      "Reverse nicotinic weakness by direct Nm agonism",
+      "Block muscarinic effects without directly reversing Nm blockade",
+      "Increase organophosphate renal excretion through urine acidification",
+      "Reactivate phosphorylated acetylcholinesterase"
+    ],
+    "answer": 2,
+    "explanation": "Atropin muskarinik bulguları azaltır; nikotinik kavşaktaki güçsüzlüğü doğrudan düzeltmez ve AChE'yi reaktive etmez. Destek tedavisi ve uygun reaktivatörün rolü ayrıdır.",
+    "file": "CHOLINESTERASE INHIBITORS 26 (1).pdf",
+    "page": 37
+  },
+  {
+    "id": 65,
+    "q": "A patient taking acetazolamide develops alkaline urine and low plasma bicarbonate. Which acid–base disturbance is expected?",
+    "options": [
+      "Primary respiratory acidosis",
+      "Hyperchloremic metabolic acidosis",
+      "Primary respiratory alkalosis",
+      "Hypochloremic metabolic alkalosis",
+      "High-anion-gap metabolic acidosis from lactate alone"
+    ],
+    "answer": 1,
+    "explanation": "Karbonik anhidraz inhibisyonu bikarbonat kaybı oluşturur; hiperkloremik metabolik asidoz beklenir. Loop ve tiyazidlerin tipik hipokalemik alkalozundan ayrılır.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 15
+  },
+  {
+    "id": 66,
+    "q": "Acetazolamide's diuretic effect weakens after several days. Which combination best explains this limitation?",
+    "options": [
+      "Increased glucose reabsorption and inhibition of all distal transport",
+      "Progressive inhibition of ENaC and increased bicarbonate stores",
+      "Bicarbonate depletion and increased sodium reabsorption downstream",
+      "Accumulation of acetazolamide with stronger carbonic anhydrase inhibition",
+      "Irreversible renal vasoconstriction and increased aldosterone blockade"
+    ],
+    "answer": 2,
+    "explanation": "Bikarbonat azalınca kaybedilecek substrat azalır; distal nefron sodyumu telafi eder. Etkinin zayıflaması daha güçlü enzim inhibisyonu anlamına gelmez.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 16
+  },
+  {
+    "id": 67,
+    "q": "Why is acetazolamide problematic in a patient with cirrhosis and vulnerability to hepatic encephalopathy?",
+    "options": [
+      "It directly inhibits hepatic vitamin K recycling",
+      "It irreversibly blocks central M2 receptors",
+      "It can increase renal ammonia reabsorption",
+      "It prevents renal excretion of conjugated bilirubin",
+      "It causes selective depletion of circulating albumin"
+    ],
+    "answer": 2,
+    "explanation": "Slayt renal NH3 geri emiliminin artmasını vurgular. Bu, sirozda amonyak yükünü ve ensefalopati riskini artırabilir.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 16
+  },
+  {
+    "id": 68,
+    "q": "Which drug is a topical carbonic anhydrase inhibitor used in ophthalmology rather than an oral loop diuretic?",
+    "options": [
+      "Acetazolamide",
+      "Furosemide",
+      "Indapamide",
+      "Amiloride",
+      "Dorzolamide"
+    ],
+    "answer": 4,
+    "explanation": "Dorzolamid göz damlası olarak kullanılan CA inhibitörüdür. Asetazolamid aynı enzim grubunu sistemik olarak hedefler; furosemid NKCC2 inhibitörüdür.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 14
+  },
+  {
+    "id": 69,
+    "q": "A diuretic inhibits the apical transporter that normally moves one sodium, one potassium, and two chloride ions. Where is its main action?",
+    "options": [
+      "Thin descending limb of Henle",
+      "Proximal convoluted tubule",
+      "Cortical collecting duct",
+      "Thick ascending limb of Henle",
+      "Distal convoluted tubule"
+    ],
+    "answer": 3,
+    "explanation": "NKCC2 Henle'nin kalın çıkan kolundadır ve loop diüretiklerin hedefidir. Distal kıvrımlı tübülde NCC, toplayıcı kanalda ENaC bulunur.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 19
+  },
+  {
+    "id": 70,
+    "q": "Furosemide increases urinary calcium and magnesium loss. Which change in the thick ascending limb explains this?",
+    "options": [
+      "Loss of the lumen-positive potential supporting paracellular cation uptake",
+      "Direct stimulation of distal calcium channels by PTH",
+      "Increased collecting-duct ENaC activity as the sole calcium pathway",
+      "Increased lumen-positive potential from enhanced potassium recycling",
+      "Increased proximal calcium binding to bicarbonate"
+    ],
+    "answer": 0,
+    "explanation": "NKCC2 blokajı ve potasyum geri dönüşümünün azalması lümen-pozitif potansiyeli azaltır. Böylece Ca/Mg'nin parasellüler geri emilimi düşer; tiyazidlerde kalsiyum etkisi farklıdır.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 20
+  },
+  {
+    "id": 71,
+    "q": "A highly albumin-bound loop diuretic must reach its luminal target. Which route is particularly important?",
+    "options": [
+      "Passive movement through collecting-duct aquaporins",
+      "Biliary excretion followed by direct ureteral absorption",
+      "Proximal tubular organic anion secretion",
+      "Unrestricted filtration of the albumin-bound fraction",
+      "Glucose-coupled uptake through SGLT2"
+    ],
+    "answer": 2,
+    "explanation": "Loop diüretikler protein bağlı olduğundan tübüler organik anyon sekresyonu önemlidir. Hedefe ulaşım yalnız serbest glomerüler filtrasyona bağlı değildir.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 21
+  },
+  {
+    "id": 72,
+    "q": "A patient develops a gout flare after loop-diuretic therapy. Which pharmacokinetic interaction contributes?",
+    "options": [
+      "Direct stimulation of urate uptake through ENaC",
+      "Increased urate conversion to allantoin",
+      "Competition with urate handling during tubular secretion",
+      "Enhanced glomerular filtration of protein-bound urate",
+      "Irreversible inhibition of xanthine oxidase"
+    ],
+    "answer": 2,
+    "explanation": "Loop diüretikler üratın tübüler taşınmasıyla etkileşip hiperürisemiye katkı yapar. Ksantin oksidaz inhibisyonu ise ürik asidi azaltırdı.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 21
+  },
+  {
+    "id": 73,
+    "q": "A hypertensive patient with recurrent calcium stones is considered for a diuretic that reduces urinary calcium. Which transporter is the target of the relevant class?",
+    "options": [
+      "Proximal carbonic anhydrase",
+      "Thick ascending limb Na–K–2Cl cotransporter",
+      "Collecting-duct aquaporin-2",
+      "Distal Na–Cl cotransporter",
+      "Proximal sodium–glucose cotransporter"
+    ],
+    "answer": 3,
+    "explanation": "Tiyazidler distal NCC'yi inhibe ederken kalsiyum geri emilimini artırır. Loop diüretikler ise idrar kalsiyumunu artırma eğilimindedir.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 24
+  },
+  {
+    "id": 74,
+    "q": "A thiazide paradoxically reduces urine volume in nephrogenic diabetes insipidus. Which compensatory change is highlighted in the slides?",
+    "options": [
+      "Activation of collecting-duct V2 receptors",
+      "Increased proximal salt and water reabsorption",
+      "Direct replacement of deficient vasopressin",
+      "Inhibition of proximal water reabsorption",
+      "Irreversible opening of aquaporin channels"
+    ],
+    "answer": 1,
+    "explanation": "Tiyazidlerin oluşturduğu hafif hacim daralması proksimal geri emilimi artırır; distale gelen su azalır. İlaç ADH yerine geçmez veya V2 agonisti değildir.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 26
+  },
+  {
+    "id": 75,
+    "q": "Why do diuretics acting upstream often increase potassium secretion in the collecting system?",
+    "options": [
+      "More distal sodium delivery promotes electrogenic sodium uptake and potassium loss",
+      "They inhibit aldosterone receptors as their common action",
+      "They suppress sodium delivery to the distal nephron",
+      "They directly block every collecting-duct potassium channel",
+      "They remove the lumen-negative potential by inhibiting ENaC"
+    ],
+    "answer": 0,
+    "explanation": "Artmış distal Na sunumu, ENaC üzerinden geri emilim ve lümen negatifliği potasyum sekresyonunu artırır. Potasyum tutucular bu süreci azaltır.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 27
+  },
+  {
+    "id": 76,
+    "q": "A patient with reduced renal function takes lisinopril and begins a potassium-sparing diuretic. Which complication needs particular attention?",
+    "options": [
+      "Hyperkalemia",
+      "Hypernatremia from aquaresis",
+      "Hypocalcemia",
+      "Hypokalemic metabolic alkalosis",
+      "Hypouricemia"
+    ],
+    "answer": 0,
+    "explanation": "ACE inhibitörü ve potasyum tutucu diüretik K atılımını azaltan etkileri birleştirir. Böbrek işlev bozukluğu riski artırır; tipik sorun hipokalemi değildir.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 29
+  },
+  {
+    "id": 77,
+    "q": "A patient develops gynecomastia while taking spironolactone. Which alternative preserves mineralocorticoid receptor blockade with less sex-hormone receptor activity?",
+    "options": [
+      "Hydrochlorothiazide",
+      "Furosemide",
+      "Amiloride",
+      "Eplerenone",
+      "Triamterene"
+    ],
+    "answer": 3,
+    "explanation": "Eplerenon daha seçici mineralokortikoid reseptör antagonistidir. Amilorid de K tutar fakat aldosteron reseptörünü değil ENaC'yi hedefler.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 29
+  },
+  {
+    "id": 78,
+    "q": "A CYP3A4 inducer is added to eplerenone. Which pharmacokinetic change is most plausible?",
+    "options": [
+      "Conversion of eplerenone into an irreversible ENaC blocker",
+      "Increased eplerenone exposure through inhibited metabolism",
+      "Loss of renal secretion without a change in metabolism",
+      "Reduced eplerenone exposure through increased metabolism",
+      "Increased absorption caused by bile-acid binding"
+    ],
+    "answer": 3,
+    "explanation": "Tabloda eplerenonun CYP3A4 metabolizması ve rifampisin indüksiyonu belirtilir. İndüksiyon genellikle metabolizmayı artırıp maruziyeti azaltır.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 29
+  },
+  {
+    "id": 79,
+    "q": "A patient taking furosemide starts an NSAID and the diuretic response decreases. Which mechanism best explains the interaction?",
+    "options": [
+      "Increased tubular bicarbonate excretion",
+      "Reduced renal prostaglandin synthesis",
+      "Inhibition of aldosterone receptors",
+      "Increased renal prostaglandin synthesis",
+      "Direct activation of NKCC2 by bradykinin"
+    ],
+    "answer": 1,
+    "explanation": "Renal prostaglandinler loop diüretik etkisini destekler. NSAİİ'ler sentezi azaltarak yanıtı zayıflatabilir; bu bir doğrudan aldosteron blokajı değildir.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 35
+  },
+  {
+    "id": 80,
+    "q": "A patient starts dapagliflozin and develops glycosuria despite a fall in plasma glucose. Which renal action explains this?",
+    "options": [
+      "Inhibition of collecting-duct aldosterone receptors",
+      "Activation of renal vasopressin receptors",
+      "Stimulation of insulin release through pancreatic KATP closure",
+      "Blockade of distal Na–Cl reabsorption",
+      "Inhibition of proximal sodium–glucose reabsorption"
+    ],
+    "answer": 4,
+    "explanation": "SGLT2 inhibisyonu proksimal glukoz ve sodyum geri emilimini azaltır. İnsülin salgılatıcı ilaçlardan farklı olarak glukozu idrarla uzaklaştırır.",
+    "file": "Diuretics_2026-2027_revised.pdf",
+    "page": 18
+  },
+  {
+    "id": 81,
+    "q": "Beta2 agonism relaxes airway smooth muscle through which signaling direction?",
+    "options": [
+      "Gs activation with increased cAMP",
+      "Gq activation with increased IP3",
+      "Irreversible inhibition of muscarinic receptors",
+      "Gi activation with decreased cAMP",
+      "Direct blockade of the glucocorticoid receptor"
+    ],
+    "answer": 0,
+    "explanation": "Beta2 reseptörü Gs üzerinden cAMP'yi artırır. M3 ise Gq/IP3 yoluyla bronkokonstriksiyonla ilişkilidir.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 11
+  },
+  {
+    "id": 82,
+    "q": "Why is salmeterol not an adequate anti-inflammatory monotherapy for persistent asthma?",
+    "options": [
+      "It has no beta2 receptor activity in bronchial muscle",
+      "Bronchodilation does not adequately treat the underlying chronic inflammation",
+      "It selectively inhibits mucus clearance without bronchodilation",
+      "It prevents all delivery of inhaled drugs to the airway",
+      "It irreversibly blocks inhaled corticosteroid receptors"
+    ],
+    "answer": 1,
+    "explanation": "LABA bronkodilatasyon sağlar fakat altta yatan inflamasyonu yeterince kontrol etmez. Slayt astımda ICS ile birlikte kullanımını vurgular.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 16
+  },
+  {
+    "id": 83,
+    "q": "After repeated beta2-agonist doses, serum potassium falls without a corresponding large urinary potassium loss. Which process is most likely?",
+    "options": [
+      "cAMP-mediated stimulation of cellular Na/K-ATPase and potassium uptake",
+      "Activation of renal ENaC as the primary immediate effect",
+      "Inhibition of insulin release as the sole mechanism",
+      "Blockade of aldosterone receptors in the kidney",
+      "Direct inhibition of Na/K-ATPase with potassium efflux"
+    ],
+    "answer": 0,
+    "explanation": "Beta2 uyarısı Na/K-ATPaz aktivitesini artırarak K'yi hücre içine kaydırabilir. Bu, diüretiklerdeki renal potasyum kaybından farklıdır.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 18
+  },
+  {
+    "id": 84,
+    "q": "Why has theophylline largely been replaced by other asthma treatments in the lecture's discussion?",
+    "options": [
+      "Selective irreversible muscarinic blockade",
+      "Narrow therapeutic window and substantial interaction potential",
+      "Absence of oral absorption in adults",
+      "Failure to affect cyclic nucleotide signaling",
+      "Complete lack of bronchodilator activity"
+    ],
+    "answer": 1,
+    "explanation": "Teofilin bronkodilatördür ancak dar terapötik aralık, yan etkiler ve etkileşimler kullanımını sınırlar. Etkisiz olduğu için değil güvenlilik nedeniyle daha az tercih edilir.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 19
+  },
+  {
+    "id": 85,
+    "q": "Which COPD drug selectively inhibits PDE4 rather than blocking muscarinic receptors or stimulating beta2 receptors?",
+    "options": [
+      "Indacaterol",
+      "Montelukast",
+      "Theophylline",
+      "Tiotropium",
+      "Roflumilast"
+    ],
+    "answer": 4,
+    "explanation": "Roflumilast seçici PDE4 inhibitörüdür. Teofilin fosfodiesterazları daha nonselektif etkiler; tiotropium M antagonisti, indakaterol beta2 agonistidir.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 20
+  },
+  {
+    "id": 86,
+    "q": "Ipratropium reduces vagally induced bronchoconstriction and mucus secretion. Which receptor is the principal target for these effects?",
+    "options": [
+      "CysLT1",
+      "M2 as a selective presynaptic agonist",
+      "M3",
+      "H1",
+      "Beta2"
+    ],
+    "answer": 2,
+    "explanation": "Hava yolu düz kası ve salgı bezlerinde M3 blokajı vagal bronkokonstriksiyon ve sekresyonu azaltır. Beta2 agonistleri farklı bir bronkodilatör yol kullanır.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 21
+  },
+  {
+    "id": 87,
+    "q": "Ipratropium is added to nebulized albuterol in severe airflow obstruction. Why can the combination increase bronchodilation?",
+    "options": [
+      "It targets cholinergic constriction in addition to beta2-mediated relaxation",
+      "Both drugs irreversibly inhibit the same beta2 receptor",
+      "Ipratropium converts albuterol into a corticosteroid",
+      "Albuterol prevents ipratropium from binding M3 receptors",
+      "Both drugs act solely by reducing IgE concentrations"
+    ],
+    "answer": 0,
+    "explanation": "Bir ilaç muskarinik konstriksiyonu engeller, diğeri beta2 aracılı gevşeme sağlar. Farklı yolların birleşmesi ek bronkodilatasyon oluşturabilir.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 23
+  },
+  {
+    "id": 88,
+    "q": "Hoarseness and white oral plaques appear during inhaled corticosteroid treatment. Which adverse-effect pair best fits?",
+    "options": [
+      "Hepatitis and prolonged QT",
+      "Cinchonism and leukopenia",
+      "Dysphonia and oral candidiasis",
+      "Bronchospasm and miosis",
+      "Angioedema and hyperkalemia"
+    ],
+    "answer": 2,
+    "explanation": "ICS'nin lokal yan etkileri disfoni ve oral kandidiyazistir. Sistemik steroid toksisiteleriyle veya beta agonist tremoruyla aynı profil değildir.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 28
+  },
+  {
+    "id": 89,
+    "q": "A patient expects cromolyn to reverse an ongoing bronchospastic attack. Which property explains why this expectation is incorrect?",
+    "options": [
+      "It is a short-acting muscarinic antagonist",
+      "It acts mainly by rapid beta2 stimulation",
+      "It prevents mediator release but has no direct bronchodilator action",
+      "It directly relaxes bronchial muscle within seconds",
+      "It selectively activates soluble guanylyl cyclase"
+    ],
+    "answer": 2,
+    "explanation": "Kromolin mast hücresi degranülasyonunu önlemeye yöneliktir ve doğrudan bronkodilatör değildir. Bu yüzden akut atakta hızlı rahatlatıcı yerine geçmez.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 29
+  },
+  {
+    "id": 90,
+    "q": "Which drug reduces leukotriene synthesis rather than blocking the cysteinyl-leukotriene receptor?",
+    "options": [
+      "Cromolyn",
+      "Omalizumab",
+      "Montelukast",
+      "Zafirlukast",
+      "Zileuton"
+    ],
+    "answer": 4,
+    "explanation": "Zileuton 5-lipoksijenazı inhibe eder. Montelukast ve zafirlukast CysLT1 reseptör antagonistidir; sentez basamağını aynı şekilde bloke etmez.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 31
+  },
+  {
+    "id": 91,
+    "q": "A patient taking montelukast develops new behavioral and mood symptoms. Which warning in the slides is most relevant?",
+    "options": [
+      "Dose-dependent cyanide generation",
+      "Neuropsychiatric events",
+      "Irreversible pulmonary fibrosis",
+      "Immune heparin-induced thrombocytopenia",
+      "Cinchonism"
+    ],
+    "answer": 1,
+    "explanation": "Slayt montelukast için nöropsikiyatrik olay uyarısını belirtir. Lökotrien yolunu hedeflemek bu olası CNS etkilerini dışlamaz.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 32
+  },
+  {
+    "id": 92,
+    "q": "Which biologic reduces free circulating IgE in selected patients with poorly controlled allergic asthma?",
+    "options": [
+      "Zileuton",
+      "Budesonide",
+      "Omalizumab",
+      "Tiotropium",
+      "Roflumilast"
+    ],
+    "answer": 2,
+    "explanation": "Omalizumab serbest IgE'ye bağlanan monoklonal antikordur. Budesonid geniş antiinflamatuvar etki gösterir ama IgE'yi bu şekilde doğrudan bağlamaz.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 34
+  },
+  {
+    "id": 93,
+    "q": "A patient stops smoking while taking a CYP1A2 substrate at a stable dose. Which change is pharmacokinetically plausible after smoke-related enzyme induction wanes?",
+    "options": [
+      "Conversion of the drug into a receptor antagonist",
+      "Unchanged exposure because smoking affects only absorption",
+      "Increased clearance through sustained enzyme induction",
+      "Decreased drug exposure from stronger induction",
+      "Increased drug exposure"
+    ],
+    "answer": 4,
+    "explanation": "Tütün dumanı CYP indüksiyonu yapar. İndüksiyon azaldığında ilgili substratın klirensi düşüp düzeyi artabilir; etkiyi yalnız nikotinle eşitlememek gerekir.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 52
+  },
+  {
+    "id": 94,
+    "q": "Varenicline reduces withdrawal while producing less receptor stimulation than nicotine. Which receptor action explains this?",
+    "options": [
+      "Full agonism at beta2 adrenoceptors",
+      "Partial agonism at alpha4beta2 nicotinic receptors",
+      "Competitive antagonism at M3 receptors",
+      "Selective antagonism at alpha1 adrenoceptors",
+      "Irreversible inhibition of acetylcholinesterase"
+    ],
+    "answer": 1,
+    "explanation": "Vareniklin alfa4beta2 nikotinik reseptörlerde parsiyel agonisttir. Daha sınırlı dopaminerjik uyarı sağlar; nikotinik reseptör tamamen sessiz kalmaz.",
+    "file": "Drugs used in Asthma and COPD_Cigarette-Smoking_2026-2027.pdf",
+    "page": 64
+  },
+  {
+    "id": 95,
+    "q": "A statin lowers hepatocyte cholesterol synthesis. Which enzyme is directly inhibited?",
+    "options": [
+      "Pancreatic lipase",
+      "Acyl-CoA cholesterol acyltransferase",
+      "Lipoprotein lipase",
+      "HMG-CoA reductase",
+      "Cholesterol esterase"
+    ],
+    "answer": 3,
+    "explanation": "Statinler hız kısıtlayıcı HMG-CoA redüktaz basamağını inhibe eder. LPL'nin artırılması fibratların trigliserit düşürücü mekanizmasıdır.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 15
+  },
+  {
+    "id": 96,
+    "q": "How does reduced intracellular hepatic cholesterol translate into lower circulating LDL during statin treatment?",
+    "options": [
+      "Reduced conversion of cholesterol to bile acids as the sole mechanism",
+      "Direct dissolution of circulating LDL particles",
+      "Increased cell-surface LDL receptor expression",
+      "Inhibition of all intestinal fat absorption",
+      "Reduced hepatic LDL receptor expression"
+    ],
+    "answer": 2,
+    "explanation": "Hepatik kolesterol azalması LDL reseptörlerini artırır ve dolaşımdan LDL temizlenmesini hızlandırır. Bu, LDL partikülünün doğrudan parçalanması değildir.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 16
+  },
+  {
+    "id": 97,
+    "q": "A patient with severely deficient LDL receptor function has a smaller statin response. Which explanation fits the slides?",
+    "options": [
+      "Statins act only by inhibiting platelet aggregation",
+      "Part of the LDL-lowering effect depends on functioning LDL receptors",
+      "LDL receptors convert statins into active metabolites",
+      "LDL receptor deficiency prevents HMG-CoA from being synthesized",
+      "Statins require LDL receptors for intestinal absorption"
+    ],
+    "answer": 1,
+    "explanation": "Statinin önemli etkisi LDL reseptörü artışına dayanır. Reseptör eksikliği bu yanıtı sınırlar; ilacın emiliminin reseptöre bağlı olduğu anlamına gelmez.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 19
+  },
+  {
+    "id": 98,
+    "q": "A patient on simvastatin develops muscle pain after a strong CYP3A4 inhibitor is added. Which change best explains the increased myopathy risk?",
+    "options": [
+      "Reduced LDL receptor affinity caused by the antibiotic",
+      "Reduced statin exposure due to increased metabolism",
+      "Increased intestinal bile-acid sequestration",
+      "Increased statin exposure due to reduced metabolism",
+      "Enhanced renal secretion of statin metabolites"
+    ],
+    "answer": 3,
+    "explanation": "CYP3A4 inhibisyonu bu yolla metabolize edilen statinlerin düzeyini artırabilir. Bu farmakokinetik etkileşim miyopati/rabdomiyoliz riskini yükseltir.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 27
+  },
+  {
+    "id": 99,
+    "q": "Niacin reduces hepatic VLDL production partly by changing adipose tissue metabolism. Which change is responsible?",
+    "options": [
+      "Irreversible hepatic HMG-CoA reductase inhibition",
+      "Increased lipolysis and increased free-fatty-acid delivery",
+      "Increased bile-acid recycling to the liver",
+      "Direct intestinal cholesterol transporter blockade",
+      "Reduced lipolysis and reduced free-fatty-acid delivery to the liver"
+    ],
+    "answer": 4,
+    "explanation": "Niasin yağ dokusunda lipolizi azaltarak karaciğere gelen serbest yağ asidini ve TG/VLDL üretim substratını azaltır. Ezetimib bağırsak emilimini hedefler.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 33
+  },
+  {
+    "id": 100,
+    "q": "Aspirin given before niacin reduces flushing. Which mechanism explains this observation?",
+    "options": [
+      "Increased niacin renal clearance",
+      "Inhibition of prostaglandin-mediated flushing",
+      "Neutralization of circulating niacin",
+      "Restoration of peripheral alpha1 receptor sensitivity",
+      "Direct blockade of histamine H2 receptors"
+    ],
+    "answer": 1,
+    "explanation": "Niasin kızarması prostaglandin aracılıdır; aspirin bu sentezi azaltır. Bu yanıt klasik IgE alerjisini kanıtlamaz.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 35
+  },
+  {
+    "id": 101,
+    "q": "A patient with gout and impaired glucose tolerance is considered for niacin. Which adverse-effect combination is most relevant?",
+    "options": [
+      "Bradycardia and AV block",
+      "Hypouricemia and recurrent hypoglycemia",
+      "Hyperuricemia and worsening glucose tolerance",
+      "Bronchospasm and cholinergic diarrhea",
+      "Hypokalemia and metabolic alkalosis"
+    ],
+    "answer": 2,
+    "explanation": "Niasin ürat sekresyonunu azaltıp hiperürisemi yapabilir ve glukoz toleransını bozabilir. HDL artışı bu metabolik riskleri ortadan kaldırmaz.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 35
+  },
+  {
+    "id": 102,
+    "q": "Which mechanism best explains the triglyceride-lowering effect of fenofibrate?",
+    "options": [
+      "Direct inhibition of intestinal cholesterol uptake",
+      "Irreversible inhibition of platelet COX-1",
+      "Blockade of hepatic vitamin K recycling",
+      "Transcriptional upregulation of lipoprotein lipase activity",
+      "Selective binding of circulating LDL particles"
+    ],
+    "answer": 3,
+    "explanation": "Fibratlar LPL aracılı lipoprotein TG yıkımını artırır ve VLDL'yi azaltır. Ezetimib ise kolesterol emilimi üzerinden çalışır.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 36
+  },
+  {
+    "id": 103,
+    "q": "A patient develops biliary colic during fibrate treatment. Which drug effect contributes to gallstone risk?",
+    "options": [
+      "Suppressed intestinal bilirubin uptake",
+      "Reduced bile cholesterol content",
+      "Direct cysteinyl-leukotriene blockade",
+      "Increased renal calcium excretion",
+      "Increased biliary cholesterol excretion"
+    ],
+    "answer": 4,
+    "explanation": "Fibratlar safra kolesterol atılımını artırıp kolelitiazise yatkınlık oluşturabilir. Bu yan etki böbrek kalsiyum taşından farklıdır.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 38
+  },
+  {
+    "id": 104,
+    "q": "A nonabsorbed resin lowers LDL by binding bile acids in the intestine. Which hepatic response follows?",
+    "options": [
+      "Selective inhibition of platelet lipid synthesis",
+      "Decreased bile-acid synthesis with increased hepatic cholesterol stores",
+      "Direct inhibition of HMG-CoA reductase by absorbed resin",
+      "Increased conversion of cholesterol to bile acids and increased LDL uptake",
+      "Increased intestinal return of the resin–bile acid complex"
+    ],
+    "answer": 3,
+    "explanation": "Reçine-safra asidi kompleksi dışkıyla atılır; karaciğer yeni safra asidi üretmek için kolesterol kullanır ve LDL alımını artırır. Reçinenin sistemik emilimi gerekmez.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 41
+  },
+  {
+    "id": 105,
+    "q": "Warfarin is taken simultaneously with a bile-acid sequestrant and its effect becomes less reliable. Which interaction is most likely?",
+    "options": [
+      "Increased hepatic synthesis of protein C only",
+      "Competitive displacement from AT1 receptors",
+      "Increased platelet P2Y12 signaling",
+      "Direct irreversible inhibition of thrombin",
+      "Reduced intestinal absorption of warfarin"
+    ],
+    "answer": 4,
+    "explanation": "Safra asidi bağlayıcıları diğer ilaçları da bağlayıp emilimi azaltabilir. Slayt ilaçların reçineden ayrı zamanlarda alınmasını önerir.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 44
+  },
+  {
+    "id": 106,
+    "q": "Which lipid-lowering drug reduces delivery of dietary and biliary cholesterol from the intestine without acting as a bile-acid-binding resin?",
+    "options": [
+      "Cholestyramine",
+      "Ezetimibe",
+      "Niacin",
+      "Atorvastatin",
+      "Gemfibrozil"
+    ],
+    "answer": 1,
+    "explanation": "Ezetimib ince bağırsakta kolesterol emilimini seçici azaltır. Kolestiramin safra asitlerini bağlar, atorvastatin sentezi inhibe eder.",
+    "file": "Drugs used in dyslipidemia.pdf",
+    "page": 45
+  },
+  {
+    "id": 107,
+    "q": "An antiarrhythmic moderately slows phase 0 and prolongs phase 3 and action-potential duration. Which Vaughan Williams class fits best?",
+    "options": [
+      "Class IC",
+      "Class IA",
+      "Class IV",
+      "Class IB",
+      "Class II"
+    ],
+    "answer": 1,
+    "explanation": "Sınıf IA sodyum kanal blokajıyla iletimi yavaşlatır, repolarizasyonu da uzatır. IB aksiyon potansiyelini kısaltma, IC ise belirgin iletim yavaşlatma yönüyle ayrılır.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 31
+  },
+  {
+    "id": 108,
+    "q": "A patient develops arthralgia and myalgia after prolonged procainamide therapy. Which adverse effect is particularly associated with slow acetylation in the slide?",
+    "options": [
+      "Cinchonism",
+      "Cholesterol embolization",
+      "Drug-induced lupus-like syndrome",
+      "Pulmonary fibrosis with blue-gray skin",
+      "Cholinergic crisis"
+    ],
+    "answer": 2,
+    "explanation": "Prokainamid uzun kullanımda lupus benzeri sendrom yapabilir; yavaş asetilleyicilerde risk vurgulanır. Sinşonizm kinidinle, pulmoner/deri toksisitesi amiodaronla ilişkilidir.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 33
+  },
+  {
+    "id": 109,
+    "q": "A patient with renal failure accumulates N-acetylprocainamide. Which electrophysiologic problem is of particular concern?",
+    "options": [
+      "Complete loss of sodium-channel binding without toxicity",
+      "QT prolongation with torsades risk",
+      "Marked acceleration of the sinus funny current",
+      "Isolated muscarinic blockade without ECG changes",
+      "Selective shortening of atrial refractoriness without ventricular effects"
+    ],
+    "answer": 1,
+    "explanation": "Prokainamidin aktif metaboliti NAPA birikimi repolarizasyon/QT uzamasını artırabilir. Böbrek işlevi yalnız ana ilacın değil metabolitin maruziyetini de etkiler.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 33
+  },
+  {
+    "id": 110,
+    "q": "Which class IA drug is a poor fit for a patient with urinary retention and narrow-angle glaucoma because of prominent anticholinergic effects?",
+    "options": [
+      "Lidocaine",
+      "Mexiletine",
+      "Disopyramide",
+      "Adenosine",
+      "Procainamide"
+    ],
+    "answer": 2,
+    "explanation": "Disopiramidin antimuskarinik etkileri idrar retansiyonu ve dar açılı glokomu kötüleştirebilir. Aynı sınıfta olmak tüm yan etkilerin aynı olduğu anlamına gelmez.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 34
+  },
+  {
+    "id": 111,
+    "q": "Tinnitus-like cinchonism, diarrhea, and thrombocytopenia occur during antiarrhythmic therapy. Which drug is most likely?",
+    "options": [
+      "Verapamil",
+      "Flecainide",
+      "Procainamide",
+      "Sotalol",
+      "Quinidine"
+    ],
+    "answer": 4,
+    "explanation": "Tabloda kinidin için sinşonizm, ishal ve trombositopeni belirtilir. Prokainamidde lupus benzeri tablo daha ayırt edicidir.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 34
+  },
+  {
+    "id": 112,
+    "q": "A sodium-channel blocker binds preferentially to inactivated channels, dissociates rapidly, and tends to shorten action potentials. Which drug fits?",
+    "options": [
+      "Disopyramide",
+      "Lidocaine",
+      "Flecainide",
+      "Quinidine",
+      "Procainamide"
+    ],
+    "answer": 1,
+    "explanation": "Lidokain sınıf IB'dir; inaktive kanallara tercih ve hızlı ayrılma gösterir. IC ajanlar kanaldan daha yavaş ayrılır, IA repolarizasyonu uzatır.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 36
+  },
+  {
+    "id": 113,
+    "q": "Why is lidocaine generally given intravenously for ventricular arrhythmias rather than orally?",
+    "options": [
+      "Poor aqueous solubility preventing IV distribution",
+      "Extensive first-pass metabolism and very low oral bioavailability",
+      "Dependence on hepatic activation that occurs only after IV injection",
+      "Irreversible intestinal nicotinic receptor binding",
+      "Selective renal destruction after oral administration"
+    ],
+    "answer": 1,
+    "explanation": "Lidokainin belirgin ilk geçiş metabolizması oral biyoyararlanımı çok düşürür. Bu, oral analog meksiletinden önemli bir farkıdır.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 39
+  },
+  {
+    "id": 114,
+    "q": "After a rapid lidocaine bolus, an older patient develops paresthesias, slurred speech, and convulsions. Which toxicity pattern fits best?",
+    "options": [
+      "Drug-induced lupus",
+      "Prostaglandin-mediated flushing",
+      "Immune platelet destruction",
+      "Bradykinin-mediated angioedema",
+      "Dose-related neurologic toxicity"
+    ],
+    "answer": 4,
+    "explanation": "Lidokain toksisitesinde nörolojik belirtiler ön plandadır; hızlı bolus ve hassas hastalarda risk artar. Bu tablo tipik alerjik veya immün reaksiyon değildir.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 39
+  },
+  {
+    "id": 115,
+    "q": "Which drug is the orally used class IB analogue of lidocaine and can shorten the QT interval?",
+    "options": [
+      "Sotalol",
+      "Dofetilide",
+      "Flecainide",
+      "Mexiletine",
+      "Propafenone"
+    ],
+    "answer": 3,
+    "explanation": "Meksiletin oral sınıf IB ajandır ve QT'yi kısaltabilir. Sotalol ve dofetilid sınıf III olarak QT uzatma eğilimindedir.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 40
+  },
+  {
+    "id": 116,
+    "q": "A sodium-channel blocker has slow dissociation lasting more than 10 seconds and markedly slows phase 0. Which agent fits this class IC profile?",
+    "options": [
+      "Mexiletine",
+      "Flecainide",
+      "Procainamide",
+      "Esmolol",
+      "Lidocaine"
+    ],
+    "answer": 1,
+    "explanation": "Flekainid sınıf IC'dir ve sodyum kanalından yavaş ayrılır. Lidokain/meksiletin hızlı ayrılan IB, prokainamid orta özellikli IA ajanlardır.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 42
+  },
+  {
+    "id": 117,
+    "q": "A patient with prior infarction and coronary disease is considered for flecainide. Which issue in the slide argues against its use?",
+    "options": [
+      "Predictable irreversible renal failure at therapeutic doses",
+      "Proarrhythmic risk in coronary or structural heart disease",
+      "Loss of all sodium-channel activity in ischemic tissue",
+      "Mandatory severe hypoglycemia after the first dose",
+      "Selective blockade of platelet aggregation"
+    ],
+    "answer": 1,
+    "explanation": "Slayt flekainid için koroner hastalıkta proaritmi/ani kardiyak olay riskini vurgular. Antiaritmik olmak her zeminde güvenli olduğu anlamına gelmez.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 44
+  },
+  {
+    "id": 118,
+    "q": "Which electrophysiologic effect best explains beta blockers' control of sympathetically driven nodal tachyarrhythmias?",
+    "options": [
+      "Selective shortening of AV nodal refractoriness",
+      "Direct activation of cardiac ryanodine receptors",
+      "Increased sinus-node cAMP production",
+      "Increased phase 0 sodium influx in ventricular muscle",
+      "Reduced phase 4 depolarization and slower AV conduction"
+    ],
+    "answer": 4,
+    "explanation": "Beta blokajı sempatik uyarıyı azaltır, faz 4 eğimini ve AV iletimini yavaşlatır. Sınıf I gibi temel etkisi hızlı sodyum kanalı blokajı değildir.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 47
+  },
+  {
+    "id": 119,
+    "q": "A patient on a potassium-channel-blocking antiarrhythmic becomes hypokalemic and develops marked QT prolongation. Which arrhythmia is the characteristic concern?",
+    "options": [
+      "Atrial flutter with fixed normal ventricular repolarization",
+      "Sinus tachycardia from antimuscarinic activity",
+      "Torsades de pointes",
+      "Accelerated junctional rhythm from shortened refractoriness",
+      "Typical AV nodal re-entry without QT involvement"
+    ],
+    "answer": 2,
+    "explanation": "Potasyum kanal blokajı repolarizasyonu uzatır; hipokalemi torsades riskini artırır. Uzamış QT ile polimorfik VT ilişkisi burada ayırt edicidir.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 53
+  },
+  {
+    "id": 120,
+    "q": "An antiarrhythmic causes pulmonary infiltrates, thyroid dysfunction, and blue-gray skin discoloration. Which drug is most likely?",
+    "options": [
+      "Dofetilide",
+      "Amiodarone",
+      "Ibutilide",
+      "Adenosine",
+      "Sotalol"
+    ],
+    "answer": 1,
+    "explanation": "Amiodaronun akciğer, tiroid, karaciğer ve deri toksisiteleri ayırt edicidir. Sotalol daha çok beta blokajı ve QT/torsades riskiyle öne çıkar.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 58
+  },
+  {
+    "id": 121,
+    "q": "Why can amiodarone adverse effects and interactions persist long after discontinuation?",
+    "options": [
+      "A short half-life with permanent platelet acetylation",
+      "Exclusive confinement to plasma without tissue binding",
+      "Irreversible destruction of all cardiac potassium channels",
+      "Rapid renal elimination of an active parent drug",
+      "Extensive tissue distribution and a very long elimination half-life"
+    ],
+    "answer": 4,
+    "explanation": "Amiodaron yağ dokusuna yaygın dağılır ve yarı ömrü çok uzundur. İlacın kesilmesi doku depolarını hemen ortadan kaldırmaz.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 58
+  },
+  {
+    "id": 122,
+    "q": "An antiarrhythmic combines strong beta blockade with IKr inhibition and depends substantially on renal elimination. Which agent fits?",
+    "options": [
+      "Adenosine",
+      "Verapamil",
+      "Propafenone",
+      "Sotalol",
+      "Amiodarone"
+    ],
+    "answer": 3,
+    "explanation": "Sotalol beta bloker ve sınıf III özellikleri birlikte taşır; renal işlev doz aralığı açısından önemlidir. Amiodaronun dağılım/metabolizma profili farklıdır.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 58
+  },
+  {
+    "id": 123,
+    "q": "Hydrochlorothiazide is added to dofetilide therapy. Which concern is specifically listed in the drug-interaction table?",
+    "options": [
+      "Increased dofetilide levels and greater proarrhythmic risk",
+      "Complete loss of dofetilide's potassium-channel action",
+      "Selective reversal of dofetilide by vitamin K",
+      "Reduced dofetilide absorption by resin binding",
+      "Conversion of dofetilide into a class IB agent"
+    ],
+    "answer": 0,
+    "explanation": "Tablo hidroklorotiyazidin dofetilid düzeylerini artırdığını belirtir. QT uzatan ilaçta artmış maruziyet proaritmi açısından önemlidir; elektrolit kaybı da ek kaygıdır.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 59
+  },
+  {
+    "id": 124,
+    "q": "An older patient on digoxin develops reduced creatinine clearance. Which pharmacokinetic consequence is most likely?",
+    "options": [
+      "Accelerated clearance through CYP3A4 induction",
+      "Reduced exposure from increased first-pass metabolism",
+      "Accumulation because much of digoxin is eliminated unchanged by the kidney",
+      "Shortening of its half-life through increased renal secretion",
+      "Conversion of digoxin to an inactive intestinal resin"
+    ],
+    "answer": 2,
+    "explanation": "Digoksin büyük ölçüde değişmeden renal atılır; böbrek işlevi azalınca birikebilir. Dar terapötik aralık bu değişikliği klinik olarak önemli kılar.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 67
+  },
+  {
+    "id": 125,
+    "q": "In severe digoxin poisoning, what is the direct action of digoxin immune Fab?",
+    "options": [
+      "Blocking muscarinic receptors at the AV node",
+      "Reactivating Na/K-ATPase through ATP donation",
+      "Chelating all circulating calcium",
+      "Binding free digoxin and reducing its available concentration",
+      "Increasing digoxin absorption to redistribute it"
+    ],
+    "answer": 3,
+    "explanation": "Fab digoksine bağlanır ve serbest ilacı azaltır. Atropin gibi AV nodal muskarinik antagonizma yapmaz ve pompayı ATP vererek onarmaz.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 79
+  },
+  {
+    "id": 126,
+    "q": "A drug slows sinus pacemaker activity by inhibiting If without directly depressing myocardial contractility. Which drug fits?",
+    "options": [
+      "Metoprolol",
+      "Flecainide",
+      "Verapamil",
+      "Digoxin",
+      "Ivabradine"
+    ],
+    "answer": 4,
+    "explanation": "İvabradin SA düğümünün funny akımını hedefler ve diyastolik depolarizasyonu yavaşlatır. Verapamil/beta blokerlerden farklı olarak doğrudan negatif inotropi temel etkisi değildir.",
+    "file": "Drugs-Used-in-Cardiac-Arrhythmias_2026-2027.pdf",
+    "page": 84
+  },
+  {
+    "id": 127,
+    "q": "A ganglion blocker interrupts both sympathetic and parasympathetic transmission. Which receptor is its principal target?",
+    "options": [
+      "Bronchial beta2 receptors",
+      "Vascular alpha1 receptors",
+      "Skeletal-muscle nicotinic receptors",
+      "Cardiac M2 receptors",
+      "Neuronal nicotinic receptors"
+    ],
+    "answer": 4,
+    "explanation": "Otonom ganglionlarda Nn reseptörleri bulunur. Nöromüsküler kavşaktaki Nm blokajı somatik kas paralizisi oluşturur ve aynı hedef değildir.",
+    "file": "GANGLION BLOCKERS 26.pdf",
+    "page": 3
+  },
+  {
+    "id": 128,
+    "q": "After ganglionic blockade, heart rate rises even though sympathetic ganglia are also blocked. Why?",
+    "options": [
+      "Resting parasympathetic restraint of the heart has been removed",
+      "The drug is a direct beta1 agonist",
+      "Cardiac M2 receptors become irreversibly activated",
+      "Catecholamine synthesis is immediately increased",
+      "The sinus node switches from calcium to sodium depolarization"
+    ],
+    "answer": 0,
+    "explanation": "Kalpte istirahatte parasempatik ton baskındır. Her iki sistem bloke edilse de vagal frenin kalkması net taşikardi oluşturabilir.",
+    "file": "GANGLION BLOCKERS 26.pdf",
+    "page": 20
+  },
+  {
+    "id": 129,
+    "q": "Which vascular effect explains marked postural hypotension during ganglionic blockade?",
+    "options": [
+      "Direct mineralocorticoid receptor activation",
+      "Increased alpha1-mediated venoconstriction",
+      "Loss of sympathetic venous tone with pooling and reduced venous return",
+      "Selective blockade of cardiac muscarinic receptors only",
+      "Increased baroreflex-mediated arterial constriction"
+    ],
+    "answer": 2,
+    "explanation": "Venlerde sempatik ton kaybı göllenme ve venöz dönüş azalması yapar. Barorefleks telafisinin de kesilmesi postüral sorunu ağırlaştırır.",
+    "file": "GANGLION BLOCKERS 26.pdf",
+    "page": 20
+  },
+  {
+    "id": 130,
+    "q": "Norepinephrine causes tachycardia rather than reflex bradycardia after ganglionic blockade. Which explanation is most appropriate?",
+    "options": [
+      "The baroreflex is interrupted while direct cardiac adrenergic effects remain",
+      "Norepinephrine no longer constricts vascular smooth muscle",
+      "The ganglion blocker directly activates cardiac M2 receptors",
+      "Alpha1 receptors have become beta2 receptors",
+      "Norepinephrine has been converted into acetylcholine"
+    ],
+    "answer": 0,
+    "explanation": "Ganglion blokajı refleks yolu keser; efektör organdaki adrenerjik reseptörler yanıt verebilir. Bu nedenle doğrudan beta1 etkisi refleks bradikardiyle maskelenmeyebilir.",
+    "file": "GANGLION BLOCKERS 26.pdf",
+    "page": 12
+  },
+  {
+    "id": 131,
+    "q": "Why can a ganglion blocker reduce sweating despite sweating being sympathetically controlled?",
+    "options": [
+      "Ganglion blockers selectively destroy eccrine glands",
+      "Sympathetic cholinergic pathways still require ganglionic nicotinic transmission",
+      "Sweat glands are supplied only by parasympathetic neurons",
+      "Sweat secretion depends on skeletal-muscle Nm receptors",
+      "Sweat glands require circulating angiotensin II for each secretory event"
+    ],
+    "answer": 1,
+    "explanation": "Ter bezine giden sempatik yolun ganglionunda Nn iletimi vardır; postganglionik lif ACh kullanır. Sempatik olması her sinapsın adrenerjik olduğu anlamına gelmez.",
+    "file": "GANGLION BLOCKERS 26.pdf",
+    "page": 21
+  },
+  {
+    "id": 132,
+    "q": "A ganglion blocker causes constipation and urinary retention. Which loss of baseline activity best explains both?",
+    "options": [
+      "Renal beta1 activation of detrusor contraction",
+      "Central dopamine inhibition of all autonomic output",
+      "Somatic Nm stimulation of intestinal smooth muscle",
+      "Sympathetic alpha1 stimulation of both organs",
+      "Parasympathetic support of gastrointestinal and bladder function"
+    ],
+    "answer": 4,
+    "explanation": "GI ve mesane işlevinde parasempatik ton önemlidir. Ganglion blokajı motiliteyi ve işemeyi azaltabilir; etkiler organın baskın tonuna göre değişir.",
+    "file": "GANGLION BLOCKERS 26.pdf",
+    "page": 20
+  },
+  {
+    "id": 133,
+    "q": "Botulinum toxin improves focal blepharospasm by acting at which step of neuromuscular transmission?",
+    "options": [
+      "Opening of skeletal-muscle ryanodine receptors",
+      "Vesicular acetylcholine release from the nerve ending",
+      "Synthesis of acetylcholine from choline and acetyl-CoA",
+      "Hydrolysis of acetylcholine in the synaptic cleft",
+      "Acetylcholine binding to postsynaptic Nm receptors"
+    ],
+    "answer": 1,
+    "explanation": "Botulinum toksini vezikül füzyon/salınım mekanizmasını bozar. Kürar benzeri ilaçlar reseptörde, AChE inhibitörleri ise yıkım basamağında etkilidir.",
+    "file": "INTRODUCTION TO AUTONOMIC NERVOUS SYSTEM PHARMACOLOGY 26.pdf",
+    "page": 12
+  },
+  {
+    "id": 134,
+    "q": "A receptor produces rapid depolarization through a ligand-gated cation channel rather than a G-protein cascade. Which receptor fits?",
+    "options": [
+      "M1",
+      "M2",
+      "Nn",
+      "M3",
+      "Alpha1"
+    ],
+    "answer": 2,
+    "explanation": "Nikotinik reseptör ligand kapılı iyon kanalıdır. Muskarinik ve adrenerjik reseptörler G protein aracılı sinyal oluşturur.",
+    "file": "INTRODUCTION TO AUTONOMIC NERVOUS SYSTEM PHARMACOLOGY 26.pdf",
+    "page": 15
+  },
+  {
+    "id": 135,
+    "q": "Muscarinic stimulation slows the SA node by increasing potassium conductance and reducing cAMP signaling. Which receptor coupling fits?",
+    "options": [
+      "Nn–Gq",
+      "Beta1–Gi",
+      "M3–Gi",
+      "M2–Gi",
+      "M1–Gs"
+    ],
+    "answer": 3,
+    "explanation": "M2 Gi ile eşleşir; potasyum kanalı açılması ve cAMP azalması kalbi yavaşlatır. Beta1 ise Gs ile hızlandırıcı yönde etki eder.",
+    "file": "INTRODUCTION TO AUTONOMIC NERVOUS SYSTEM PHARMACOLOGY 26.pdf",
+    "page": 15
+  },
+  {
+    "id": 136,
+    "q": "A presynaptic drug reduces norepinephrine release by activating an inhibitory autoreceptor. Which receptor–signal pair fits?",
+    "options": [
+      "D1–Gi with reduced cAMP",
+      "Alpha1–Gs with increased cAMP",
+      "Beta2–Gq with increased calcium",
+      "Alpha2–Gi with reduced cAMP",
+      "Beta1–Gi with reduced IP3"
+    ],
+    "answer": 3,
+    "explanation": "Presinaptik alfa2 Gi üzerinden salınımı frenler. Alfa1 çoğunlukla postsinaptik Gq, beta reseptörleri Gs ile eşleşir.",
+    "file": "INTRODUCTION TO AUTONOMIC NERVOUS SYSTEM PHARMACOLOGY 26.pdf",
+    "page": 18
+  },
+  {
+    "id": 137,
+    "q": "A vascular alpha1 agonist contracts smooth muscle through which signaling pathway?",
+    "options": [
+      "Inhibition of guanylyl cyclase by nitric oxide",
+      "Gi-mediated opening of cardiac potassium channels",
+      "Gq–IP3/DAG with increased intracellular calcium",
+      "Direct ligand-gated sodium influx through Nm",
+      "Gs–cAMP with reduced intracellular calcium"
+    ],
+    "answer": 2,
+    "explanation": "Alfa1 Gq/IP3-DAG yoluyla hücre içi kalsiyumu artırır. Beta2'nin Gs/cAMP yolu düz kasta gevşeme yönündedir.",
+    "file": "INTRODUCTION TO AUTONOMIC NERVOUS SYSTEM PHARMACOLOGY 26.pdf",
+    "page": 18
+  },
+  {
+    "id": 138,
+    "q": "Acetylcholine dilates a vessel with intact endothelium. Which receptor-associated endothelial mediator explains the effect?",
+    "options": [
+      "Beta1-dependent renin release",
+      "Nm-dependent calcium sequestration",
+      "M2-dependent norepinephrine release",
+      "Alpha1-dependent endothelin release",
+      "M3-dependent nitric oxide production"
+    ],
+    "answer": 4,
+    "explanation": "Endotelyal M3 uyarısı NO üretimini artırır ve komşu düz kası gevşetir. Bu nedenle ACh'nin damar etkisi yalnız düz kas kontraksiyonuyla açıklanmaz.",
+    "file": "INTRODUCTION TO AUTONOMIC NERVOUS SYSTEM PHARMACOLOGY 26.pdf",
+    "page": 24
+  },
+  {
+    "id": 139,
+    "q": "Which receptor activation contracts the radial iris muscle and dilates the pupil?",
+    "options": [
+      "Alpha1",
+      "Nn at the motor end plate",
+      "M3",
+      "Beta1",
+      "M2"
+    ],
+    "answer": 0,
+    "explanation": "Radyal kas alfa1 uyarısıyla kasılır ve midriyazis yapar. M3 sfinkter kasını kasarak miyozise yol açar.",
+    "file": "INTRODUCTION TO AUTONOMIC NERVOUS SYSTEM PHARMACOLOGY 26.pdf",
+    "page": 20
+  },
+  {
+    "id": 140,
+    "q": "A drug increases renin release and cardiac contractile force through a shared receptor subtype. Which subtype fits?",
+    "options": [
+      "Alpha2",
+      "Alpha1",
+      "Beta3",
+      "Beta2",
+      "Beta1"
+    ],
+    "answer": 4,
+    "explanation": "Beta1 kalpte ve jukstaglomerüler aparatta bulunur; kontraktilite ve renin salınımını artırır. Beta3 daha çok lipoliz/mesane gibi farklı hedeflerle ilişkilidir.",
+    "file": "INTRODUCTION TO AUTONOMIC NERVOUS SYSTEM PHARMACOLOGY 26.pdf",
+    "page": 27
+  },
+  {
+    "id": 141,
+    "q": "A traveler needs an antimuscarinic with central action and a transdermal formulation for motion sickness. Which drug fits?",
+    "options": [
+      "Scopolamine",
+      "Ipratropium",
+      "Trospium",
+      "Tiotropium",
+      "Glycopyrrolate"
+    ],
+    "answer": 0,
+    "explanation": "Skopolamin merkezi etkili tersiyer amindir ve kulak arkasına transdermal uygulanabilir. Kuaterner ajanların CNS geçişi daha sınırlıdır.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 5
+  },
+  {
+    "id": 142,
+    "q": "Which antimuscarinic is least likely to cause central effects because of its quaternary ammonium structure?",
+    "options": [
+      "Scopolamine",
+      "Oxybutynin",
+      "Glycopyrrolate",
+      "Benztropine",
+      "Atropine"
+    ],
+    "answer": 2,
+    "explanation": "Glikopirolat kuaterner yapısıyla CNS'ye az geçer. Atropin/skopolamin gibi tersiyer ajanlar kan-beyin bariyerini daha kolay aşar.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 10
+  },
+  {
+    "id": 143,
+    "q": "Atropine prevents acetylcholine-mediated IP3 formation and inhibition of adenylyl cyclase. What is the unifying mechanism?",
+    "options": [
+      "Blockade of neuronal nicotinic channels",
+      "Irreversible inhibition of acetylcholinesterase",
+      "Competitive antagonism at muscarinic receptors",
+      "Inhibition of acetylcholine vesicle fusion",
+      "Direct activation of beta2 adrenoceptors"
+    ],
+    "answer": 2,
+    "explanation": "Atropin farklı muskarinik alt tiplerde ACh ile yarışır. Böylece Gq ve Gi üzerinden oluşan farklı yanıtları engeller; enzim inhibitörü değildir.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 13
+  },
+  {
+    "id": 144,
+    "q": "At modest atropine exposure, which effect is expected to occur more readily than profound suppression of gastric acid secretion?",
+    "options": [
+      "Skeletal-muscle paralysis",
+      "Complete inhibition of gastric acid output",
+      "Direct inhibition of aldosterone release",
+      "Complete autonomic ganglion blockade",
+      "Dry mouth from reduced salivary secretion"
+    ],
+    "answer": 4,
+    "explanation": "Tükürük, bronş ve ter bezleri atropine daha duyarlıdır; gastrik asit salgısı daha az duyarlıdır. Bu nedenle tüm organ etkileri aynı dozda eşit değildir.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 15
+  },
+  {
+    "id": 145,
+    "q": "An antimuscarinic produces a dilated pupil and loss of near accommodation. Which muscle effects explain the combination?",
+    "options": [
+      "Blocked radial contraction and activated ciliary contraction",
+      "Blocked sphincter contraction and blocked ciliary-muscle contraction",
+      "Activated radial contraction with preserved ciliary contraction",
+      "Activated sphincter contraction and activated ciliary contraction",
+      "Blocked extraocular Nm receptors with intact iris function"
+    ],
+    "answer": 1,
+    "explanation": "Muskarinik blokaj pupilla sfinkterini ve siliyer kası etkiler; midriyazis ve siklopleji gelişir. Alfa1 agonist midriyazis yapabilir fakat aynı doğrudan sikloplejiyi yapmaz.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 16
+  },
+  {
+    "id": 146,
+    "q": "Why can atropine precipitate a problem in a susceptible patient with a narrow anterior chamber angle?",
+    "options": [
+      "It lowers intraocular pressure by activating alpha2 receptors",
+      "Miosis mechanically closes the angle",
+      "It increases trabecular outflow through ciliary contraction",
+      "Mydriasis can worsen angle closure and raise intraocular pressure",
+      "It inhibits aqueous formation through carbonic anhydrase blockade"
+    ],
+    "answer": 3,
+    "explanation": "Antimuskarinik midriyazis dar açılı hastada açı kapanmasını tetikleyebilir. Pilokarpin gibi miyotik etki veya dorzolamid gibi aköz üretim azalması beklenmez.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 16
+  },
+  {
+    "id": 147,
+    "q": "A patient with high vagal tone has sinus bradycardia and AV nodal delay. Which atropine effect is expected?",
+    "options": [
+      "Selective widening of ventricular QRS without nodal change",
+      "Inhibition of ventricular Na/K-ATPase",
+      "Reduced rate with prolonged PR interval",
+      "Increased vagal acetylcholine release as the main therapeutic action",
+      "Increased rate and improved AV conduction"
+    ],
+    "answer": 4,
+    "explanation": "Atropin vagal muskarinik etkiyi kaldırarak SA hızını ve AV iletimini artırabilir. His-Purkinje düzeyindeki blok aynı şekilde yanıt vermeyebilir.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 22
+  },
+  {
+    "id": 148,
+    "q": "An older man with bladder outlet obstruction develops retention after an antimuscarinic. Which action contributes?",
+    "options": [
+      "Reduced detrusor contraction",
+      "Increased detrusor muscarinic stimulation",
+      "Selective relaxation of the urethral outlet without bladder effects",
+      "Increased acetylcholine availability at M3 receptors",
+      "Direct alpha1 blockade in the prostate"
+    ],
+    "answer": 0,
+    "explanation": "Antimuskarinikler detrusor kasılmasını azaltır. Çıkış obstrüksiyonu olan hastada bu etki retansiyonu kötüleştirebilir; alfa1 bloker etkisiyle karıştırılmamalıdır.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 28
+  },
+  {
+    "id": 149,
+    "q": "A child exposed to an antimuscarinic becomes hot and dry. Which autonomic pathway has been functionally blocked?",
+    "options": [
+      "AT1 signaling in cutaneous capillaries",
+      "Alpha1 signaling at all sweat glands",
+      "Beta2 signaling at parasympathetic sweat glands",
+      "Muscarinic signaling at sympathetically innervated sweat glands",
+      "Nm signaling at eccrine gland cells"
+    ],
+    "answer": 3,
+    "explanation": "Ter bezleri sempatik ama kolinerjik innervasyon alır. Muskarinik blokaj terlemeyi azaltır ve ısı kaybını bozabilir.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 28
+  },
+  {
+    "id": 150,
+    "q": "For a retinal examination, shorter ocular action is preferred over atropine's prolonged effect. Which agent fits the lecture?",
+    "options": [
+      "Pilocarpine",
+      "Scopolamine",
+      "Tropicamide",
+      "Neostigmine",
+      "Bethanechol"
+    ],
+    "answer": 2,
+    "explanation": "Tropikamid kısa etkili midriyatik/sikloplejik seçenektir. Pilokarpin miyozis yapar; atropinin oküler etkisi günler sürebilir.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 31
+  },
+  {
+    "id": 151,
+    "q": "After prostate surgery, a patient has urgency due to detrusor overactivity rather than persistent outlet obstruction. Which drug can reduce bladder contractions?",
+    "options": [
+      "Darifenacin",
+      "Bethanechol",
+      "Neostigmine",
+      "Phenylephrine",
+      "Pyridostigmine"
+    ],
+    "answer": 0,
+    "explanation": "Darifenasin M3 antagonizmasıyla detrusor aktivitesini azaltır. Bethanekol ve AChE inhibitörleri kolinerjik kasılmayı artırır; tanıda obstrüksiyon ayrımı önemlidir.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 35
+  },
+  {
+    "id": 152,
+    "q": "Which cluster most strongly supports antimuscarinic toxicity rather than organophosphate poisoning?",
+    "options": [
+      "Dry skin, mydriasis, urinary retention, and delirium",
+      "Lacrimation, bradycardia, fasciculations, and diarrhea",
+      "Salivation, miosis, wheeze, and muscle weakness",
+      "Bronchial secretions, sweating, vomiting, and abdominal cramps",
+      "Sweating, miosis, diarrhea, and bronchorrhea"
+    ],
+    "answer": 0,
+    "explanation": "Kuru-sıcak deri, midriyazis, retansiyon ve deliryum antimuskarinik örüntüdür. Organofosfatlarda ıslak sekresyonlar, miyozis ve nikotinik güçsüzlük öne çıkar.",
+    "file": "PARASYMPATHOLITIC DRUGS 26 (1).pdf",
+    "page": 45
+  },
+  {
+    "id": 153,
+    "q": "Which choline ester resists cholinesterase hydrolysis and has muscarinic but negligible nicotinic activity?",
+    "options": [
+      "Acetylcholine",
+      "Carbachol",
+      "Bethanechol",
+      "Physostigmine",
+      "Edrophonium"
+    ],
+    "answer": 2,
+    "explanation": "Bethanekol hidrolize dirençli ve muskarinik etkili doğrudan agonisttir. Karbakol de dirençlidir ancak nikotinik aktivitesi belirgindir; son iki seçenek AChE inhibitörüdür.",
+    "file": "PARASYMPATHOMIMETICS 26.pdf",
+    "page": 4
+  },
+  {
+    "id": 154,
+    "q": "Which directly acting choline ester has both muscarinic and nicotinic activity with negligible cholinesterase susceptibility?",
+    "options": [
+      "Neostigmine",
+      "Carbachol",
+      "Atropine",
+      "Methacholine",
+      "Bethanechol"
+    ],
+    "answer": 1,
+    "explanation": "Karbakol hem M hem N aktivitesi gösterir ve hidrolize dirençlidir. Bethanekol muskarinik seçicilikle, metakolin ise daha fazla hidroliz duyarlılığıyla ayrılır.",
+    "file": "PARASYMPATHOMIMETICS 26.pdf",
+    "page": 4
+  },
+  {
+    "id": 155,
+    "q": "Why do quaternary choline esters generally have limited CNS penetration compared with pilocarpine?",
+    "options": [
+      "Irreversible inhibition of the blood–brain barrier",
+      "Greater lipid solubility and neutral charge",
+      "Greater hydrophilicity and persistent charge",
+      "Faster conversion to central dopamine",
+      "Selective binding to brain albumin"
+    ],
+    "answer": 2,
+    "explanation": "Kuaterner yük ve hidrofilik yapı bariyer geçişini sınırlar. Pilokarpin tersiyer amin olduğundan CNS'ye daha kolay geçebilir.",
+    "file": "PARASYMPATHOMIMETICS 26.pdf",
+    "page": 7
+  },
+  {
+    "id": 156,
+    "q": "Muscarinic stimulation slows cardiac pacemaker activity through which ion-current change?",
+    "options": [
+      "Reduced potassium conductance and increased inward calcium current",
+      "Increased fast sodium current with shortened AV refractoriness",
+      "Inhibition of all potassium efflux with prolonged ventricular plateau",
+      "Activation of skeletal-muscle nicotinic sodium channels",
+      "Increased potassium conductance and reduced inward calcium current"
+    ],
+    "answer": 4,
+    "explanation": "M2 uyarısı K iletkenliğini artırır, kalsiyum ve funny akımı azaltabilir. Net etki nodal aktivitenin ve iletimin yavaşlamasıdır.",
+    "file": "PARASYMPATHOMIMETICS 26.pdf",
+    "page": 9
+  },
+  {
+    "id": 157,
+    "q": "A patient has postoperative nonobstructive urinary retention. Which drug directly stimulates muscarinic receptors to increase bladder emptying?",
+    "options": [
+      "Bethanechol",
+      "Tamsulosin",
+      "Oxybutynin",
+      "Pralidoxime",
+      "Mirabegron"
+    ],
+    "answer": 0,
+    "explanation": "Bethanekol detrusor kasılmasını artıran doğrudan muskarinik agonisttir. Obstrüksiyon dışlanmalıdır; oksibutinin ve mirabegron detrusoru gevşetme yönünde çalışır.",
+    "file": "PARASYMPATHOMIMETICS 26.pdf",
+    "page": 19
+  },
+  {
+    "id": 158,
+    "q": "A patient with reduced salivary secretion needs a directly acting cholinomimetic that stimulates secretions. Which agent fits?",
+    "options": [
+      "Glycopyrrolate",
+      "Tiotropium",
+      "Scopolamine",
+      "Tropicamide",
+      "Pilocarpine"
+    ],
+    "answer": 4,
+    "explanation": "Pilokarpin salgıları artıran muskarinik agonisttir. Diğer seçenekler muskarinik antagonist olup ağız kuruluğunu artırabilir.",
+    "file": "PARASYMPATHOMIMETICS 26.pdf",
+    "page": 21
+  },
+  {
+    "id": 159,
+    "q": "An inhaled agent is used to provoke bronchial hyperresponsiveness during a diagnostic test rather than to relieve bronchospasm. Which drug is it?",
+    "options": [
+      "Ipratropium",
+      "Budesonide",
+      "Albuterol",
+      "Methacholine",
+      "Formoterol"
+    ],
+    "answer": 3,
+    "explanation": "Metakolin muskarinik agonist olarak bronkokonstriksiyon provokasyonunda kullanılır. Beta2 agonist ve antimuskarinik bronkodilatörlerin amacı tersidir.",
+    "file": "PARASYMPATHOMIMETICS 26.pdf",
+    "page": 24
+  },
+  {
+    "id": 160,
+    "q": "Which patient feature most strongly argues against stimulating gastrointestinal smooth muscle with a cholinomimetic?",
+    "options": [
+      "Mechanical bowel obstruction",
+      "Postoperative nonobstructive atony",
+      "Need for pharmacologic miosis",
+      "Neurogenic bladder atony without obstruction",
+      "Reduced salivary secretion"
+    ],
+    "answer": 0,
+    "explanation": "Mekanik obstrüksiyonda kasılmayı artırmak uygun değildir. Atoni gibi işlevsel yetersizlik ile fiziksel tıkanıklık ayrımı tedavi seçimini değiştirir.",
+    "file": "PARASYMPATHOMIMETICS 26.pdf",
+    "page": 27
+  },
+  {
+    "id": 161,
+    "q": "A prescription contains a drug name, a strength, a quantity to dispense, and the phrase 'Take one tablet by mouth each morning.' Which component contains this final instruction?",
+    "options": [
+      "Superscription",
+      "Signa",
+      "Prescriber's registration number",
+      "Inscription",
+      "Subscription"
+    ],
+    "answer": 1,
+    "explanation": "Signa hastanın ilacı nasıl kullanacağını belirtir. İlaç adı ve gücü inscription, eczacıya hazırlama veya verme talimatı subscription bölümündedir.",
+    "file": "Pharmacology case studies.pdf",
+    "page": 5
+  },
+  {
+    "id": 162,
+    "q": "A patient develops wheezing and vivid nightmares shortly after starting propranolol for hypertension. Which combination best explains both adverse effects?",
+    "options": [
+      "Beta1 selectivity and exclusion from the central nervous system",
+      "Alpha1 blockade and inhibition of renal renin release",
+      "Beta2 blockade and penetration into the central nervous system",
+      "Calcium-channel blockade and peripheral venodilation",
+      "Muscarinic blockade and inhibition of platelet aggregation"
+    ],
+    "answer": 2,
+    "explanation": "Propranololün beta2 blokajı bronkospazma, lipofilik yapısıyla merkezi sinir sistemine geçmesi uyku bozukluklarına katkıda bulunur. Beta1 seçiciliği bu iki bulguyu birlikte açıklamaz.",
+    "file": "Pharmacology case studies.pdf",
+    "page": 11
+  },
+  {
+    "id": 163,
+    "q": "A patient with diabetes, hypertension, and albuminuria needs an antihypertensive that also targets angiotensin-mediated glomerular pressure. Which option best fits this goal?",
+    "options": [
+      "Lisinopril",
+      "Doxazosin",
+      "Metoprolol",
+      "Hydrochlorothiazide",
+      "Nifedipine"
+    ],
+    "answer": 0,
+    "explanation": "Lisinopril ACE inhibisyonuyla anjiyotensin II etkisini ve efferent arteriyol tonusunu azaltır. Diğer seçenekler kan basıncını düşürse de bu özgül mekanizmayı sağlamaz.",
+    "file": "Pharmacology case studies.pdf",
+    "page": 12
+  },
+  {
+    "id": 164,
+    "q": "Among the following drugs, which lowers blood pressure through a central sympatholytic metabolite and is an established option during pregnancy?",
+    "options": [
+      "Furosemide",
+      "Hydrochlorothiazide",
+      "Methyldopa",
+      "Lisinopril",
+      "Losartan"
+    ],
+    "answer": 2,
+    "explanation": "Metildopanın aktif metaboliti santral alfa2 etkisiyle sempatik çıkışı azaltır. ACE inhibitörleri ve ARB'ler gebelikte fetal risk taşır; diüretikler bu santral mekanizmaya sahip değildir.",
+    "file": "Pharmacology case studies.pdf",
+    "page": 16
+  },
+  {
+    "id": 165,
+    "q": "A ventricle has an end-diastolic volume of 160 mL and an end-systolic volume of 104 mL. Which ejection fraction follows from these measurements?",
+    "options": [
+      "35%",
+      "25%",
+      "54%",
+      "46%",
+      "65%"
+    ],
+    "answer": 0,
+    "explanation": "Atım hacmi 160−104=56 mL, ejeksiyon fraksiyonu 56/160=0,35 yani %35'tir. End-sistolik hacmin end-diyastolik hacme oranı ejeksiyon fraksiyonu değildir.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 6
+  },
+  {
+    "id": 166,
+    "q": "A drug selectively inhibits SERCA in a cardiomyocyte. Which immediate process would be most directly impaired?",
+    "options": [
+      "Reuptake of cytosolic calcium into the sarcoplasmic reticulum",
+      "Calcium entry through sarcolemmal L-type channels",
+      "Calcium extrusion through the sodium-calcium exchanger",
+      "Sodium extrusion by the sodium-potassium ATPase",
+      "Calcium-induced calcium release through ryanodine receptors"
+    ],
+    "answer": 0,
+    "explanation": "SERCA sitozolik kalsiyumu sarkoplazmik retikuluma geri taşır ve gevşemeye katkı sağlar. RyR kalsiyum salınımını, L tipi kanal ise hücre dışından girişini sağlar.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 17
+  },
+  {
+    "id": 167,
+    "q": "A patient with heart failure loses several kilograms of excess fluid after furosemide is added. Which conclusion is most justified by this response alone?",
+    "options": [
+      "Congestion has improved, but the response does not establish a survival benefit",
+      "Aldosterone receptors have been directly antagonized",
+      "Myocardial contractility has increased through phosphodiesterase inhibition",
+      "Ventricular remodeling has been reversed through beta1 blockade",
+      "Neprilysin inhibition has increased circulating natriuretic peptides"
+    ],
+    "answer": 0,
+    "explanation": "Loop diüretikleri sıvı yükünü ve konjesyon belirtilerini azaltır. Kilo kaybı tek başına mortalite yararını veya hastalığın yeniden şekillenmesinin düzeldiğini göstermez.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 24
+  },
+  {
+    "id": 168,
+    "q": "A patient receiving an SGLT2 inhibitor for heart failure develops a genital fungal infection. Which drug effect most directly helps explain this adverse event?",
+    "options": [
+      "Increased urinary uric acid precipitation",
+      "Reduced distal sodium delivery",
+      "Reduced urinary calcium excretion",
+      "Increased urinary glucose delivery",
+      "Increased urinary bicarbonate delivery"
+    ],
+    "answer": 3,
+    "explanation": "SGLT2 inhibisyonu glukozüri yapar; glukozdan zengin ortam genital mantar enfeksiyonlarına yatkınlık sağlar. Bu etki karbonik anhidraz inhibisyonunun bikarbonatürisinden farklıdır.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 25
+  },
+  {
+    "id": 169,
+    "q": "Hydralazine is combined with isosorbide dinitrate in a patient with heart failure. Which complementary vascular actions are intended?",
+    "options": [
+      "Arteriolar dilation plus direct beta1 stimulation",
+      "Venous dilation plus direct mineralocorticoid blockade",
+      "Arteriolar dilation plus predominantly venous dilation",
+      "Venous constriction plus coronary vasoconstriction",
+      "Arteriolar constriction plus reduced sinus-node firing"
+    ],
+    "answer": 2,
+    "explanation": "Hidralazin başlıca arteriyolleri genişleterek afterload'u, nitrat venöz dilatasyonla preload'u azaltır. Kombinasyon doğrudan beta1 uyarımı veya mineralokortikoid blokajı yapmaz.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 31
+  },
+  {
+    "id": 170,
+    "q": "Sacubitril is added as part of an angiotensin receptor–neprilysin inhibitor regimen. Which peptide pathway is directly augmented by inhibiting neprilysin?",
+    "options": [
+      "Renin enzymatic activity",
+      "Natriuretic peptide signaling",
+      "Angiotensinogen synthesis",
+      "Beta1 receptor signaling",
+      "Endothelin receptor activation"
+    ],
+    "answer": 1,
+    "explanation": "Neprilizin natriüretik peptidleri parçalar; inhibisyonu bunların etkisini artırır. Valsartan ise kombinasyonun AT1 reseptörünü bloke eden bileşenidir.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 38
+  },
+  {
+    "id": 171,
+    "q": "Which pairing correctly assigns the two components of sacubitril/valsartan to their pharmacologic roles?",
+    "options": [
+      "Sacubitril: aldosterone receptor blockade; valsartan: ACE inhibition",
+      "Sacubitril: ACE inhibition; valsartan: renin inhibition",
+      "Sacubitril: renin inhibition; valsartan: aldosterone receptor blockade",
+      "Sacubitril: AT1 receptor blockade; valsartan: neprilysin inhibition",
+      "Sacubitril: neprilysin inhibition; valsartan: AT1 receptor blockade"
+    ],
+    "answer": 4,
+    "explanation": "Sakubitrilin aktif metaboliti neprilizini inhibe eder; valsartan AT1 antagonistidir. Kombinasyon ACE inhibitörü veya doğrudan renin inhibitörü içermez.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 38
+  },
+  {
+    "id": 172,
+    "q": "A clinically stable patient with chronic systolic heart failure is starting an evidence-based beta-blocker. Which approach best reflects the pharmacologic concern at initiation?",
+    "options": [
+      "Start with a low dose and increase gradually as tolerated",
+      "Give only as needed when peripheral edema increases",
+      "Start at the target dose to maximize immediate positive inotropy",
+      "Use a loading dose to produce rapid diuresis",
+      "Titrate until resting tachycardia appears"
+    ],
+    "answer": 0,
+    "explanation": "Beta blokajının erken negatif inotrop etkisi nedeniyle stabil hastada düşük dozla başlanıp toleransa göre artırılır. Kronik yarar, akut pozitif inotropi veya doğrudan diürez anlamına gelmez.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 40
+  },
+  {
+    "id": 173,
+    "q": "An intravenous inodilator raises cardiomyocyte cAMP without directly stimulating beta receptors. Which mechanism best fits milrinone?",
+    "options": [
+      "Blockade of L-type calcium channels",
+      "Inhibition of sodium-potassium ATPase",
+      "Activation of alpha1 receptors",
+      "Inhibition of phosphodiesterase 5",
+      "Inhibition of phosphodiesterase 3"
+    ],
+    "answer": 4,
+    "explanation": "Milrinon PDE3 inhibisyonuyla cAMP yıkımını azaltır; kalpte inotropi, damarda gevşeme oluşturur. Dobutamin ise reseptör üzerinden beta adrenerjik uyarı sağlar.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 43
+  },
+  {
+    "id": 174,
+    "q": "After milrinone improves cardiac output, a patient develops ventricular ectopy. Which change links its desired and adverse cardiac effects?",
+    "options": [
+      "Increased cAMP-dependent intracellular calcium availability",
+      "Reduced angiotensin II production in the circulation",
+      "Increased vagal inhibition of atrioventricular conduction",
+      "Reduced funny-current activity in the sinus node",
+      "Reduced calcium entry through L-type channels"
+    ],
+    "answer": 0,
+    "explanation": "PDE3 inhibisyonunun cAMP ve kalsiyum artışı kontraktiliteyi artırırken ventriküler aritmi riskine de katkı sağlar. Bu mekanizma ivabradin veya vagal AV yavaşlamasından farklıdır.",
+    "file": "Pharmacotherapy of congestive heart failure_2026-2027.pdf",
+    "page": 43
+  },
+  {
+    "id": 175,
+    "q": "Which sympathomimetic increases synaptic norepinephrine primarily by promoting transmitter release rather than by directly activating adrenergic receptors?",
+    "options": [
+      "Epinephrine",
+      "Isoproterenol",
+      "Dobutamine",
+      "Phenylephrine",
+      "Tyramine"
+    ],
+    "answer": 4,
+    "explanation": "Tiramin indirekt etkiyle depolanmış noradrenalin salınımını artırır. Diğer seçenekler temel olarak reseptörleri doğrudan uyaran agonistlerdir.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 4
+  },
+  {
+    "id": 176,
+    "q": "Why is swallowed epinephrine unsuitable when a rapid, reliable systemic catecholamine effect is required?",
+    "options": [
+      "Extensive presystemic metabolism limits oral bioavailability",
+      "Plasma cholinesterase rapidly hydrolyzes its ester bond",
+      "Irreversible binding to intestinal alpha receptors prevents absorption",
+      "Conversion to an inactive glucuronide occurs only after brain entry",
+      "Renal excretion removes the entire dose before absorption"
+    ],
+    "answer": 0,
+    "explanation": "Adrenalin gastrointestinal ve hepatik metabolizma nedeniyle oral yoldan güvenilir sistemik etki sağlamaz. Kolinesterazla ester hidrolizi katekolaminlerin temel eliminasyon yolu değildir.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 15
+  },
+  {
+    "id": 177,
+    "q": "In anaphylaxis, which epinephrine action most directly counteracts bronchial smooth-muscle constriction?",
+    "options": [
+      "Alpha2 receptor stimulation",
+      "Muscarinic M3 receptor stimulation",
+      "Alpha1 receptor blockade",
+      "Beta2 receptor stimulation",
+      "Beta1 receptor blockade"
+    ],
+    "answer": 3,
+    "explanation": "Adrenalinin beta2 etkisi bronkodilatasyon sağlar. Alfa1 etkisi damar tonusu ve ödem açısından önemlidir; bronş gevşemesinin doğrudan reseptörü beta2'dir.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 16
+  },
+  {
+    "id": 178,
+    "q": "Norepinephrine raises arterial pressure, but the heart rate may fall despite its beta1 activity. Which mechanism best explains this apparent paradox?",
+    "options": [
+      "Direct inhibition of L-type calcium channels",
+      "Selective stimulation of cardiac M2 receptors by norepinephrine",
+      "Direct blockade of the sinoatrial funny current",
+      "Baroreceptor-mediated vagal activation",
+      "Inhibition of catecholamine release by beta2 receptors"
+    ],
+    "answer": 3,
+    "explanation": "Noradrenalinin güçlü vazokonstriksiyonu basıncı yükseltir; barorefleks vagal yanıt beta1'in hızlandırıcı etkisine baskın gelebilir. İlaç doğrudan M2 agonisti değildir.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 18
+  },
+  {
+    "id": 179,
+    "q": "A catecholamine increases heart rate while markedly lowering peripheral resistance and diastolic pressure. Which receptor profile best fits isoproterenol?",
+    "options": [
+      "Beta1 blockade with alpha1 agonism",
+      "D1 agonism without beta activity",
+      "Beta1 and beta2 agonism with little alpha activity",
+      "Alpha1 agonism without beta activity",
+      "Alpha1 and alpha2 agonism without beta activity"
+    ],
+    "answer": 2,
+    "explanation": "İzoproterenol beta1 ile kalbi uyarırken beta2 ile damar direncini düşürür. Alfa1 ağırlıklı fenilefrin bu hemodinamik örüntünün tersine direnci yükseltir.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 19
+  },
+  {
+    "id": 180,
+    "q": "A short-term intravenous agent is selected to improve contractility in acute low-output heart failure through predominantly beta1 stimulation. Which drug best fits?",
+    "options": [
+      "Oxymetazoline",
+      "Midodrine",
+      "Dobutamine",
+      "Clonidine",
+      "Phenylephrine"
+    ],
+    "answer": 2,
+    "explanation": "Dobutaminin baskın beta1 etkisi akut dönemde kontraktiliteyi artırır. Alfa1 agonistleri öncelikle damar direncini artırır; klonidin santral sempatik çıkışı azaltır.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 22
+  },
+  {
+    "id": 181,
+    "q": "Which agent enhances adrenergic transmission by inhibiting norepinephrine reuptake rather than by releasing vesicular stores?",
+    "options": [
+      "Amphetamine",
+      "Tyramine",
+      "Phenylephrine",
+      "Cocaine",
+      "Epinephrine"
+    ],
+    "answer": 3,
+    "explanation": "Kokain noradrenalin geri alımını engeller. Tiramin ve amfetamin salınımı artıran indirekt ajanlardır; adrenalin ve fenilefrin doğrudan agonisttir.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 4
+  },
+  {
+    "id": 182,
+    "q": "A patient with overactive bladder receives mirabegron. Which target produces the desired increase in bladder storage capacity?",
+    "options": [
+      "Nicotinic receptors in autonomic ganglia",
+      "Beta3 receptors in the detrusor",
+      "Beta1 receptors in the myocardium",
+      "M3 receptors in the detrusor",
+      "Alpha1 receptors in the internal sphincter"
+    ],
+    "answer": 1,
+    "explanation": "Mirabegron beta3 uyarımıyla detrusoru gevşetir ve depolama kapasitesini artırır. M3 uyarımı detrusoru kasar; alfa1 uyarımı ise çıkış direncini artırabilir.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 33
+  },
+  {
+    "id": 183,
+    "q": "A patient taking a CYP2D6 substrate develops increased drug exposure after mirabegron is prescribed. Which mechanism is most consistent with this interaction?",
+    "options": [
+      "Inhibition of intestinal bile-acid recycling",
+      "Irreversible inhibition of monoamine oxidase",
+      "Activation of renal carbonic anhydrase",
+      "Inhibition of CYP2D6-mediated metabolism",
+      "Induction of CYP2D6-mediated metabolism"
+    ],
+    "answer": 3,
+    "explanation": "Mirabegron CYP2D6 inhibitörüdür; bu enzimin substratlarının düzeylerini yükseltebilir. Enzim indüksiyonu ise metabolizmayı hızlandırıp düzeyi azaltma eğilimindedir.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 33
+  },
+  {
+    "id": 184,
+    "q": "A patient with autonomic failure receives midodrine for orthostatic hypotension and then develops difficulty voiding. Which shared mechanism explains benefit and harm?",
+    "options": [
+      "Alpha2 blockade lowers vascular tone and contracts the sphincter",
+      "D1 activation raises vascular tone and lowers bladder capacity",
+      "M3 blockade raises vascular tone and contracts the detrusor",
+      "Beta2 activation raises vascular tone and relaxes the sphincter",
+      "Alpha1 activation raises vascular tone and urinary sphincter tone"
+    ],
+    "answer": 4,
+    "explanation": "Midodrinin aktif metaboliti alfa1 agonistidir: damar tonusunu artırırken üriner sfinkter kasılmasıyla işemeyi zorlaştırabilir. Aynı reseptör farklı dokularda yarar ve yan etki oluşturur.",
+    "file": "SYMPATHOMIMETIC DRUGS 26.pdf",
+    "page": 36
+  },
+  {
+    "id": 185,
+    "q": "A patient has unusually viscous mucus. Which drug directly reduces mucus viscosity by disrupting disulfide bonds rather than by suppressing the cough center?",
+    "options": [
+      "Ipratropium",
+      "N-acetylcysteine",
+      "Diphenhydramine",
+      "Codeine",
+      "Dextromethorphan"
+    ],
+    "answer": 1,
+    "explanation": "N-asetilsistein mukus yapısındaki disülfid bağlarını kıran mukolitiktir. Santral öksürük baskılayıcılar sekresyonun bu kimyasal yapısını doğrudan değiştirmez.",
+    "file": "Treatment of cough -common cold.pdf",
+    "page": 15
+  },
+  {
+    "id": 186,
+    "q": "A peripheral antitussive reduces sensory afferent activity through a local anesthetic-like action. Which molecular effect best explains this action?",
+    "options": [
+      "Blockade of IgE binding to mast cells",
+      "Inhibition of leukotriene synthesis",
+      "Inhibition of voltage-gated sodium channels",
+      "Activation of mu-opioid receptors in the brainstem",
+      "Activation of beta2 receptors in airway muscle"
+    ],
+    "answer": 2,
+    "explanation": "Periferik lokal anestezik benzeri antitussif etki voltaj bağımlı sodyum kanallarını baskılayıp afferent iletimi azaltır. Santral opioid etkisi farklı bir düzeyde oluşur.",
+    "file": "Treatment of cough -common cold.pdf",
+    "page": 11
+  },
+  {
+    "id": 187,
+    "q": "Which antitussive raises the central cough threshold and can cause hallucinations at high doses?",
+    "options": [
+      "Ipratropium",
+      "N-acetylcysteine",
+      "Oxymetazoline",
+      "Dextromethorphan",
+      "Guaifenesin"
+    ],
+    "answer": 3,
+    "explanation": "Dekstrometorfan santral öksürük eşiğini artırır; yüksek dozda halüsinasyon görülebilir. Guaifenesin ekspektoran, N-asetilsistein mukolitiktir.",
+    "file": "Treatment of cough -common cold.pdf",
+    "page": 7
+  },
+  {
+    "id": 188,
+    "q": "A patient develops constipation, sedation, and reduced respiratory drive while using an opioid antitussive. Which agent best fits this adverse-effect cluster?",
+    "options": [
+      "Intranasal ipratropium",
+      "Intranasal oxymetazoline",
+      "Codeine",
+      "N-acetylcysteine",
+      "Guaifenesin"
+    ],
+    "answer": 2,
+    "explanation": "Kodeinin opioid etkileri sedasyon, konstipasyon ve solunum depresyonunu birlikte açıklayabilir. Lokal nazal ilaçlar veya mukolitikler bu tipik opioid kümelenmesini oluşturmaz.",
+    "file": "Treatment of cough -common cold.pdf",
+    "page": 6
+  },
+  {
+    "id": 189,
+    "q": "Nasal obstruction becomes worse after repeated prolonged use of a topical adrenergic decongestant. Which explanation is most consistent with the lecture?",
+    "options": [
+      "New mucus disulfide formation caused by beta2 blockade",
+      "Permanent histamine depletion in nasal mast cells",
+      "Rebound congestion associated with prolonged vasoconstriction and reduced responsiveness",
+      "Enhanced renal sodium loss caused by alpha1 stimulation",
+      "Direct inhibition of the medullary cough center"
+    ],
+    "answer": 2,
+    "explanation": "Uzun süreli topikal vazokonstriktör kullanımı iskemi ve reseptör yanıtında azalmayla rebound konjesyona yol açabilir. Bu durum ilacın dozunu sürekli artırmakla kalıcı olarak çözülmez.",
+    "file": "Treatment of cough -common cold.pdf",
+    "page": 24
+  },
+  {
+    "id": 190,
+    "q": "A patient mainly wants relief of watery rhinorrhea during a cold. Which intranasal agent reduces glandular secretion through muscarinic blockade?",
+    "options": [
+      "Dextromethorphan",
+      "Phenylephrine",
+      "Oxymetazoline",
+      "Ipratropium",
+      "N-acetylcysteine"
+    ],
+    "answer": 3,
+    "explanation": "Nazal ipratropium antimuskarinik etkisiyle rinoreyi azaltır. Adrenerjik dekonjestanlar öncelikle damarları daraltır; dekstrometorfan öksürük merkezini etkiler.",
+    "file": "Treatment of cough -common cold.pdf",
+    "page": 25
+  },
+  {
+    "id": 191,
+    "q": "A patient who recently took sildenafil develops angina and considers taking nitroglycerin. Which interaction is the main concern?",
+    "options": [
+      "Competitive beta1 blockade causing complete heart block",
+      "Inhibition of nitric oxide release causing coronary spasm",
+      "Accelerated nitrate metabolism causing hypertension",
+      "Excessive cGMP accumulation causing severe hypotension",
+      "Excessive cAMP breakdown causing bronchospasm"
+    ],
+    "answer": 3,
+    "explanation": "Nitrat NO üzerinden cGMP üretimini artırır; PDE5 inhibisyonu cGMP yıkımını azaltır. Birliktelik aşırı vazodilatasyon ve ciddi hipotansiyon yapabilir.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 33
+  },
+  {
+    "id": 192,
+    "q": "An antianginal reduces late inward sodium current and thereby limits intracellular calcium overload. Which drug has this mechanism?",
+    "options": [
+      "Isosorbide mononitrate",
+      "Metoprolol",
+      "Amlodipine",
+      "Ranolazine",
+      "Verapamil"
+    ],
+    "answer": 3,
+    "explanation": "Ranolazin geç sodyum akımını azaltarak sodyum ve ikincil kalsiyum yüklenmesini sınırlar. Verapamil L tipi kalsiyum kanalını, nitratlar NO yolunu hedefler.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 34
+  },
+  {
+    "id": 193,
+    "q": "A patient with baseline QT prolongation is being considered for ranolazine. Which property warrants particular attention despite its antianginal benefit?",
+    "options": [
+      "Irreversible inhibition of platelet cyclooxygenase",
+      "Marked direct stimulation of sinus-node beta1 receptors",
+      "Inhibition of vitamin K recycling",
+      "Selective blockade of renal aldosterone receptors",
+      "Potential to prolong the QT interval"
+    ],
+    "answer": 4,
+    "explanation": "Ranolazinin antianginal etkisine rağmen QT uzatma potansiyeli vardır. Mekanizmasının geç sodyum akımı üzerinden olması QT açısından risksiz olduğunu göstermez.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 34
+  },
+  {
+    "id": 194,
+    "q": "A patient has recurrent rest angina attributed to coronary vasospasm. Which treatment most directly opposes the underlying smooth-muscle contraction?",
+    "options": [
+      "A cardiac glycoside",
+      "A calcium-channel blocker",
+      "A nonselective beta-blocker",
+      "An ACE inhibitor alone",
+      "A loop diuretic"
+    ],
+    "answer": 1,
+    "explanation": "Vazospastik anjinada kalsiyum kanal blokörleri koroner düz kası gevşetir. Beta blokörlerin efor anjinasındaki yararı, vazospazmda aynı tercih oldukları anlamına gelmez.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 18
+  },
+  {
+    "id": 195,
+    "q": "A patient with angina already has a prolonged PR interval. Which calcium-channel blocker provides vasodilation with the least direct slowing of AV conduction?",
+    "options": [
+      "Verapamil",
+      "Amlodipine",
+      "Gallopamil",
+      "Diltiazem",
+      "Bepridil"
+    ],
+    "answer": 1,
+    "explanation": "Amlodipin damar seçiciliği yüksek bir dihidropiridindir ve AV iletimi üzerindeki doğrudan etkisi düşüktür. Verapamil ve diltiazem nodal iletimi yavaşlatır; diğer seçenekler de kardiyak kanal etkileri taşır.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 28
+  },
+  {
+    "id": 196,
+    "q": "A beta-blocker improves exertional angina without directly dilating a stenosed coronary artery. Which change best explains the benefit?",
+    "options": [
+      "Increased peripheral resistance directly reverses coronary stenosis",
+      "Increased preload raises coronary oxygen extraction",
+      "Increased contractility shortens systole and lowers oxygen demand",
+      "Increased platelet inhibition dissolves the obstructing plaque",
+      "Reduced heart rate and contractility lower myocardial oxygen demand"
+    ],
+    "answer": 4,
+    "explanation": "Beta blokörler kalp hızını ve kontraktiliteyi düşürerek miyokardın oksijen gereksinimini azaltır. Antianginal etki doğrudan tromboliz veya plağın ortadan kalkması değildir.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 23
+  },
+  {
+    "id": 197,
+    "q": "Why is sublingual nitroglycerin suitable for rapid relief of an anginal episode compared with swallowing the same drug?",
+    "options": [
+      "It acts only after enterohepatic recirculation is complete",
+      "It requires intestinal conversion into isosorbide mononitrate",
+      "It binds platelets before reaching the systemic circulation",
+      "It produces irreversible inhibition of coronary calcium channels",
+      "It provides rapid absorption while avoiding much of hepatic first-pass metabolism"
+    ],
+    "answer": 4,
+    "explanation": "Dil altı uygulama hızlı emilim sağlar ve belirgin ilk geçiş metabolizmasını büyük ölçüde atlar. Nitrat etkisi başka bir nitrata bağırsakta dönüşüm gerektirmez.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 32
+  },
+  {
+    "id": 198,
+    "q": "Which sequence best describes nitrate-induced vascular smooth-muscle relaxation?",
+    "options": [
+      "Beta1 activation → increased calcium influx → myosin phosphorylation",
+      "M3 blockade → increased intracellular calcium → venodilation",
+      "NO release → adenylate cyclase inhibition → reduced cAMP",
+      "AT1 blockade → phospholipase C activation → increased IP3",
+      "NO release → soluble guanylyl cyclase activation → increased cGMP"
+    ],
+    "answer": 4,
+    "explanation": "Nitratlardan oluşan NO çözünür guanilat siklazı aktive eder; cGMP artışı miyozin hafif zincir defosforilasyonunu ve gevşemeyi destekler. Bu yol beta reseptörlerin cAMP yolundan farklıdır.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 31
+  },
+  {
+    "id": 199,
+    "q": "At usual low doses, nitroglycerin predominantly dilates veins. Which immediate hemodynamic change most directly reduces myocardial oxygen demand?",
+    "options": [
+      "Increased venous return and ventricular wall tension",
+      "Reduced venous return and ventricular end-diastolic volume",
+      "Increased sinus-node firing and contractility",
+      "Increased systemic resistance and end-systolic pressure",
+      "Reduced arterial oxygen saturation and coronary flow"
+    ],
+    "answer": 1,
+    "explanation": "Venodilatasyon venöz dönüşü ve preload'u azaltır; ventrikül dolumu ve duvar gerilimi azalınca oksijen gereksinimi düşer. Refleks taşikardi ise istenen etkiyi kısmen tersine çevirebilir.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 31
+  },
+  {
+    "id": 200,
+    "q": "A rapidly acting dihydropyridine causes a sudden blood-pressure fall and worsens chest discomfort in a patient with coronary disease. Which compensatory response best explains this outcome?",
+    "options": [
+      "Reduced sympathetic outflow from the brainstem",
+      "Direct muscarinic slowing of atrioventricular conduction",
+      "Reflex tachycardia increasing myocardial oxygen demand",
+      "Increased myocardial oxygen supply through lower heart rate",
+      "Irreversible inhibition of platelet aggregation"
+    ],
+    "answer": 2,
+    "explanation": "Hızlı vazodilatasyona bağlı basınç düşüşü refleks sempatik aktivasyon ve taşikardi oluşturabilir. Kalp hızındaki artış oksijen gereksinimini yükseltip anjinayı kötüleştirebilir.",
+    "file": "antianginal-drugs_2026-2027.pdf",
+    "page": 28
+  }
+]
