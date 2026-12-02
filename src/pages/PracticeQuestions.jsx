@@ -1,13 +1,14 @@
 import { useEffect, useState } from 'react';
 import chestQuestions from '../data/chest-medicine.json';
 import cardioQuestions from '../data/cardiology.json';
+import cardioSlideSets from '../data/cardiology-slides.json';
 import pharmaQuestions from '../data/pharmacology.json';
 import './PracticeQuestions.css';
 
 // Add future courses to their committee here; keep stable IDs for saved progress.
 const curriculum = Array.from({ length: 6 }, (_, i) => ({
   number: i + 1,
-  courses: i === 1 ? [{ id: 'chest-medicine', name: 'Chest Medicine', questions: chestQuestions }, { id: 'cardiology', name: 'Cardiology', questions: cardioQuestions }, { id: 'pharmacology', name: 'Pharmacology', questions: pharmaQuestions }] : [],
+  courses: i === 1 ? [{ id: 'chest-medicine', name: 'Chest Medicine', questions: chestQuestions }, { id: 'cardiology', name: 'Cardiology', questions: cardioQuestions, sets: cardioSlideSets }, { id: 'pharmacology', name: 'Pharmacology', questions: pharmaQuestions }] : [],
 }));
 const progressKey = courseId => `kaclazim:practice:term3:committee2:${courseId}:v2`;
 function readProgress(questions, storageKey) {
@@ -25,29 +26,45 @@ function initialCommittee() {
   const match = window.location.hash.match(/\/komite-([1-6])(?:\/|$)/);
   return match ? Number(match[1]) : null;
 }
+const questionCount = lesson => lesson.questions.length + (lesson.sets ?? []).reduce((sum, set) => sum + set.questions.length, 0);
+const answeredCount = lesson => Object.keys(readProgress(lesson.questions, progressKey(lesson.id)).answers).length + (lesson.sets ?? []).reduce((sum, set) => sum + Object.keys(readProgress(set.questions, progressKey(set.id)).answers).length, 0);
+const mixedSet = lesson => ({ id: lesson.id, slug: 'karma', name: 'Karma set', topic: 'Mevcut 150 soru', questions: lesson.questions });
+
 export default function PracticeQuestions({ onHome }) {
   const [committee, setCommittee] = useState(initialCommittee);
-  const [course, setCourse] = useState(() => curriculum.flatMap(c => c.courses).find(c => window.location.hash.endsWith(`/${c.id}`))?.id ?? null);
+  const [course, setCourse] = useState(() => curriculum.flatMap(c => c.courses).find(c => window.location.hash.split('/').includes(c.id))?.id ?? null);
+  const [setSlug, setSetSlug] = useState(() => window.location.hash.split('/')[4] ?? null);
   const selected = curriculum.find(c => c.number === committee);
   const lesson = selected?.courses.find(c => c.id === course);
+  const sets = lesson?.sets ? [mixedSet(lesson), ...lesson.sets] : null;
+  const activeSet = sets?.find(set => set.slug === setSlug);
+  const quiz = sets ? activeSet : lesson;
+  function chooseCourse(id) { setCourse(id); setSetSlug(null); }
   useEffect(() => {
-    const path = '#ornek-sorular/donem-3' + (committee ? `/komite-${committee}` : '') + (course ? `/${course}` : '');
+    const path = '#ornek-sorular/donem-3' + (committee ? `/komite-${committee}` : '') + (course ? `/${course}` : '') + (activeSet ? `/${activeSet.slug}` : '');
     window.history.replaceState(null, '', path);
-  }, [committee, course]);
+  }, [committee, course, activeSet]);
   return <main className="practice">
     <div className="practice-wrap">
       <header className="practice-header"><button onClick={onHome} className="practice-brand">kaçlazım<span>?</span></button><span>Dönem 3 · Çalışma alanı</span></header>
       <nav className="practice-nav" aria-label="Sayfa konumu">
         <button onClick={onHome}>Ana sayfa</button>
-        <button onClick={() => { setCommittee(null); setCourse(null); }}>Örnek Sorular</button>
-        {committee && <button onClick={() => setCourse(null)}>Komite {committee}</button>}
-        {lesson && <span aria-current="page">{lesson.name}</span>}
+        <button onClick={() => { setCommittee(null); chooseCourse(null); }}>Örnek Sorular</button>
+        {committee && <button onClick={() => chooseCourse(null)}>Komite {committee}</button>}
+        {lesson && (activeSet ? <button onClick={() => setSetSlug(null)}>{lesson.name}</button> : <span aria-current="page">{lesson.name}</span>)}
+        {activeSet && <span aria-current="page">{activeSet.name}</span>}
       </nav>
-      <h1>{lesson ? lesson.name : 'Örnek Sorular'}</h1>
-      <p className="practice-muted">{lesson ? `${lesson.questions.length} İngilizce soru · 5 şık · Türkçe açıklamalar · Slayt kaynakları` : 'Dönem 3 — Komiteni seç, ders sorularıyla çalış.'}</p>
-      {!committee && <div className="practice-grid">{curriculum.map(c => <button className="practice-card" key={c.number} onClick={() => setCommittee(c.number)}><strong>Komite {c.number}</strong><span>{c.courses.length ? `${c.courses.length} ders · ${c.courses.reduce((total, item) => total + item.questions.length, 0)} soru` : 'Dersler daha sonra eklenecek'}</span></button>)}</div>}
-      {committee && !lesson && <section className="practice-section"><h2>Dönem 3 · Komite {committee}</h2>{selected.courses.length ? <div className="practice-grid">{selected.courses.map(c => { const answered = Object.keys(readProgress(c.questions, progressKey(c.id)).answers).length; return <button className="practice-card" key={c.id} onClick={() => setCourse(c.id)}><strong>{c.name}</strong><span>{c.questions.length} soru · {answered} cevaplandı</span><span className="practice-gold">{answered ? 'Kaldığın yerden devam et' : 'Soruları çöz'}</span></button>; })}</div> : <div className="practice-empty">Bu komiteye henüz ders eklenmedi. Dersler eklendiğinde burada görünecek.</div>}</section>}
-      {lesson && <LessonQuiz key={lesson.id} lesson={lesson} />}
+      <h1>{activeSet ? activeSet.name : lesson ? lesson.name : 'Örnek Sorular'}</h1>
+      {activeSet?.topic && <p className="practice-gold">{activeSet.topic}</p>}
+      <p className="practice-muted">{quiz ? `${quiz.questions.length} İngilizce soru · 5 şık · Türkçe açıklamalar · Slayt kaynakları` : lesson ? `${questionCount(lesson)} soru · Mevcut 150 karma soru + 12 slayttan 30’ar yeni soru` : 'Dönem 3 — Komiteni seç, ders sorularıyla çalış.'}</p>
+      {!committee && <div className="practice-grid">{curriculum.map(c => <button className="practice-card" key={c.number} onClick={() => { setCommittee(c.number); chooseCourse(null); }}><strong>Komite {c.number}</strong><span>{c.courses.length ? `${c.courses.length} ders · ${c.courses.reduce((total, item) => total + questionCount(item), 0)} soru` : 'Dersler daha sonra eklenecek'}</span></button>)}</div>}
+      {committee && !lesson && <section className="practice-section"><h2>Dönem 3 · Komite {committee}</h2>{selected.courses.length ? <div className="practice-grid">{selected.courses.map(c => { const answered = answeredCount(c); return <button className="practice-card" key={c.id} onClick={() => chooseCourse(c.id)}><strong>{c.name}</strong><span>{questionCount(c)} soru · {answered} cevaplandı</span><span className="practice-gold">{c.sets ? 'Soru setlerini seç' : answered ? 'Kaldığın yerden devam et' : 'Soruları çöz'}</span></button>; })}</div> : <div className="practice-empty">Bu komiteye henüz ders eklenmedi. Dersler eklendiğinde burada görünecek.</div>}</section>}
+      {sets && !activeSet && <section className="practice-section" aria-label="Cardiology soru setleri">
+        <h2>Karma sorular ve slayt setleri</h2>
+        <p className="practice-muted">Her setin cevapları ayrı kaydedilir. Slayt setleri mevcut karma sete ek yeni sorulardan oluşur.</p>
+        <div className="practice-grid practice-set-grid">{sets.map(set => { const answered = Object.keys(readProgress(set.questions, progressKey(set.id)).answers).length; return <button className="practice-card" key={set.id} onClick={() => setSetSlug(set.slug)}><strong>{set.name}</strong><span>{set.topic}</span><span>{set.questions.length} soru · {answered} cevaplandı</span><span className="practice-gold">{answered ? 'Kaldığın yerden devam et' : 'Soruları çöz'}</span></button>; })}</div>
+      </section>}
+      {quiz && <LessonQuiz key={quiz.id} lesson={quiz} />}
     </div>
   </main>;
 }
@@ -84,7 +101,7 @@ function LessonQuiz({ lesson }) {
         <div className="practice-controls"><button disabled={progress.index === 0} onClick={() => updateProgress(p => ({ ...p, index: p.index - 1 }))}>Önceki soru</button><button className="practice-primary" disabled={progress.index === questions.length - 1} onClick={() => updateProgress(p => ({ ...p, index: p.index + 1 }))}>Sonraki soru</button></div>
         {answered === questions.length && <div className="practice-feedback" role="status">Çalışma tamamlandı: {correct} doğru, {answered - correct} yanlış. Sorulara geri dönerek açıklamaları tekrar okuyabilirsin.</div>}
         <details className="practice-details"><summary>Kaynaklar ve soru dağılımı</summary><ul>{[...new Set(questions.map(item => item.file))].map(file => <li key={file}>{file} · {questions.filter(item => item.file === file).length} soru</li>)}</ul><p>Sayfa numaraları PDF'nin ilk sayfasından başlar. Sorular verilen ders slaytlarına dayanır.</p></details>
-        <div className="practice-reset">{confirmReset ? <div role="group" aria-label="Cevapları sıfırlama onayı"><p>Bu dersin tüm cevapları silinsin mi?</p><button onClick={() => { updateProgress({ answers: {}, index: 0 }); setConfirmReset(false); }}>Evet, yeniden başlat</button><button onClick={() => setConfirmReset(false)}>Vazgeç</button></div> : <button onClick={() => setConfirmReset(true)}>Bu dersi yeniden başlat</button>}</div>
+        <div className="practice-reset">{confirmReset ? <div role="group" aria-label="Cevapları sıfırlama onayı"><p>Bu soru setinin tüm cevapları silinsin mi?</p><button onClick={() => { updateProgress({ answers: {}, index: 0 }); setConfirmReset(false); }}>Evet, yeniden başlat</button><button onClick={() => setConfirmReset(false)}>Vazgeç</button></div> : <button onClick={() => setConfirmReset(true)}>Bu soru setini yeniden başlat</button>}</div>
     </>
   );
 }
