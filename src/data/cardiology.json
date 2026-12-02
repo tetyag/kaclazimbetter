@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "file": "19.10.2026.pdf",
+    "page": 11,
+    "q": "An ECG is recorded at 25 mm/s. A PR interval spans four small horizontal squares. What is its duration?",
+    "options": [
+      "80 ms",
+      "120 ms",
+      "160 ms",
+      "320 ms",
+      "200 ms"
+    ],
+    "answer": 2,
+    "explanation": "25 mm/sn hızda küçük kare 40 ms'dir; dört kare 160 ms eder. Kalibrasyonun dikey ekseni voltajı, yatay ekseni zamanı gösterir."
+  },
+  {
+    "id": 2,
+    "file": "19.10.2026.pdf",
+    "page": 12,
+    "q": "An ECG recorded at 50 mm/s shows an R–R interval of five large squares. What is the ventricular rate?",
+    "options": [
+      "100 beats/min",
+      "75 beats/min",
+      "120 beats/min",
+      "60 beats/min",
+      "150 beats/min"
+    ],
+    "answer": 2,
+    "explanation": "50 mm/sn hızda büyük kare 0,1 saniyedir. Beş kare 0,5 saniye, dolayısıyla hız 60/0,5 = 120/dk olur; 25 mm/sn için kullanılan 300/kare kuralı burada uygulanmaz."
+  },
+  {
+    "id": 3,
+    "file": "19.10.2026.pdf",
+    "page": 13,
+    "q": "A tracing shows unusually tall QRS complexes, but its calibration mark is 20 mm for 1 mV. What should be checked before diagnosing ventricular hypertrophy?",
+    "options": [
+      "The limb electrodes have been reversed",
+      "The ventricular rate has been underestimated",
+      "The QT interval has been corrected incorrectly",
+      "The recording uses double the standard voltage gain",
+      "The paper speed has been doubled"
+    ],
+    "answer": 3,
+    "explanation": "Standart kazanç 10 mm/mV iken 20 mm/mV çift kazançtır. Voltaj kriterlerini doğrudan uygulamak yalancı hipertrofi izlenimi oluşturabilir."
+  },
+  {
+    "id": 4,
+    "file": "19.10.2026.pdf",
+    "page": 15,
+    "q": "Which electrical event normally produces the P wave rather than the QRS complex?",
+    "options": [
+      "Atrial repolarization",
+      "His–Purkinje repolarization",
+      "Atrial depolarization",
+      "Ventricular depolarization",
+      "Ventricular repolarization"
+    ],
+    "answer": 2,
+    "explanation": "P dalgası atriyal depolarizasyonu gösterir. Atriyal repolarizasyon çoğunlukla QRS içinde gizlenir; QRS ventrikül depolarizasyonudur."
+  },
+  {
+    "id": 5,
+    "file": "19.10.2026.pdf",
+    "page": 19,
+    "q": "Every P wave is followed by a QRS, but the PR interval is consistently 260 ms. Which interpretation fits best?",
+    "options": [
+      "Mobitz I second-degree AV block",
+      "First-degree AV block",
+      "Sinus arrest",
+      "Complete AV block",
+      "Mobitz II second-degree AV block"
+    ],
+    "answer": 1,
+    "explanation": "PR uzaması ve tüm P dalgalarının iletilmesi birinci derece AV blokla uyumludur. İkinci derece bloklarda iletilmeyen P, tam blokta AV ayrışma beklenir."
+  },
+  {
+    "id": 6,
+    "file": "19.10.2026.pdf",
+    "page": 22,
+    "q": "A patient with episodic palpitations has a short PR interval, a slurred initial QRS upstroke, and a widened QRS. Which mechanism best explains the resting ECG?",
+    "options": [
+      "Failure of the sinus node to discharge",
+      "Ventricular pre-excitation through an accessory atrioventricular pathway",
+      "Isolated left anterior fascicular conduction delay",
+      "Complete interruption of atrioventricular conduction",
+      "Delayed conduction confined to the AV node"
+    ],
+    "answer": 1,
+    "explanation": "Kısa PR, delta dalgası ve geniş QRS aksesuar yol üzerinden preeksitasyonu düşündürür. Slayt, aritmiyle birlikte görülen bu örüntüyü WPW sendromuyla ilişkilendirir."
+  },
+  {
+    "id": 7,
+    "file": "19.10.2026.pdf",
+    "page": 23,
+    "q": "Chest pain is accompanied by widespread PR depression with reciprocal PR elevation in aVR. Which process most closely fits this pattern?",
+    "options": [
+      "Left ventricular strain",
+      "Acute inferior myocardial infarction",
+      "Regional atrial infarction",
+      "Acute pericardial inflammation",
+      "Early repolarization"
+    ],
+    "answer": 3,
+    "explanation": "Yaygın PR depresyonu ve aVR'de karşılık gelen yükselme perikardit lehinedir. Tek bir bölgeyle sınırlı değişikliklerden farklı olarak yaygın dağılım önemlidir."
+  },
+  {
+    "id": 8,
+    "file": "19.10.2026.pdf",
+    "page": 28,
+    "q": "Small initial q waves are present in I, aVL, and V5–V6 without other abnormalities. Which explanation is most appropriate?",
+    "options": [
+      "Prior lateral myocardial infarction",
+      "Left bundle branch block",
+      "Normal septal depolarization",
+      "Left ventricular apical aneurysm",
+      "Ventricular pre-excitation"
+    ],
+    "answer": 2,
+    "explanation": "Lateral derivasyonlardaki küçük septal q dalgaları normal septal aktivasyonu yansıtabilir. Her q dalgası patolojik enfarktüs dalgası değildir."
+  },
+  {
+    "id": 9,
+    "file": "19.10.2026.pdf",
+    "page": 32,
+    "q": "At standard gain, S in V1 is 18 mm and the tallest R in V5–V6 is 20 mm. Which statement follows from the slide's Sokolow–Lyon criterion?",
+    "options": [
+      "The voltage sum is exactly at the stated threshold",
+      "The sum meets the voltage criterion for LV hypertrophy",
+      "The criterion requires adding R in both V5 and V6",
+      "The criterion requires R in V1 plus S in V6 instead",
+      "The voltage sum is 3 mm below the stated threshold"
+    ],
+    "answer": 1,
+    "explanation": "S(V1)+R(V5 veya V6)=38 mm'dir ve 35 mm eşiğini karşılar. Bu bir voltaj kriteridir; tek başına tüm klinik tanıyı kesinleştirmez."
+  },
+  {
+    "id": 10,
+    "file": "19.10.2026.pdf",
+    "page": 34,
+    "q": "QRS amplitudes are below 5 mm in all limb leads and below 10 mm in all precordial leads at standard gain. How should this be described?",
+    "options": [
+      "Low QRS voltage",
+      "Left anterior fascicular block",
+      "Left ventricular strain",
+      "Ventricular pre-excitation",
+      "Right ventricular hypertrophy"
+    ],
+    "answer": 0,
+    "explanation": "Slayttaki düşük voltaj eşikleri ekstremite derivasyonlarında 5 mm, göğüs derivasyonlarında 10 mm'dir. Hipertrofi kriterleri ise artmış voltajla ilişkilidir."
+  },
+  {
+    "id": 11,
+    "file": "19.10.2026.pdf",
+    "page": 35,
+    "q": "A patient with emphysema has low-amplitude QRS complexes. Which interpretation is best supported by the slide?",
+    "options": [
+      "Extracardiac conditions can reduce recorded QRS voltage",
+      "Low voltage specifically indicates prior myocardial infarction",
+      "Low voltage reflects increased LV muscle mass in this setting",
+      "Low voltage primarily establishes a conduction block",
+      "Low voltage identifies a reduced ejection fraction without imaging"
+    ],
+    "answer": 0,
+    "explanation": "Amfizem, obezite ve efüzyon gibi durumlar düşük voltaja yol açabilir. Düşük voltaj tek bir hastalığa özgü değildir; infiltratif hastalıklarda da görülebilir."
+  },
+  {
+    "id": 12,
+    "file": "19.10.2026.pdf",
+    "page": 38,
+    "q": "The QRS is predominantly positive in lead I but negative in lead II. Which frontal-plane axis category is most likely?",
+    "options": [
+      "Extreme right axis deviation",
+      "Indeterminate axis due to low gain",
+      "Right axis deviation",
+      "Left axis deviation",
+      "Normal axis"
+    ],
+    "answer": 3,
+    "explanation": "I pozitifken II'nin negatif olması aksın −30 derecenin soluna kaydığını düşündürür. Yalnız aVF negatifliği sınırdaki normal aksı da içerebileceğinden II yararlıdır."
+  },
+  {
+    "id": 13,
+    "file": "19.10.2026.pdf",
+    "page": 41,
+    "q": "QRS duration is 150 ms, with broad notched R waves in I and V6 and absent lateral q waves. Which conduction pattern is most likely?",
+    "options": [
+      "First-degree AV block alone",
+      "Left bundle branch block",
+      "Right bundle branch block",
+      "Left anterior fascicular block alone",
+      "Wolff–Parkinson–White pattern"
+    ],
+    "answer": 1,
+    "explanation": "Geniş QRS, lateral derivasyonlarda geniş/çentikli R ve lateral q kaybı LBBB örüntüsüdür. RBBB'de V1'de terminal R' ve lateral geniş S beklenir."
+  },
+  {
+    "id": 14,
+    "file": "19.10.2026.pdf",
+    "page": 45,
+    "q": "A QRS duration of 140 ms accompanies an rsR′ pattern in V1 and a broad terminal S wave in lead I. Which diagnosis fits best?",
+    "options": [
+      "Sinus node dysfunction",
+      "Right bundle branch block",
+      "Left ventricular strain without bundle branch block",
+      "Left posterior fascicular block alone",
+      "Left bundle branch block"
+    ],
+    "answer": 1,
+    "explanation": "V1–V2'de rsR′ ve I/V6'da geniş terminal S, QRS en az 120 ms olduğunda RBBB'yi destekler."
+  },
+  {
+    "id": 15,
+    "file": "19.10.2026.pdf",
+    "page": 48,
+    "q": "An ECG has a QRS duration of 100 ms, an axis of −60°, and qR in aVL. Which conduction abnormality is most consistent with these findings?",
+    "options": [
+      "Complete left bundle branch block",
+      "Left posterior fascicular block",
+      "Complete right bundle branch block",
+      "Third-degree AV block",
+      "Left anterior fascicular block"
+    ],
+    "answer": 4,
+    "explanation": "Belirgin sol aks, aVL'de qR ve QRS'nin 120 ms altında olması sol anterior fasikül bloğunu destekler. Tam dal blokları daha geniş QRS ile tanımlanır."
+  },
+  {
+    "id": 16,
+    "file": "19.10.2026.pdf",
+    "page": 54,
+    "q": "A patient has a measured QT of 400 ms and an R–R interval of 1 second. Using Bazett's formula, what is the QTc?",
+    "options": [
+      "300 ms",
+      "200 ms",
+      "800 ms",
+      "400 ms",
+      "500 ms"
+    ],
+    "answer": 3,
+    "explanation": "Bazett formülü QTc=QT/√RR şeklindedir; RR saniye cinsindendir. RR=1 olduğunda düzeltme QT'yi değiştirmez."
+  },
+  {
+    "id": 17,
+    "file": "19.10.2026.pdf",
+    "page": 55,
+    "q": "A medication prolongs ventricular repolarization and markedly lengthens the QT interval. Which arrhythmia is the characteristic concern?",
+    "options": [
+      "Typical atrial flutter",
+      "Torsades de pointes",
+      "Accelerated junctional rhythm",
+      "AV nodal re-entrant tachycardia",
+      "Respiratory sinus arrhythmia"
+    ],
+    "answer": 1,
+    "explanation": "Uzamış QT torsades de pointes riskini artırır. AVNRT ve flutter farklı reentri mekanizmalarıyla ilişkilidir; QT uzaması onların tanımlayıcı özelliği değildir."
+  },
+  {
+    "id": 18,
+    "file": "19.10.2026.pdf",
+    "page": 59,
+    "q": "An irregular rhythm contains 13 QRS complexes in a 10-second recording. What is the approximate ventricular rate?",
+    "options": [
+      "65 beats/min",
+      "156 beats/min",
+      "130 beats/min",
+      "91 beats/min",
+      "78 beats/min"
+    ],
+    "answer": 4,
+    "explanation": "Düzensiz ritimde 10 saniyedeki QRS sayısı altıyla çarpılarak dakika hızı tahmin edilir: 13×6=78/dk."
+  },
+  {
+    "id": 19,
+    "file": "3. sınıf ders.pdf",
+    "page": 5,
+    "q": "A patient reports pressure behind the sternum spreading to the jaw during brisk walking. Which feature most supports an ischemic symptom pattern?",
+    "options": [
+      "The pain occurs only with trunk rotation",
+      "The substernal discomfort radiates to a recognized anginal site",
+      "The discomfort can be located to a single fingertip",
+      "The pain is reproduced exclusively by skin contact",
+      "The discomfort lasts only one heartbeat"
+    ],
+    "answer": 1,
+    "explanation": "Substernal baskının çene veya kollara yayılması slayttaki angina tarifine uyar. Diğer özellikler iskemik ağrı için daha az tipiktir; tek bir özellik tek başına kesin tanı koydurmaz."
+  },
+  {
+    "id": 20,
+    "file": "3. sınıf ders.pdf",
+    "page": 7,
+    "q": "Exertional chest discomfort worsens after the patient develops anemia. Which change most directly explains this worsening?",
+    "options": [
+      "Increased coronary perfusion pressure",
+      "Reduced myocardial oxygen demand",
+      "Increased arterial oxygen content",
+      "Reduced myocardial oxygen supply",
+      "Reduced ventricular wall stress"
+    ],
+    "answer": 3,
+    "explanation": "Anemi oksijen taşıma kapasitesini azaltarak arzı düşürür. Egzersiz talebi artırırken anemi arz-talep dengesini daha da bozar."
+  },
+  {
+    "id": 21,
+    "file": "3. sınıf ders.pdf",
+    "page": 8,
+    "q": "Which episode is least compatible with the slide's usual duration of stable angina and raises concern for a more sustained ischemic event?",
+    "options": [
+      "Unremitting substernal pressure for 35 minutes",
+      "Exertional pressure lasting 3 minutes",
+      "Post-meal exertional discomfort lasting 8 minutes",
+      "Cold-triggered pressure lasting 5 minutes",
+      "Stress-related discomfort lasting 7 minutes"
+    ],
+    "answer": 0,
+    "explanation": "Slaytta stabil angina genellikle 2–10 dakika sürer. Yirmi dakikayı aşan devamlı ağrı akut enfarktüs açısından kaygı uyandırır; süre tek başına tanı değildir."
+  },
+  {
+    "id": 22,
+    "file": "3. sınıf ders.pdf",
+    "page": 9,
+    "q": "Predictable chest pressure develops during climbing and resolves after several minutes of rest. Which pattern does this most closely resemble?",
+    "options": [
+      "Stable exertional angina",
+      "Aortic dissection",
+      "Esophageal rupture",
+      "Chest wall strain",
+      "Acute pericarditis"
+    ],
+    "answer": 0,
+    "explanation": "Eforla ortaya çıkıp dinlenmeyle geçen baskı stabil angina örüntüsüne uygundur. Perikardit daha çok pozisyon ve solunumla; diseksiyon ani, şiddetli başlangıçla ilişkilidir."
+  },
+  {
+    "id": 23,
+    "file": "3. sınıf ders.pdf",
+    "page": 10,
+    "q": "A patient with coronary disease develops exertional breathlessness without chest pain. How should this symptom be interpreted in the slide's framework?",
+    "options": [
+      "It rules out myocardial ischemia",
+      "It may represent an anginal equivalent",
+      "It establishes acute pericarditis",
+      "It proves a fixed valvular obstruction",
+      "It establishes a primary lung disorder"
+    ],
+    "answer": 1,
+    "explanation": "Efor dispnesi angina eşdeğeri olabilir. Göğüs ağrısının olmaması koroner iskemiyi dışlamaz; neden klinik değerlendirmeyle belirlenir."
+  },
+  {
+    "id": 24,
+    "file": "3. sınıf ders.pdf",
+    "page": 12,
+    "q": "A previously stable coronary plaque becomes an acute coronary syndrome. Which event best explains the acute transition described in the slides?",
+    "options": [
+      "Uniform dilation of the epicardial arteries",
+      "Plaque disruption with superimposed thrombosis",
+      "Slow disappearance of the plaque lipid core",
+      "Isolated reduction of myocardial oxygen demand",
+      "Gradual formation of mature collateral vessels"
+    ],
+    "answer": 1,
+    "explanation": "Akut koroner sendromda plak bozulması ve üzerine trombüs oluşması kritik mekanizmadır. Bu durum kronik sabit darlıktan farklı olarak kan akımını aniden bozabilir."
+  },
+  {
+    "id": 25,
+    "file": "3. sınıf ders.pdf",
+    "page": 16,
+    "q": "Which plaque component separates the lipid-rich core from circulating blood before rupture?",
+    "options": [
+      "Fibrous cap",
+      "Vascular media",
+      "Tunica adventitia",
+      "Internal elastic lamina",
+      "Endothelial basement membrane alone"
+    ],
+    "answer": 0,
+    "explanation": "Fibröz kapak lipid çekirdeğini lümenden ayırır. Kapağın bozulması trombojenik içeriğin kanla temasını kolaylaştırır."
+  },
+  {
+    "id": 26,
+    "file": "3. sınıf ders.pdf",
+    "page": 17,
+    "q": "A coronary artery contains considerable plaque but its lumen initially remains relatively preserved. Which process explains this finding?",
+    "options": [
+      "Diffuse intraluminal thrombosis",
+      "Outward arterial remodeling",
+      "Acute coronary embolization",
+      "Complete absence of atherosclerosis",
+      "Permanent coronary vasospasm"
+    ],
+    "answer": 1,
+    "explanation": "Damarın dışa doğru yeniden şekillenmesi başlangıçta plak yüküne rağmen lümeni koruyabilir. Bu nedenle lümen darlığı tüm plak yükünü doğrudan yansıtmayabilir."
+  },
+  {
+    "id": 27,
+    "file": "3. sınıf ders.pdf",
+    "page": 25,
+    "q": "Which drug pair acts primarily on platelet activation rather than the coagulation cascade?",
+    "options": [
+      "Enoxaparin and dabigatran",
+      "Rivaroxaban and unfractionated heparin",
+      "Unfractionated heparin and warfarin",
+      "Warfarin and apixaban",
+      "Aspirin and a P2Y12 inhibitor"
+    ],
+    "answer": 4,
+    "explanation": "Aspirin ve P2Y12 inhibitörleri antiplatelet ilaçlardır. Heparin ve diğer antikoagülanlar pıhtılaşma sistemi üzerinden etki eder."
+  },
+  {
+    "id": 28,
+    "file": "3. sınıf ders.pdf",
+    "page": 51,
+    "q": "A patient has reproducible exertional chest pressure, but the resting ECG between episodes is normal. What is the most appropriate interpretation?",
+    "options": [
+      "A normal interepisode ECG confirms a noncardiac cause",
+      "A normal interepisode ECG does not exclude coronary ischemia",
+      "Stable angina requires persistent ST elevation at rest",
+      "Coronary disease requires a resting bundle branch block",
+      "A normal interepisode ECG establishes coronary vasospasm"
+    ],
+    "answer": 1,
+    "explanation": "Stabil anginada ataklar arasında istirahat EKG'si normal olabilir. Normal kayıt iskemiyi dışlamaz ve tek başına ağrının nedenini belirlemez."
+  },
+  {
+    "id": 29,
+    "file": "3. sınıf ders.pdf",
+    "page": 54,
+    "q": "Which information from resting echocardiography is particularly useful when evaluating suspected coronary disease?",
+    "options": [
+      "Myocardial enzyme release and renal clearance",
+      "Left ventricular function and regional wall motion",
+      "Coronary plaque lipid content and cap thickness",
+      "Platelet activation and clotting time",
+      "Coronary calcium burden and stenosis percentage"
+    ],
+    "answer": 1,
+    "explanation": "Ekokardiyografi EF ve bölgesel duvar hareketlerini değerlendirir. Koroner plağın tüm yapısını veya kan biyobelirteçlerini doğrudan ölçmez."
+  },
+  {
+    "id": 30,
+    "file": "3. sınıf ders.pdf",
+    "page": 56,
+    "q": "Exercise testing produces horizontal ST depression. Which interpretation best matches the slide discussion?",
+    "options": [
+      "It excludes ischemia if resting ST segments were normal",
+      "It specifically identifies a left main coronary artery occlusion",
+      "It specifically identifies a right coronary artery occlusion",
+      "It can reflect subendocardial ischemia without reliably localizing one coronary lesion",
+      "It establishes acute transmural infarction"
+    ],
+    "answer": 3,
+    "explanation": "Eforla ST depresyonu subendokardiyal iskemiyle uyumlu olabilir. Bu bulgu her zaman belirli bir koroner lezyonun yerini göstermez."
+  },
+  {
+    "id": 31,
+    "file": "3. sınıf ders.pdf",
+    "page": 58,
+    "q": "During stress echocardiography, a previously normally contracting segment becomes hypokinetic. What does this most directly suggest?",
+    "options": [
+      "A fixed scar with no stress-related functional change",
+      "An isolated conduction interval abnormality",
+      "Physiological augmentation of segmental contraction",
+      "Inducible regional myocardial ischemia",
+      "Isolated global preload reduction without regional ischemia"
+    ],
+    "answer": 3,
+    "explanation": "Stresle yeni gelişen bölgesel hareket kusuru indüklenebilir iskemiyi düşündürür. Normal stres yanıtı kasılmanın artmasıdır."
+  },
+  {
+    "id": 32,
+    "file": "3. sınıf ders.pdf",
+    "page": 67,
+    "q": "Angina occurs without a fixed severe atherosclerotic stenosis. Which mechanism is specifically listed as an alternative cause of ischemia?",
+    "options": [
+      "A small restrictive atrial communication",
+      "Coronary vasospasm",
+      "First-degree AV nodal delay",
+      "Respiratory variation in sinus rate",
+      "Isolated mild pulmonary valve regurgitation"
+    ],
+    "answer": 1,
+    "explanation": "Slayt koroner spazmı, diseksiyonu, emboliyi ve miyokardiyal köprüyü diğer iskemi nedenleri arasında sayar. İskemi yalnız sabit aterosklerotik darlıkla açıklanmaz."
+  },
+  {
+    "id": 33,
+    "file": "3. sınıf ders.pdf",
+    "page": 72,
+    "q": "Severe chest pain begins abruptly and radiates to the back. Which diagnosis is particularly suggested by the pain pattern described in the slides?",
+    "options": [
+      "Acute pericarditis",
+      "Pulmonary embolism",
+      "Aortic dissection",
+      "Esophageal spasm",
+      "Acute coronary syndrome"
+    ],
+    "answer": 2,
+    "explanation": "Ani ve çok şiddetli başlayıp sırta yayılan ağrı aort diseksiyonu için uyarıcıdır. Slayt çıkan aortta ön göğüs, inen aortta sırt ağrısını vurgular."
+  },
+  {
+    "id": 34,
+    "file": "3. sınıf ders.pdf",
+    "page": 82,
+    "q": "According to the acute chest-pain pathway in the slides, when should the initial ECG be obtained after presentation?",
+    "options": [
+      "Within 10 minutes",
+      "After the first troponin result",
+      "After completing stress imaging",
+      "After 60 minutes of observation",
+      "After 30 minutes of observation"
+    ],
+    "answer": 0,
+    "explanation": "Slayt akut göğüs ağrısında ilk EKG için 10 dakikalık hedef verir. Biyobelirteç sonucunu veya stres incelemesini beklemek bu ilk değerlendirme basamağının yerini tutmaz."
+  },
+  {
+    "id": 35,
+    "file": "Bradycardia_3RD DEGREE.pdf",
+    "page": 4,
+    "q": "Stroke volume cannot increase sufficiently when the heart rate falls sharply. Which hemodynamic variable is most directly threatened?",
+    "options": [
+      "Cardiac output",
+      "Ventricular end-diastolic volume",
+      "Venous capacitance",
+      "Arterial compliance",
+      "Systemic vascular resistance"
+    ],
+    "answer": 0,
+    "explanation": "Kalp debisi kalp hızı ile atım hacminin çarpımıdır. Atım hacmi telafi edemezse belirgin bradikardi debiyi azaltabilir."
+  },
+  {
+    "id": 36,
+    "file": "Bradycardia_3RD DEGREE.pdf",
+    "page": 7,
+    "q": "A resting heart rate is 48/min, with a normal P wave before every QRS and a constant PR interval. Which rhythm is most likely?",
+    "options": [
+      "Mobitz II AV block",
+      "Sinus bradycardia",
+      "Atrial fibrillation with slow response",
+      "Complete AV block",
+      "Sinus arrest"
+    ],
+    "answer": 1,
+    "explanation": "Her QRS öncesinde normal P ve sabit 1:1 ilişki sinüs bradikardisini destekler. Bloklarda iletim kaybı veya AV ayrışma bulunabilir."
+  },
+  {
+    "id": 37,
+    "file": "Bradycardia_3RD DEGREE.pdf",
+    "page": 9,
+    "q": "A rhythm strip shows a pause during which both expected P waves and QRS complexes disappear, followed by an escape beat. Which mechanism best fits?",
+    "options": [
+      "Atrial flutter with variable conduction",
+      "Premature ventricular activation on every cycle",
+      "Progressive AV nodal conduction delay with continuing P waves",
+      "Failure of sinus impulse formation",
+      "Intermittent His–Purkinje block with continuing P waves"
+    ],
+    "answer": 3,
+    "explanation": "Sinüs arrestinde beklenen P dalgası oluşmaz; buna bağlı QRS-T de kaybolur ve kaçış ritmi devreye girebilir. AV blokta ise atriyal aktivite devam eder."
+  },
+  {
+    "id": 38,
+    "file": "Bradycardia_3RD DEGREE.pdf",
+    "page": 11,
+    "q": "A patient has alternating rapid atrial arrhythmias and symptomatic slow pauses. Which syndrome best describes this pattern?",
+    "options": [
+      "Tachycardia–bradycardia syndrome",
+      "Persistent monomorphic VT",
+      "Fixed 2:1 atrial flutter",
+      "Respiratory sinus arrhythmia",
+      "Isolated first-degree AV block"
+    ],
+    "answer": 0,
+    "explanation": "Hızlı atriyal ritimlerle yavaş ritim veya duraklamaların birlikte bulunması taşikardi-bradikardi sendromuna uyar. Semptomların ritimle ilişkilendirilmesi önemlidir."
+  },
+  {
+    "id": 39,
+    "file": "Bradycardia_3RD DEGREE.pdf",
+    "page": 18,
+    "q": "PR intervals lengthen over successive beats until a P wave is not followed by a QRS, after which the sequence restarts. What is the diagnosis?",
+    "options": [
+      "Complete AV block",
+      "Mobitz II second-degree AV block",
+      "First-degree AV block",
+      "Mobitz I second-degree AV block",
+      "Sinus arrest"
+    ],
+    "answer": 3,
+    "explanation": "Kademeli PR uzaması ve ardından iletilmeyen P, Wenckebach yani Mobitz I örüntüsüdür. Mobitz II'de iletilen atımların PR'si sabittir."
+  },
+  {
+    "id": 40,
+    "file": "Bradycardia_3RD DEGREE.pdf",
+    "page": 20,
+    "q": "Conducted beats have identical PR intervals, but occasional P waves fail to conduct. Which block is most likely?",
+    "options": [
+      "Sinus bradycardia",
+      "First-degree AV block",
+      "Respiratory sinus arrhythmia",
+      "Mobitz II second-degree AV block",
+      "Mobitz I second-degree AV block"
+    ],
+    "answer": 3,
+    "explanation": "Sabit PR ile aralıklı iletim kaybı Mobitz II'yi düşündürür. Slayt bunun His–Purkinje sistemiyle ve tam bloğa ilerleme riskiyle ilişkisini vurgular."
+  },
+  {
+    "id": 41,
+    "file": "Bradycardia_3RD DEGREE.pdf",
+    "page": 24,
+    "q": "P waves occur regularly at 85/min and QRS complexes at 32/min, with continuously changing PR relationships. Which diagnosis fits best?",
+    "options": [
+      "Mobitz I AV block",
+      "Complete AV block",
+      "Sinus bradycardia",
+      "Atrial flutter with fixed conduction",
+      "First-degree AV block"
+    ],
+    "answer": 1,
+    "explanation": "Atriyum ve ventriküllerin birbirinden bağımsız düzenli hızlarda çalışması AV dissosiyasyonu gösterir. Yavaş kaçış ritmiyle birlikte bu örüntü tam AV bloğa uyar."
+  },
+  {
+    "id": 42,
+    "file": "Bradycardia_3RD DEGREE.pdf",
+    "page": 26,
+    "q": "A patient develops symptomatic bradycardia after a medication change. Which drug is a plausible reversible contributor listed in the slide?",
+    "options": [
+      "Hydrochlorothiazide",
+      "Atorvastatin",
+      "Losartan",
+      "Verapamil",
+      "Amlodipine"
+    ],
+    "answer": 3,
+    "explanation": "Verapamil AV düğümünü baskılayabilir. Slayt beta bloker, diltiazem ve digoksini de geri döndürülebilir ilaç nedenleri arasında sayar."
+  },
+  {
+    "id": 43,
+    "file": "Examination of the Heart.pdf",
+    "page": 6,
+    "q": "An examiner detects a clearly irregular radial pulse. Which counting method is most appropriate?",
+    "options": [
+      "Count five beats and estimate the interval",
+      "Count for a full minute",
+      "Use the fastest observed interval as the rate",
+      "Count for 10 seconds and multiply by six",
+      "Count for 15 seconds and multiply by four"
+    ],
+    "answer": 1,
+    "explanation": "Düzensiz nabızda tam bir dakika saymak kısa örneklemenin yaratacağı hatayı azaltır. Kısa süreli çarpım yöntemleri düzenli ritimde daha uygundur."
+  },
+  {
+    "id": 44,
+    "file": "Examination of the Heart.pdf",
+    "page": 7,
+    "q": "Which technique is appropriate when examining the carotid pulses?",
+    "options": [
+      "Use firm bilateral pressure during inspiration",
+      "Palpate both carotids while the patient strains",
+      "Palpate one carotid at a time",
+      "Compress both carotids simultaneously",
+      "Maintain bilateral pressure until the pulse slows"
+    ],
+    "answer": 2,
+    "explanation": "Karotisler tek tek palpe edilir. Eşzamanlı bilateral bası serebral kan akımını ve refleks yanıtları olumsuz etkileyebilir."
+  },
+  {
+    "id": 45,
+    "file": "Examination of the Heart.pdf",
+    "page": 9,
+    "q": "Which measurement should be documented when estimating jugular venous pressure at the bedside?",
+    "options": [
+      "Horizontal distance between the carotid and jugular pulse",
+      "Distance along the skin from the clavicle to the jaw",
+      "Vertical venous height above the sternal angle and the bed angle",
+      "Vertical distance from the umbilicus to the clavicle",
+      "The height of the carotid impulse above the apex"
+    ],
+    "answer": 2,
+    "explanation": "JVP için sternal açı üzerindeki dikey venöz yükseklik ve hastanın yatış açısı kaydedilir. Cilt boyunca eğik mesafe veya karotis atımı ölçülmez."
+  },
+  {
+    "id": 46,
+    "file": "Examination of the Heart.pdf",
+    "page": 14,
+    "q": "A cuff that is too small is used on a large upper arm. What error is most likely?",
+    "options": [
+      "Selective loss of the systolic reading with an accurate diastolic value",
+      "Underestimation of blood pressure",
+      "Overestimation of blood pressure",
+      "An unchanged reading regardless of arm circumference",
+      "A falsely low pulse rate with an accurate pressure"
+    ],
+    "answer": 2,
+    "explanation": "Küçük manşon basıncı olduğundan yüksek ölçebilir. Uygun manşon boyutu ve kolun kalp hizasında olması ölçüm doğruluğu için önemlidir."
+  },
+  {
+    "id": 47,
+    "file": "Examination of the Heart.pdf",
+    "page": 15,
+    "q": "Why is systolic pressure first estimated by palpation before auscultatory measurement?",
+    "options": [
+      "To set the deflation rate from the heart rate",
+      "To identify which arm has the shorter conduction time",
+      "To reduce error from an auscultatory gap",
+      "To use phase IV instead of phase V for diastolic pressure",
+      "To determine pulse pressure without auscultation"
+    ],
+    "answer": 2,
+    "explanation": "Palpasyonla sistolik basıncı tahmin etmek oskültatuvar aralığın sistoli yanlış düşük göstermesini önlemeye yardımcı olur. Ardından manşon tahminin yaklaşık 30 mmHg üzerine şişirilir."
+  },
+  {
+    "id": 48,
+    "file": "Examination of the Heart.pdf",
+    "page": 17,
+    "q": "During cuff deflation, sounds first appear at 146 mmHg and disappear at 88 mmHg. What is the recorded blood pressure?",
+    "options": [
+      "117/88 mmHg",
+      "146/58 mmHg",
+      "88/146 mmHg",
+      "176/118 mmHg",
+      "146/88 mmHg"
+    ],
+    "answer": 4,
+    "explanation": "Korotkoff faz I sistolik, faz V yani seslerin kaybolması diyastolik basıncı gösterir. Burada değer 146/88 mmHg'dir."
+  },
+  {
+    "id": 49,
+    "file": "Examination of the Heart.pdf",
+    "page": 20,
+    "q": "After five minutes supine, BP is 134/82 mmHg. Three minutes after standing it is 111/70 mmHg. Which interpretation matches the slide criterion?",
+    "options": [
+      "Only a systolic fall of 30 mmHg would qualify",
+      "The standing pressure establishes a hypertensive emergency",
+      "The fall is below both orthostatic thresholds",
+      "The fall meets the criterion for orthostatic hypotension",
+      "Only a diastolic fall of 20 mmHg would qualify"
+    ],
+    "answer": 3,
+    "explanation": "Sistolik düşüş 23, diyastolik düşüş 12 mmHg'dir. En az 20 sistolik veya 10 diyastolik düşüş kriterini karşılar."
+  },
+  {
+    "id": 50,
+    "file": "Examination of the Heart.pdf",
+    "page": 29,
+    "q": "A low-pitched apical diastolic rumble is suspected. Which examination technique is most suitable?",
+    "options": [
+      "Lightly applied bell with the patient in the left lateral position",
+      "Bell over the carotid while the patient stands",
+      "Firmly applied diaphragm over the right upper sternal border",
+      "Diaphragm over the back during forced inspiration",
+      "Firmly applied bell over the second right interspace"
+    ],
+    "answer": 0,
+    "explanation": "Mitral odaktaki düşük frekanslı sesler sol yan pozisyonda hafif bastırılan çanla daha iyi duyulur. Çana fazla bası düşük frekans avantajını azaltır."
+  },
+  {
+    "id": 51,
+    "file": "HTN.pdf",
+    "page": 3,
+    "q": "A patient's blood pressure is 168/94 mmHg. What is the pulse pressure?",
+    "options": [
+      "94 mmHg",
+      "131 mmHg",
+      "118 mmHg",
+      "262 mmHg",
+      "74 mmHg"
+    ],
+    "answer": 4,
+    "explanation": "Nabız basıncı sistolik eksi diyastolik basınçtır: 168−94=74 mmHg. Ortalama arter basıncıyla aynı kavram değildir."
+  },
+  {
+    "id": 52,
+    "file": "HTN.pdf",
+    "page": 4,
+    "q": "Cardiac output is unchanged while systemic vascular resistance rises. What happens to mean arterial pressure in the slide's simplified relationship?",
+    "options": [
+      "It becomes equal to venous pressure",
+      "It decreases",
+      "It becomes equal to pulse pressure",
+      "It remains fixed",
+      "It increases"
+    ],
+    "answer": 4,
+    "explanation": "Slayttaki basitleştirilmiş ilişkide ortalama arter basıncı kalp debisi×sistemik damar direncidir. Debi sabitken direnç artarsa basınç yükselir."
+  },
+  {
+    "id": 53,
+    "file": "HTN.pdf",
+    "page": 5,
+    "q": "For the same increase in arterial volume, a stiff artery shows a larger rise in pressure. What has decreased?",
+    "options": [
+      "Ventricular contractility",
+      "Arterial compliance",
+      "Pulse pressure",
+      "Blood viscosity",
+      "Systemic vascular resistance"
+    ],
+    "answer": 1,
+    "explanation": "Kompliyans ΔV/ΔP'dir. Aynı hacim değişimine daha büyük basınç yanıtı daha düşük kompliyans anlamına gelir."
+  },
+  {
+    "id": 54,
+    "file": "HTN.pdf",
+    "page": 5,
+    "q": "Which arterial property allows blood stored during systole to support flow during diastole?",
+    "options": [
+      "AV valve recoil during diastole",
+      "Elastic reservoir function",
+      "Increased venous capacitance",
+      "Reduced arterial distensibility",
+      "Peripheral arteriolar constriction alone"
+    ],
+    "answer": 1,
+    "explanation": "Windkessel etkisi büyük arterlerin sistolde esneyip diyastolde geri yaylanmasıyla akımı sürdürmesidir. Bu, arterlerin elastik rezervuar işlevidir."
+  },
+  {
+    "id": 55,
+    "file": "HTN.pdf",
+    "page": 6,
+    "q": "Which mechanism primarily provides rapid blood-pressure regulation over seconds rather than long-term volume control?",
+    "options": [
+      "Renal sodium balance",
+      "Long-term extracellular fluid accumulation",
+      "Chronic aldosterone-mediated volume expansion",
+      "Sustained renal structural remodeling",
+      "Baroreceptor-mediated autonomic adjustment"
+    ],
+    "answer": 4,
+    "explanation": "Baroreseptör ve otonom yanıt kısa süreli düzenleme sağlar. Böbrek, RAAS ve hacim dengesi uzun süreli kontrolde öne çıkar."
+  },
+  {
+    "id": 56,
+    "file": "HTN.pdf",
+    "page": 16,
+    "q": "Using the office threshold stated in these hypertension slides, which repeated clinic reading meets the hypertension criterion?",
+    "options": [
+      "132/88 mmHg",
+      "136/84 mmHg",
+      "128/82 mmHg",
+      "138/86 mmHg",
+      "144/86 mmHg"
+    ],
+    "answer": 4,
+    "explanation": "Bu slaytta ofis hipertansiyonu eşiği sistolik ≥140 veya diyastolik ≥90 mmHg'dir. 144/86 yalnız sistolik bileşenle kriteri karşılar; soru slayttaki sınıflamayı kullanır."
+  },
+  {
+    "id": 57,
+    "file": "HTN.pdf",
+    "page": 23,
+    "q": "An untreated patient repeatedly has high office BP but normal home and ambulatory measurements. Which phenotype fits best?",
+    "options": [
+      "Hypertensive emergency",
+      "Orthostatic hypotension",
+      "Sustained hypertension",
+      "White-coat hypertension",
+      "Masked hypertension"
+    ],
+    "answer": 3,
+    "explanation": "Ofiste yüksek, ofis dışında normal basınç beyaz önlük hipertansiyonudur. Maskeli hipertansiyonda durum tersidir."
+  },
+  {
+    "id": 58,
+    "file": "HTN.pdf",
+    "page": 23,
+    "q": "An untreated patient's clinic BP is normal, but repeated home and ambulatory readings are high. What is this called?",
+    "options": [
+      "White-coat hypertension",
+      "Masked hypertension",
+      "Transient measurement artifact by definition",
+      "Isolated office hypertension",
+      "Orthostatic hypertension"
+    ],
+    "answer": 1,
+    "explanation": "Normal ofis ölçümüne rağmen ofis dışında yüksek basınç maskeli hipertansiyonu tanımlar. Normal klinik ölçüm her ortamda normotansiyon anlamına gelmez."
+  },
+  {
+    "id": 59,
+    "file": "HTN.pdf",
+    "page": 32,
+    "q": "A patient feels well despite repeatedly elevated blood pressure. Which conclusion is most appropriate?",
+    "options": [
+      "Hypertension may be asymptomatic",
+      "Absence of headache excludes hypertension",
+      "Symptoms are required before hypertension can be diagnosed",
+      "Absence of dyspnea proves the measurements are erroneous",
+      "Normal exercise tolerance excludes organ damage"
+    ],
+    "answer": 0,
+    "explanation": "Hipertansiyon sıklıkla belirti vermez. Baş ağrısının veya diğer yakınmaların olmaması yüksek basıncı ve olası organ etkilerini dışlamaz."
+  },
+  {
+    "id": 60,
+    "file": "HTN.pdf",
+    "page": 33,
+    "q": "Which condition is a recognized secondary cause of hypertension in the slides?",
+    "options": [
+      "Primary mitral valve prolapse",
+      "Isolated first-degree atrioventricular block",
+      "Obstructive sleep apnea",
+      "Uncomplicated secundum atrial septal defect",
+      "Isolated pulmonary valve stenosis"
+    ],
+    "answer": 2,
+    "explanation": "Obstrüktif uyku apnesi sekonder hipertansiyon nedenleri arasındadır. Renal, endokrin, ilaç ilişkili nedenler ve koarktasyon da araştırılabilir."
+  },
+  {
+    "id": 61,
+    "file": "HTN.pdf",
+    "page": 34,
+    "q": "Which presentation most strongly prompts evaluation for secondary hypertension according to the slide?",
+    "options": [
+      "A normal ambulatory study with one anxious office reading",
+      "Abrupt worsening of previously controlled hypertension",
+      "Stable mild elevation with no change over many years",
+      "A normal pressure obtained with a correctly sized cuff",
+      "A single high reading immediately after exercise"
+    ],
+    "answer": 1,
+    "explanation": "Önceden kontrollü basıncın aniden kötüleşmesi sekonder neden şüphesini artırır. Genç yaşta belirgin veya dirençli hipertansiyon da slaytta uyarıcıdır."
+  },
+  {
+    "id": 62,
+    "file": "HTN.pdf",
+    "page": 58,
+    "q": "Two patients have BP of 220/120 mmHg. One has acute pulmonary edema; the other has no acute organ injury. What distinguishes the first as a hypertensive emergency?",
+    "options": [
+      "The diastolic pressure alone",
+      "The duration of hypertension alone",
+      "The absence of a prior hypertension diagnosis",
+      "The systolic pressure alone",
+      "Acute target-organ damage"
+    ],
+    "answer": 4,
+    "explanation": "Hipertansif acili belirleyen ağır basınç yüksekliğine eşlik eden akut hedef organ hasarıdır. Aynı sayısal basınç, akut hasar olmadan aynı kategoriye girmez."
+  },
+  {
+    "id": 63,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 2,
+    "q": "A patient has breathlessness and edema. What additional element is needed to support a diagnosis of heart failure as defined in the slides?",
+    "options": [
+      "Evidence of a cardiac structural or functional abnormality causing the syndrome",
+      "A documented ventricular arrhythmia",
+      "A history of myocardial infarction in every case",
+      "Persistent chest pain at rest",
+      "A reduced ejection fraction in every case"
+    ],
+    "answer": 0,
+    "explanation": "Kalp yetersizliği kardiyak yapısal veya işlevsel bozukluğa bağlı klinik sendromdur. Dispne ve ödem tek başına özgül değildir; korunmuş EF ile de kalp yetersizliği görülebilir."
+  },
+  {
+    "id": 64,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 2,
+    "q": "A person has risk factors for heart failure but no symptoms or signs of the syndrome. Which description follows the slide's staging discussion?",
+    "options": [
+      "Advanced heart failure by definition",
+      "At risk for heart failure rather than symptomatic heart failure",
+      "Cardiogenic shock with preserved perfusion",
+      "Symptomatic heart failure because risk factors are present",
+      "Decompensated heart failure by definition"
+    ],
+    "answer": 1,
+    "explanation": "Slayt asemptomatik risk evresini evre A, pre-HF durumunu evre B olarak ayırır. Risk faktörü varlığı tek başına semptomatik kalp yetersizliği değildir."
+  },
+  {
+    "id": 65,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 7,
+    "q": "Which feature is the primary basis of the NYHA functional classification described in the slides?",
+    "options": [
+      "Anatomical severity of coronary stenosis",
+      "Resting pulmonary artery pressure",
+      "Symptom-related functional limitation",
+      "Natriuretic peptide concentration",
+      "Resting left ventricular ejection fraction"
+    ],
+    "answer": 2,
+    "explanation": "NYHA sınıflaması semptomlara ve bunların işlevsel kapasite üzerindeki etkisine dayanır. Anatomik lezyon sayısı veya tek bir laboratuvar değeriyle belirlenmez."
+  },
+  {
+    "id": 66,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 9,
+    "q": "Stroke volume falls from 70 to 40 mL while heart rate remains 70/min. What happens to cardiac output?",
+    "options": [
+      "It remains 4.9 L/min",
+      "It falls from 4.9 to 2.8 L/min",
+      "It falls from 7.0 to 4.0 L/min",
+      "It rises from 2.8 to 4.9 L/min",
+      "It rises from 4.0 to 7.0 L/min"
+    ],
+    "answer": 1,
+    "explanation": "Debi hız×atım hacmidir. Başlangıçta 70×70=4900 mL/dk, sonra 70×40=2800 mL/dk olur."
+  },
+  {
+    "id": 67,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 12,
+    "q": "Long-standing systemic hypertension produces predominantly pressure overload. Which remodeling pattern is expected?",
+    "options": [
+      "Reduced myocyte width with preserved wall thickness",
+      "Serial addition with concentric wall thickening",
+      "Parallel addition with progressive myocyte lengthening",
+      "Serial sarcomere addition with eccentric hypertrophy",
+      "Parallel sarcomere addition with concentric hypertrophy"
+    ],
+    "answer": 4,
+    "explanation": "Basınç yükü sarkomerlerin paralel eklenmesi ve miyositlerin kalınlaşmasıyla konsantrik hipertrofiye yol açar. Seri eklenme hacim yüküne yanıtı tanımlar."
+  },
+  {
+    "id": 68,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 12,
+    "q": "Chronic ventricular volume overload predominantly increases diastolic wall stress. Which adaptation best matches the slide?",
+    "options": [
+      "Serial addition with a progressively smaller chamber",
+      "Serial sarcomere addition with eccentric chamber hypertrophy",
+      "Parallel sarcomere addition with concentric hypertrophy",
+      "Myocyte shortening with increased relative wall thickness",
+      "Parallel addition with reduced chamber compliance alone"
+    ],
+    "answer": 1,
+    "explanation": "Hacim yükü sarkomerlerin seri eklenmesi, miyosit uzaması ve ventrikül genişlemesiyle eksantrik hipertrofi oluşturur."
+  },
+  {
+    "id": 69,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 16,
+    "q": "Which condition is described as the main cause of chronic right-sided heart failure overall?",
+    "options": [
+      "Pulmonary hypertension secondary to left ventricular dysfunction",
+      "Isolated pulmonary valve regurgitation",
+      "Isolated right ventricular infarction",
+      "Arrhythmogenic right ventricular cardiomyopathy",
+      "Primary pulmonary arterial hypertension"
+    ],
+    "answer": 0,
+    "explanation": "Slaytta kronik sağ kalp yetersizliğinin başlıca nedeni sol ventrikül bozukluğuna bağlı pulmoner hipertansiyondur. Diğer seçenekler izole sağ yetersizlik nedenleri olabilir."
+  },
+  {
+    "id": 70,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 26,
+    "q": "A patient has symptoms compatible with HF and an LVEF of 60%. Which additional finding most supports HFpEF?",
+    "options": [
+      "A single episode of nonexertional palpitations",
+      "An isolated elevated ESR without cardiac abnormalities",
+      "A normal chest examination as the sole diagnostic evidence",
+      "Objective evidence of raised LV filling pressure or diastolic dysfunction",
+      "A normal ejection fraction as the sole diagnostic evidence"
+    ],
+    "answer": 3,
+    "explanation": "Korunmuş EF tek başına HFpEF tanısı koydurmaz. Semptomlara ek olarak diyastolik işlev bozukluğu veya artmış dolum basıncıyla uyumlu nesnel bulgular gerekir."
+  },
+  {
+    "id": 71,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 29,
+    "q": "Severe anemia produces fatigue and dyspnea, but cardiac evaluation shows no dysfunction. Which interpretation matches the slide?",
+    "options": [
+      "Anemia necessarily proves HFrEF",
+      "Dyspnea alone establishes HFpEF",
+      "A noncardiac disorder may mimic the HF syndrome",
+      "Every cause of exercise intolerance is heart failure",
+      "Normal cardiac function establishes right-sided HF"
+    ],
+    "answer": 2,
+    "explanation": "Anemi, akciğer, böbrek ve tiroid hastalıkları kalp yetersizliğini taklit edebilir. Kardiyak bozukluk olmadan benzer semptomlar HF tanısı için yeterli değildir."
+  },
+  {
+    "id": 72,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 38,
+    "q": "Jugular venous height is 7 cm above the sternal angle. Using the slide's 5-cm correction, what is the estimated right atrial pressure?",
+    "options": [
+      "12 cm H2O",
+      "5 cm H2O",
+      "7 cm H2O",
+      "2 cm H2O",
+      "35 cm H2O"
+    ],
+    "answer": 0,
+    "explanation": "Slayttaki yaklaşımla sağ atriyum basıncı sternal açı üzerindeki yükseklik+5 cm'dir. Burada 7+5=12 cm H2O bulunur."
+  },
+  {
+    "id": 73,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 40,
+    "q": "Firm abdominal pressure causes neck veins to remain elevated throughout a 20-second compression. What does this response suggest?",
+    "options": [
+      "Primary carotid sinus hypersensitivity",
+      "Impaired right-heart accommodation of increased venous return",
+      "Normal adaptation after a transient venous pressure rise",
+      "Isolated reduction in left ventricular afterload",
+      "An isolated increase in pulmonary gas diffusion"
+    ],
+    "answer": 1,
+    "explanation": "Normalde başlangıçtaki venöz yükselme bazale döner. Bası boyunca yüksekliğin sürmesi sağ kalbin artan venöz dönüşü karşılayamamasını düşündüren hepatojuguler yanıttır."
+  },
+  {
+    "id": 74,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 41,
+    "q": "The point of maximal impulse is enlarged and displaced laterally. Which finding does this most directly suggest?",
+    "options": [
+      "A parasternal right ventricular pressure heave",
+      "A localized systolic thrill over the aortic area",
+      "An isolated loud pulmonary component of S2",
+      "A pericardial friction rub without chamber change",
+      "Cardiac enlargement"
+    ],
+    "answer": 4,
+    "explanation": "Geniş ve lateral yer değiştirmiş apeks atımı kardiyomegaliyi düşündürür. Tek başına nedenini veya kapak lezyonunu belirlemez."
+  },
+  {
+    "id": 75,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 42,
+    "q": "How does a completely normal ECG affect the evaluation of suspected chronic heart failure according to the slides?",
+    "options": [
+      "It proves a noncardiac cause of all symptoms",
+      "It makes echocardiography incapable of adding information",
+      "It establishes advanced heart failure",
+      "It makes heart failure less likely",
+      "It confirms heart failure with preserved EF"
+    ],
+    "answer": 3,
+    "explanation": "Normal EKG kalp yetersizliği olasılığını azaltır; mutlak dışlama olarak yorumlanmamalıdır. EKG bulguları diğer klinik ve görüntüleme verileriyle değerlendirilir."
+  },
+  {
+    "id": 76,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 45,
+    "q": "In the chronic HF assessment described in the slides, a BNP of 20 pg/mL has which implication?",
+    "options": [
+      "It confirms cardiogenic shock",
+      "It establishes severe HFrEF",
+      "It specifically identifies a valve lesion",
+      "It makes HF less likely",
+      "It establishes HFpEF"
+    ],
+    "answer": 3,
+    "explanation": "Kronik değerlendirmede BNP <35 pg/mL kalp yetersizliğini daha az olası kılar. Yüksek BNP de tek başına özgül değildir; klinik bağlam gerekir."
+  },
+  {
+    "id": 77,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 46,
+    "q": "Which investigation provides LVEF, chamber dimensions, valve function, and markers of diastolic function in one examination?",
+    "options": [
+      "Echocardiography",
+      "Standard 12-lead electrocardiography",
+      "Chest radiography",
+      "Ambulatory rhythm monitoring",
+      "Natriuretic peptide measurement"
+    ],
+    "answer": 0,
+    "explanation": "Ekokardiyografi sistolik ve diyastolik işlev, boşluk boyutları, kapaklar ve sağ kalp hakkında bilgi sağlar. Diğer testler bu yapısal değerlendirmeyi birlikte sunmaz."
+  },
+  {
+    "id": 78,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 48,
+    "q": "Why are thyroid function and blood chemistry included in the HF work-up?",
+    "options": [
+      "To establish coronary anatomy directly",
+      "To measure ventricular filling pressures directly",
+      "To distinguish all valve murmurs by laboratory pattern",
+      "To replace cardiac imaging in every patient",
+      "To identify treatable contributors and assess treatment suitability"
+    ],
+    "answer": 4,
+    "explanation": "Bu incelemeler tiroid bozukluğu gibi düzeltilebilir nedenleri, eşlik eden durumları ve tedaviye uygunluğu değerlendirir. Böbrek işlevi ve elektrolitler tedavi izlemi için de önemlidir."
+  },
+  {
+    "id": 79,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 51,
+    "q": "A chest radiograph in a breathless patient shows pulmonary congestion. How should this finding be used?",
+    "options": [
+      "As proof of the precise coronary lesion",
+      "As a direct measurement of ejection fraction",
+      "As a replacement for all clinical assessment",
+      "As supportive evidence integrated with the rest of the HF assessment",
+      "As proof that valvular disease is absent"
+    ],
+    "answer": 3,
+    "explanation": "Akciğer grafisi konjesyon ve kardiyomegaliyle HF'yi destekleyebilir; ayrıca pulmoner nedenleri araştırır. EF veya kesin etiyolojiyi tek başına belirlemez."
+  },
+  {
+    "id": 80,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 56,
+    "q": "CMR shows a subendocardial scar pattern. Which etiology does the slide contrast with the mid-wall pattern of dilated cardiomyopathy?",
+    "options": [
+      "Acute pericarditis without myocardial involvement",
+      "Physiological athletic remodeling",
+      "Pressure-overload hypertrophy without infarction",
+      "Ischemic heart disease",
+      "Nonischemic dilated cardiomyopathy"
+    ],
+    "answer": 3,
+    "explanation": "Slayt iskemik hastalıkta subendokardiyal skarı, dilate kardiyomiyopatide tipik orta duvar skarından ayırır. Geç gadolinyum tutulumu etiyoloji değerlendirmesine katkı sağlar."
+  },
+  {
+    "id": 81,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 63,
+    "q": "A patient with known HF develops worsening congestion requiring urgent intensification of treatment. Which term best describes this presentation?",
+    "options": [
+      "Decompensated heart failure",
+      "Asymptomatic risk stage",
+      "Isolated physiological exercise intolerance",
+      "Pre-HF without clinical manifestations",
+      "Stable compensated HF by definition"
+    ],
+    "answer": 0,
+    "explanation": "Acil değerlendirme ve tedavi başlatma veya yoğunlaştırma gerektiren yeni/kötüleşen bulgular dekompanse HF tanımına uyar. Önceden HF tanısı olması zorunlu değildir."
+  },
+  {
+    "id": 82,
+    "file": "KKY 3. sınıf 2026-27.pdf",
+    "page": 68,
+    "q": "Which feature defines cardiogenic shock in the slide?",
+    "options": [
+      "A preserved EF with no clinical abnormalities",
+      "An isolated ankle edema with normal perfusion",
+      "Critical end-organ hypoperfusion caused by primary cardiac dysfunction",
+      "A low heart rate without symptoms or organ effects",
+      "An elevated BNP without perfusion abnormalities"
+    ],
+    "answer": 2,
+    "explanation": "Kardiyojenik şokun temel özelliği primer kardiyak bozukluğun kritik organ hipoperfüzyonuna yol açmasıdır. Tek bir biyobelirteç veya nabız değeri tanımı karşılamaz."
+  },
+  {
+    "id": 83,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 4,
+    "q": "An arrhythmia is caused by an impulse repeatedly circulating through an established conduction circuit. Which mechanism is responsible?",
+    "options": [
+      "Delayed afterdepolarization alone",
+      "Enhanced normal automaticity",
+      "Early afterdepolarization alone",
+      "Failure of impulse formation",
+      "Re-entry"
+    ],
+    "answer": 4,
+    "explanation": "Reentride impuls uygun bir devre içinde yeniden dolaşarak ritmi sürdürür. Otomatisite ve tetiklenmiş aktivite farklı aritmi mekanizmalarıdır."
+  },
+  {
+    "id": 84,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 5,
+    "q": "A patient presents with a rapid rhythm. Which sequence best reflects the slide's initial ECG approach?",
+    "options": [
+      "Assess stability, QRS width, regularity, and P-wave relationship",
+      "Determine the rate alone, then assign the rhythm from age",
+      "Classify QRS width before checking perfusion, then assess rate alone",
+      "Assess regularity alone, then assign all narrow rhythms to sinus tachycardia",
+      "Assess P-wave morphology before checking perfusion, then ignore regularity"
+    ],
+    "answer": 0,
+    "explanation": "Taşikardi değerlendirmesinde önce klinik stabilite, ardından QRS genişliği, düzenlilik ve P ilişkisi incelenir. Bu yaklaşım ritmin ayrımını ve aciliyeti yönlendirir."
+  },
+  {
+    "id": 85,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 6,
+    "q": "A regular tachycardia has a QRS duration of 160 ms. Which diagnostic possibility should receive particular attention?",
+    "options": [
+      "Ventricular tachycardia",
+      "Orthodromic AV re-entry with normal intraventricular conduction",
+      "Typical atrial flutter with normally conducted QRS complexes",
+      "Sinus tachycardia with normal intraventricular conduction",
+      "AV nodal re-entrant tachycardia with normal intraventricular conduction"
+    ],
+    "answer": 0,
+    "explanation": "120 ms ve üzeri QRS geniş kompleks taşikardiyi tanımlar. Slayt bu durumda VT'nin özellikle düşünülmesini vurgular; genişlik tek başına tüm ayırıcı tanıyı bitirmez."
+  },
+  {
+    "id": 86,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 7,
+    "q": "A febrile, dehydrated patient develops a gradually accelerating narrow-complex rhythm with a P wave before each QRS. Which rhythm is most likely?",
+    "options": [
+      "Complete AV block",
+      "Ventricular fibrillation",
+      "Typical AV nodal re-entrant tachycardia",
+      "Monomorphic ventricular tachycardia",
+      "Sinus tachycardia"
+    ],
+    "answer": 4,
+    "explanation": "Kademeli hızlanma, her QRS öncesi P ve ateş/dehidratasyon sinüs taşikardisini destekler. AVNRT gibi paroksismal SVT'ler sıklıkla ani başlar."
+  },
+  {
+    "id": 87,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 9,
+    "q": "Which circuit distinguishes AV re-entrant tachycardia from AV nodal re-entrant tachycardia?",
+    "options": [
+      "A circuit involving an accessory atrioventricular pathway",
+      "A circuit confined to dual AV nodal pathways",
+      "A macro-re-entry circuit around the tricuspid annulus",
+      "A focal automatic source within atrial myocardium",
+      "A scar-related circuit confined to ventricular myocardium"
+    ],
+    "answer": 0,
+    "explanation": "AVRT aksesuar AV yolu içeren reentri devresidir. AVNRT'nin devresi AV düğüm ve yakınındaki farklı iletim özellikleriyle ilişkilidir."
+  },
+  {
+    "id": 88,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 11,
+    "q": "A narrow-complex tachycardia is irregularly irregular, with no consistent discrete P waves. Which diagnosis is most likely?",
+    "options": [
+      "AV nodal re-entrant tachycardia",
+      "Monomorphic ventricular tachycardia",
+      "Atrial flutter with fixed 2:1 conduction",
+      "Sinus tachycardia",
+      "Atrial fibrillation"
+    ],
+    "answer": 4,
+    "explanation": "Belirgin düzensizlik ve düzenli P dalgalarının yokluğu AF'yi destekler. Sabit iletimli flutter ve AVNRT genellikle daha düzenlidir."
+  },
+  {
+    "id": 89,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 13,
+    "q": "The atrial rate is about 300/min with inferior-lead sawtooth waves, while the ventricular rate is about 150/min. What is the most likely rhythm?",
+    "options": [
+      "Sinus tachycardia with 1:1 conduction",
+      "Atrial fibrillation with complete AV block",
+      "AV nodal re-entry with 3:1 conduction",
+      "Atrial flutter with 2:1 AV conduction",
+      "Monomorphic ventricular tachycardia"
+    ],
+    "answer": 3,
+    "explanation": "Flutter atriyal hızı çoğunlukla 250–350/dk'dır. 300/dk atriyal aktivitenin 2:1 iletimi yaklaşık 150/dk ventrikül hızı verir."
+  },
+  {
+    "id": 90,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 15,
+    "q": "A patient with an old myocardial scar develops regular wide-complex tachycardia with a similar QRS shape from beat to beat. Which rhythm fits best?",
+    "options": [
+      "Respiratory sinus arrhythmia",
+      "Monomorphic ventricular tachycardia",
+      "Ventricular fibrillation",
+      "Atrial fibrillation with variable aberrancy",
+      "Polymorphic ventricular tachycardia"
+    ],
+    "answer": 1,
+    "explanation": "Benzer morfolojili ardışık geniş kompleksler monomorfik VT'yi düşündürür. Skar dokusu reentri için zemin oluşturabilir."
+  },
+  {
+    "id": 91,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 17,
+    "q": "A polymorphic ventricular tachycardia occurs after marked QT prolongation. Which term is most appropriate?",
+    "options": [
+      "Sinus tachycardia with aberrancy",
+      "Typical atrial flutter",
+      "Torsades de pointes",
+      "AV nodal re-entrant tachycardia",
+      "Accelerated idioventricular rhythm"
+    ],
+    "answer": 2,
+    "explanation": "Uzamış QT zeminindeki karakteristik polimorfik VT torsades de pointes olarak adlandırılır. Normal QT ile oluşan polimorfik VT aynı mekanizmayı zorunlu olarak taşımaz."
+  },
+  {
+    "id": 92,
+    "file": "Tachyarrhythmias_Year3_Yeditepe.pdf",
+    "page": 23,
+    "q": "Which finding most strongly indicates hemodynamic instability during tachycardia?",
+    "options": [
+      "An isolated awareness of heartbeat with normal perfusion",
+      "A heart rate above 100/min without other abnormalities",
+      "A regular R–R interval alone",
+      "New altered mental status with hypotension",
+      "A narrow QRS alone"
+    ],
+    "answer": 3,
+    "explanation": "Hipotansiyon ve bilinç değişikliği organ perfüzyonunun bozulduğunu düşündürür. Slayt şok, iskemik ağrı ve akut HF'yi de instabilite göstergeleri arasında sayar."
+  },
+  {
+    "id": 93,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 5,
+    "q": "A stenotic aortic valve has commissural fusion and a small central orifice. Which etiology best matches this morphology?",
+    "options": [
+      "Rheumatic valve disease",
+      "Subvalvular fibrous membrane",
+      "Supravalvular aortic narrowing",
+      "Degenerative calcification of a trileaflet valve",
+      "Calcification of a congenital bicuspid valve"
+    ],
+    "answer": 0,
+    "explanation": "Komissür füzyonu ve küçük santral açıklık romatizmal aort hastalığına uyar. Kalsifik hastalıkta yaprakçık kalınlaşması ve kalsifikasyon ön plandadır."
+  },
+  {
+    "id": 94,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 6,
+    "q": "Which ventricular loading abnormality is produced primarily by aortic stenosis?",
+    "options": [
+      "Isolated right atrial volume overload",
+      "Isolated left atrial volume overload without LV effects",
+      "Left ventricular volume overload from diastolic backflow",
+      "Left ventricular pressure overload",
+      "Reduced left ventricular systolic wall stress"
+    ],
+    "answer": 3,
+    "explanation": "Aort darlığı sol ventrikül çıkışında direnç oluşturarak basınç yükü yaratır. Sonuçları LV hipertrofisi, diyastolik bozukluk ve egzersizde debi kısıtlanmasıdır."
+  },
+  {
+    "id": 95,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 9,
+    "q": "An older patient has a systolic aortic murmur and a small, delayed carotid upstroke. Which pulse description fits?",
+    "options": [
+      "Pulsus parvus et tardus",
+      "Pulsus paradoxus",
+      "Pulsus altus et celer",
+      "Pulsus bisferiens",
+      "Bounding pulse with rapid collapse"
+    ],
+    "answer": 0,
+    "explanation": "Küçük ve geç yükselen karotis nabzı pulsus parvus et tardus olarak adlandırılır ve aort darlığını destekler. Hızlı yükselip çöken nabız aort yetersizliğiyle ilişkilidir."
+  },
+  {
+    "id": 96,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 13,
+    "q": "Which examination change supports more severe aortic stenosis?",
+    "options": [
+      "A fixed split S2 with a pulmonary flow murmur",
+      "A continuous infraclavicular murmur",
+      "A low-pitched apical diastolic rumble with an opening snap",
+      "A longer, late-peaking systolic murmur with diminished S2",
+      "A short early-peaking murmur with a normal carotid upstroke"
+    ],
+    "answer": 3,
+    "explanation": "Uzun ve geç tepe yapan üfürüm, azalmış S2 ve gecikmiş küçük nabız ileri AS lehinedir. Diğer örüntüler farklı lezyonları veya daha hafif darlığı düşündürür."
+  },
+  {
+    "id": 97,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 18,
+    "q": "In low-flow, low-gradient AS, dobutamine increases flow but the valve area remains relatively fixed. Which interpretation is supported?",
+    "options": [
+      "Pure aortic regurgitation without obstruction",
+      "A normal aortic valve by definition",
+      "Nonsevere stenosis with flow-dependent incomplete opening",
+      "Isolated mitral stenosis",
+      "True anatomically severe aortic stenosis"
+    ],
+    "answer": 4,
+    "explanation": "Gerçek ciddi AS'de artan akıma rağmen açıklık görece sabittir. Psödociddi durumda kontraktilite ve akım artınca kapak alanı belirgin büyüyebilir."
+  },
+  {
+    "id": 98,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 20,
+    "q": "Aortic regurgitation develops despite initially intact leaflets because the aortic root enlarges. Which mechanism explains the regurgitation?",
+    "options": [
+      "Failure of leaflet coaptation due to root distortion",
+      "Commissural fusion reducing the systolic valve opening",
+      "Papillary muscle displacement causing leaflet tethering",
+      "Ventricular septal hypertrophy producing dynamic obstruction",
+      "Rupture of mitral chordae with leaflet flail"
+    ],
+    "answer": 0,
+    "explanation": "Aort kökü genişlemesi yaprakçıkları kapanma merkezinden uzaklaştırarak koaptasyonu bozabilir. AR yalnız primer yaprakçık hasarıyla oluşmaz."
+  },
+  {
+    "id": 99,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 24,
+    "q": "Why can acute severe aortic regurgitation cause pulmonary edema before marked LV enlargement develops?",
+    "options": [
+      "Compensatory hypertrophy is completed before symptoms appear",
+      "The ventricle has had no time to develop compensatory dilation and increased compliance",
+      "Acute regurgitation immediately increases ventricular compliance",
+      "Acute volume loading initially reduces left atrial pressure",
+      "The effective forward stroke volume rises as filling pressure falls"
+    ],
+    "answer": 1,
+    "explanation": "Akut AR'de kronik hastalıktaki dilatasyon ve kompliyans uyumu için zaman yoktur. Dolum basıncı hızla artarak pulmoner ödem ve dolaşım bozulmasına yol açabilir."
+  },
+  {
+    "id": 100,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 28,
+    "q": "Visible nail-bed capillary pulsations are found in a patient with chronic aortic regurgitation. What is this sign called?",
+    "options": [
+      "An opening snap",
+      "De Musset's sign",
+      "Quincke's sign",
+      "Kussmaul's sign",
+      "Pulsus parvus et tardus"
+    ],
+    "answer": 2,
+    "explanation": "Quincke bulgusu tırnak yatağındaki kapiller pulsasyondur. De Musset başın nabızla sallanmasını, parvus et tardus ise AS'nin nabzını tanımlar."
+  },
+  {
+    "id": 101,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 29,
+    "q": "A patient with severe AR has an apical diastolic rumble despite no primary mitral stenosis. Which explanation is most likely?",
+    "options": [
+      "An Austin Flint murmur from the regurgitant jet interacting with the mitral valve",
+      "A systolic click from mitral valve prolapse",
+      "A continuous ductal shunt murmur",
+      "An opening snap from rheumatic commissural fusion",
+      "A pulmonary flow murmur from an atrial septal defect"
+    ],
+    "answer": 0,
+    "explanation": "Austin Flint üfürümü AR jetinin mitral kapakla etkileşmesi ve göreceli mitral daralma ile ilişkili apikal diyastolik rulmandır. Organik MS varlığını zorunlu kılmaz."
+  },
+  {
+    "id": 102,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 47,
+    "q": "What is the primary hemodynamic abnormality of mitral stenosis?",
+    "options": [
+      "A systolic pressure gradient between the LV and aorta",
+      "Systolic backflow from the RV into the RA",
+      "Diastolic backflow from the aorta into the LV",
+      "A diastolic pressure gradient between the left atrium and left ventricle",
+      "A continuous pressure gradient between aorta and pulmonary artery"
+    ],
+    "answer": 3,
+    "explanation": "MS sol atriyumdan sol ventriküle diyastolik akımı engeller. Artan LA basıncı pulmoner venlere yansır ve pulmoner hipertansiyona ilerleyebilir."
+  },
+  {
+    "id": 103,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 49,
+    "q": "A patient with slowly progressive severe mitral stenosis reports few symptoms. Which history may explain this apparent discrepancy?",
+    "options": [
+      "A history of progressively increasing daily walking distance",
+      "Symptoms occurring only with isolated ventricular ectopy",
+      "Chest discomfort relieved by local chest-wall pressure",
+      "Improved functional capacity despite increasing obstruction",
+      "Gradual reduction in daily activity"
+    ],
+    "answer": 4,
+    "explanation": "Yavaş ilerleyen MS'de hasta aktivitesini fark etmeden azaltabilir. Bu nedenle semptom sorgusunda gerçek efor düzeyini değerlendirmek önemlidir."
+  },
+  {
+    "id": 104,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 53,
+    "q": "Which auscultatory pattern best fits mitral stenosis?",
+    "options": [
+      "High-frequency early diastolic decrescendo at the left sternal border",
+      "Harsh systolic murmur radiating to the neck",
+      "Low-pitched apical diastolic rumble",
+      "High-pitched apical holosystolic murmur radiating to the axilla",
+      "Continuous infraclavicular machinery murmur"
+    ],
+    "answer": 2,
+    "explanation": "MS üfürümü apeks üzerinde düşük frekanslı diyastolik rulmandır. Holosistolik apikal üfürüm MR'yi, erken diyastolik dekresendo ise AR'yi düşündürür."
+  },
+  {
+    "id": 105,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 56,
+    "q": "Before percutaneous mitral balloon commissurotomy, which issue is specifically assessed with TEE in the slide?",
+    "options": [
+      "Pericardial thickness and aortic wall calcification",
+      "Coronary calcium burden and renal artery anatomy",
+      "Right atrial thrombus and pulmonary valve stenosis",
+      "Sinus node recovery time and AV nodal refractory period",
+      "Left atrial thrombus and the severity of associated MR"
+    ],
+    "answer": 4,
+    "explanation": "TEE sol atriyumda trombüs varlığını ve eşlik eden MR derecesini değerlendirir. Bu bilgiler balon komissürotomiye uygunluk açısından önemlidir."
+  },
+  {
+    "id": 106,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 61,
+    "q": "Which cause of mitral regurgitation is classified as secondary rather than primary in the slides?",
+    "options": [
+      "Mitral valve prolapse",
+      "Left ventricular systolic dysfunction",
+      "Infective endocarditis of the valve",
+      "Rheumatic leaflet disease",
+      "Congenital leaflet abnormality"
+    ],
+    "answer": 1,
+    "explanation": "LV sistolik bozukluğu geometriyi ve papiller kas konumunu değiştirerek sekonder MR yapabilir. Diğer seçenekler kapak aparatının primer hastalıklarıdır."
+  },
+  {
+    "id": 107,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 68,
+    "q": "A high-frequency holosystolic murmur is loudest at the apex and radiates to the axilla. Which lesion is most likely?",
+    "options": [
+      "Aortic regurgitation",
+      "Aortic stenosis",
+      "Mitral regurgitation",
+      "Pulmonary stenosis",
+      "Mitral stenosis"
+    ],
+    "answer": 2,
+    "explanation": "Kronik MR tipik olarak apeks üzerinde holosistolik ve yüksek frekanslıdır; aksillaya yayılır. MS diyastolik, AS ise ejeksiyon tipi sistolik üfürüm oluşturur."
+  },
+  {
+    "id": 108,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 69,
+    "q": "Acute severe MR produces a murmur confined mainly to early systole. Which mechanism explains this variant?",
+    "options": [
+      "Rapid equalization of LV and LA pressures",
+      "A persistent LV–LA gradient throughout late diastole",
+      "Progressive leaflet prolapse restricted to late systole",
+      "Delayed mitral opening during ventricular filling",
+      "A fixed LV–aortic pressure gradient during ejection"
+    ],
+    "answer": 0,
+    "explanation": "Akut MR'de sol atriyum basıncı hızla yükselerek LV-LA basınç farkını azaltabilir. Bu nedenle ciddi MR her zaman tüm sistol boyunca üfürüm vermeyebilir."
+  },
+  {
+    "id": 109,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 78,
+    "q": "Long-axis echocardiography shows a mitral leaflet displaced 3 mm into the LA above the annular plane during systole. Which diagnosis meets the slide criterion?",
+    "options": [
+      "Mitral valve prolapse",
+      "Normal leaflet motion by the stated threshold",
+      "Mitral stenosis",
+      "Atrial septal aneurysm",
+      "Aortic valve prolapse"
+    ],
+    "answer": 0,
+    "explanation": "Slayt MVP için uzun eksende mitral yaprakçığın anüler düzlemin en az 2 mm üstüne sistolik yer değiştirmesini kullanır. Üç mm bu eşiği karşılar."
+  },
+  {
+    "id": 110,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 86,
+    "q": "Acute rheumatic fever follows a pharyngeal infection. Which process best describes the disease in the slides?",
+    "options": [
+      "An acute systemic immune response after group A streptococcal infection",
+      "A degenerative calcification of aging aortic leaflets",
+      "A congenital defect of the atrioventricular septum",
+      "An isolated viral infection confined to the pericardium",
+      "Direct bacterial invasion of every affected joint"
+    ],
+    "answer": 0,
+    "explanation": "Akut romatizmal ateş grup A beta hemolitik streptokok farenjiti sonrası gelişebilen sistemik immün hastalıktır. Enfektif endokarditteki doğrudan mikrobiyal invazyondan ayrılır."
+  },
+  {
+    "id": 111,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 97,
+    "q": "A myocardial lesion contains central fibrinoid material surrounded by characteristic inflammatory cells in rheumatic carditis. Which lesion is being described?",
+    "options": [
+      "Atherosclerotic lipid core",
+      "Calcific aortic nodule",
+      "Infected valvular vegetation",
+      "Sterile platelet-rich coronary thrombus",
+      "Aschoff body"
+    ],
+    "answer": 4,
+    "explanation": "Aschoff cisimciği romatizmal karditin karakteristik histolojik lezyonudur. Slayt santral fibrinoid materyal ve Anitschkow/Aschoff hücrelerini tanımlar."
+  },
+  {
+    "id": 112,
+    "file": "Valvular Disease and İEand ARA 2025-26.pdf",
+    "page": 108,
+    "q": "Which joint pattern most strongly supports rheumatic polyarthritis as described in the slides?",
+    "options": [
+      "Persistent erosive arthritis of the same small joints",
+      "Painless lifelong restriction of a single congenital joint",
+      "Migratory involvement of large joints without residual deformity",
+      "Symmetric deforming arthritis unchanged by anti-inflammatory therapy",
+      "Isolated progressive destruction of one vertebral body"
+    ],
+    "answer": 2,
+    "explanation": "Romatizmal poliartrit büyük eklemler arasında göç eder, kalıcı deformite bırakmaz ve antiinflamatuvarlara belirgin yanıt verir. Eroziv kalıcı küçük eklem hastalığından ayrılır."
+  },
+  {
+    "id": 113,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 15,
+    "q": "An atrial septal defect is centered in the fossa ovalis. Which anatomical type is most likely?",
+    "options": [
+      "Unroofed coronary sinus",
+      "Superior sinus venosus defect",
+      "Secundum ASD",
+      "Primum ASD",
+      "Inferior sinus venosus defect"
+    ],
+    "answer": 2,
+    "explanation": "Fossa ovalis bölgesindeki defekt sekundum ASD'dir. Primum kruksa, sinüs venozus defektleri kaval girişlere komşudur."
+  },
+  {
+    "id": 114,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 16,
+    "q": "An ASD near the SVC entry is associated with anomalous right pulmonary venous drainage. Which type fits best?",
+    "options": [
+      "Secundum ASD",
+      "Isolated patent foramen ovale",
+      "Inferior sinus venosus defect",
+      "Superior sinus venosus defect",
+      "Primum ASD"
+    ],
+    "answer": 3,
+    "explanation": "Üst sinüs venozus ASD, sağ pulmoner venlerin SVC veya sağ atriyuma anormal bağlantısıyla ilişkili olabilir. Yerleşim ve venöz anomali birlikte ayırt ettirir."
+  },
+  {
+    "id": 115,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 18,
+    "q": "A significant uncomplicated ASD causes a left-to-right shunt. Which chamber-loading pattern is expected?",
+    "options": [
+      "Right ventricular pressure overload without increased flow",
+      "Isolated aortic root volume overload",
+      "Isolated left atrial pressure overload",
+      "Right atrial and right ventricular volume overload",
+      "Isolated left ventricular pressure overload"
+    ],
+    "answer": 3,
+    "explanation": "ASD'deki soldan sağa şant sağ atriyum ve sağ ventrikülde hacim yükü ve dilatasyon yapar. Bu durum AS'nin LV basınç yükünden farklıdır."
+  },
+  {
+    "id": 116,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 19,
+    "q": "An adult has a pulmonary systolic flow murmur and fixed splitting of S2. Which lesion is most likely?",
+    "options": [
+      "Aortic regurgitation",
+      "Small restrictive ventricular septal defect",
+      "Mitral stenosis",
+      "Atrial septal defect",
+      "Isolated aortic stenosis"
+    ],
+    "answer": 3,
+    "explanation": "Sabit çiftleşmiş S2 ve pulmoner akım üfürümü ASD için tipiktir. Artan sağ kalp akımı oskültasyon bulgularını açıklar."
+  },
+  {
+    "id": 117,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 27,
+    "q": "What produces the systolic murmur in a typical ASD?",
+    "options": [
+      "Systolic flow through a ventricular septal defect",
+      "Turbulent flow directly across the atrial defect",
+      "Increased flow across the pulmonary valve",
+      "Obstruction at the mitral valve",
+      "Regurgitation through the aortic valve"
+    ],
+    "answer": 2,
+    "explanation": "ASD'nin sistolik üfürümü genellikle deliğin kendisinden değil, pulmoner kapaktan artmış akımdan kaynaklanır."
+  },
+  {
+    "id": 118,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 23,
+    "q": "A patient with ASD has severe pulmonary vascular disease and Eisenmenger physiology. How does this affect the closure decision in the slides?",
+    "options": [
+      "Closure is indicated once cyanosis replaces exertional dyspnea",
+      "Closure is selected solely according to defect diameter",
+      "It is a contraindication to closure",
+      "Surgical closure is favored regardless of shunt direction",
+      "Device closure is preferred because it eliminates pulmonary resistance"
+    ],
+    "answer": 2,
+    "explanation": "Eisenmenger fizyolojisi ve yüksek pulmoner damar direnci varlığında şantın kapatılması uygun değildir. Slayt bunu kapatma kontrendikasyonu olarak belirtir."
+  },
+  {
+    "id": 119,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 30,
+    "q": "An asymptomatic adult has a loud pansystolic murmur and thrill at the lower left sternal edge. Which lesion is most consistent with this pattern?",
+    "options": [
+      "Small restrictive VSD",
+      "Isolated pulmonary regurgitation",
+      "Secundum ASD",
+      "Large nonrestrictive VSD with near-equal ventricular pressures",
+      "Isolated mitral stenosis"
+    ],
+    "answer": 0,
+    "explanation": "Küçük restriktif VSD yüksek basınç farkı nedeniyle belirgin pansistolik üfürüm ve tril verebilir. Üfürümün gürlüğü defekt büyüklüğüyle doğrusal değildir."
+  },
+  {
+    "id": 120,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 36,
+    "q": "Incomplete fusion of the endocardial cushions primarily explains which congenital lesion?",
+    "options": [
+      "Coarctation of the aorta",
+      "Isolated patent ductus arteriosus",
+      "Transposition of the great arteries",
+      "Isolated bicuspid aortic valve",
+      "Atrioventricular septal defect"
+    ],
+    "answer": 4,
+    "explanation": "Endokardiyal yastıklar septumların ve AV kapakların oluşumuna katkı sağlar. Füzyon kusuru AVSD'nin temel gelişim mekanizmasıdır."
+  },
+  {
+    "id": 121,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 40,
+    "q": "Which chromosomal condition is especially associated with AV septal defects in the slides?",
+    "options": [
+      "Trisomy X",
+      "Klinefelter syndrome",
+      "Fragile X syndrome",
+      "Turner syndrome",
+      "Trisomy 21"
+    ],
+    "answer": 4,
+    "explanation": "Slayt AVSD ile Down sendromu, yani trizomi 21 ilişkisini vurgular. Bu ilişki defektin değerlendirilmesinde önemli bir ipucudur."
+  },
+  {
+    "id": 122,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 54,
+    "q": "A young adult has upper-limb hypertension, weaker delayed femoral pulses, and rib notching. Which diagnosis best unifies these findings?",
+    "options": [
+      "Ebstein anomaly",
+      "Secundum ASD",
+      "Isolated pulmonary stenosis",
+      "Mitral valve prolapse",
+      "Coarctation of the aorta"
+    ],
+    "answer": 4,
+    "explanation": "Üst-alt ekstremite basınç farkı ve radyofemoral gecikme koarktasyonu düşündürür. Kollateral damarlar kaburgalarda çentiklenmeye yol açabilir."
+  },
+  {
+    "id": 123,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 61,
+    "q": "Which combination defines tetralogy of Fallot in the slides?",
+    "options": [
+      "VSD, aortic coarctation, mitral regurgitation, and LA dilation",
+      "ASD, pulmonary venous obstruction, LV hypoplasia, and tricuspid atresia",
+      "PDA, pulmonary regurgitation, aortic stenosis, and RV dilation",
+      "ASD, overriding aorta, mitral stenosis, and LV hypertrophy",
+      "VSD, overriding aorta, RV outflow obstruction, and RV hypertrophy"
+    ],
+    "answer": 4,
+    "explanation": "Fallot tetralojisi VSD, ata binen aort, sağ ventrikül çıkış yolu darlığı ve sağ ventrikül hipertrofisinden oluşur."
+  },
+  {
+    "id": 124,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 63,
+    "q": "An adult underwent tetralogy of Fallot repair in childhood. Which late problem is specifically emphasized in follow-up?",
+    "options": [
+      "Progressive anomalous pulmonary venous connection",
+      "Progressive rheumatic mitral stenosis",
+      "Pulmonary regurgitation with RV dilation or dysfunction",
+      "New aortic coarctation at the ductal insertion",
+      "Primary endocardial cushion malformation"
+    ],
+    "answer": 2,
+    "explanation": "Onarım sonrası pulmoner yetersizlik, rezidüel çıkış yolu darlığı ve RV dilatasyonu/işlev bozukluğu görülebilir. Cerrahi, yaşam boyu izlemi ortadan kaldırmaz."
+  },
+  {
+    "id": 125,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 76,
+    "q": "After an atrial switch operation for complete TGA, which ventricle supports the systemic circulation?",
+    "options": [
+      "Neither ventricle because flow is passive",
+      "Both ventricles in parallel without venous rerouting",
+      "A newly created single ventricular chamber",
+      "The morphological right ventricle",
+      "The morphological left ventricle"
+    ],
+    "answer": 3,
+    "explanation": "Senning/Mustard atriyal switch venöz akımı yönlendirir; anatomik sağ ventrikül sistemik konumda kalır. Arteriyel switch ile aynı anatomik sonuç oluşmaz."
+  },
+  {
+    "id": 126,
+    "file": "congenital_heart_diseases_in_adults-2020-21.pdf",
+    "page": 95,
+    "q": "An initially left-to-right congenital shunt becomes right-to-left with cyanosis after progressive pulmonary vascular disease. What is this called?",
+    "options": [
+      "Persistent pulmonary hypertension without shunt reversal",
+      "Eisenmenger syndrome",
+      "An isolated paradoxical embolic event",
+      "Tetralogy physiology from congenital RV outflow obstruction",
+      "A left-to-right shunt with pulmonary overcirculation alone"
+    ],
+    "answer": 1,
+    "explanation": "Pulmoner direnç artışıyla şantın tersine dönmesi ve siyanoz Eisenmenger sendromunu tanımlar. Başlangıçtaki yüksek akım zamanla geri dönüşsüz damar hastalığına yol açabilir."
+  },
+  {
+    "id": 127,
+    "file": "general signs and principal sypmtoms of cardiovascular diseases  -  Onarıldı.pdf",
+    "page": 14,
+    "q": "A patient becomes breathless soon after lying flat and improves on sitting up. Which term best describes the symptom?",
+    "options": [
+      "Vertigo",
+      "Orthopnea",
+      "Presyncope",
+      "Claudication",
+      "Paroxysmal nocturnal dyspnea"
+    ],
+    "answer": 1,
+    "explanation": "Yatınca ortaya çıkıp oturunca hafifleyen dispne ortopnedir. PND ise uykudan bir süre sonra nefes darlığıyla uyanmayı tanımlar."
+  },
+  {
+    "id": 128,
+    "file": "general signs and principal sypmtoms of cardiovascular diseases  -  Onarıldı.pdf",
+    "page": 14,
+    "q": "A patient falls asleep comfortably but awakens two hours later gasping and needs to sit up. Which symptom is being described?",
+    "options": [
+      "Presyncope on standing after sleep",
+      "Nocturnal palpitations without breathlessness",
+      "Paroxysmal nocturnal dyspnea",
+      "Orthopnea beginning immediately on lying down",
+      "Exertional dyspnea only during daytime activity"
+    ],
+    "answer": 2,
+    "explanation": "Uykudan bir süre sonra gelişen nefes darlığı atağı PND'dir. Hemen yatışla başlayan dispneden zamanlamasıyla ayrılır."
+  },
+  {
+    "id": 129,
+    "file": "general signs and principal sypmtoms of cardiovascular diseases  -  Onarıldı.pdf",
+    "page": 19,
+    "q": "Bluish discoloration affects the tongue and oral mucosa. Which finding does this most strongly indicate?",
+    "options": [
+      "Central cyanosis",
+      "Carotid plethora",
+      "Conjunctival pallor",
+      "Dependent edema",
+      "Peripheral cyanosis confined to cold extremities"
+    ],
+    "answer": 0,
+    "explanation": "Dil ve ağız mukozasının mavimsi görünümü santral siyanozu düşündürür. Görünüm tek başına oksijen satürasyonunun sayısal değerini vermez."
+  },
+  {
+    "id": 130,
+    "file": "general signs and principal sypmtoms of cardiovascular diseases  -  Onarıldı.pdf",
+    "page": 25,
+    "q": "Which description best fits syncope?",
+    "options": [
+      "Isolated fatigue during exertion without altered awareness",
+      "Persistent confusion lasting many hours after a minor stress",
+      "Brief loss of consciousness from cerebral hypoperfusion with rapid spontaneous recovery",
+      "A spinning sensation without loss of consciousness",
+      "Awareness of forceful heartbeats without loss of consciousness"
+    ],
+    "answer": 2,
+    "explanation": "Senkop geçici serebral hipoperfüzyona bağlı hızlı başlangıçlı, kısa süreli bilinç kaybı ve spontan tam düzelmeyle tanımlanır. Vertigo ve presenkopla karıştırılmamalıdır."
+  },
+  {
+    "id": 131,
+    "file": "general signs and principal sypmtoms of cardiovascular diseases  -  Onarıldı.pdf",
+    "page": 29,
+    "q": "Which history is a red flag for a cardiac cause of syncope in the slides?",
+    "options": [
+      "Loss of consciousness during exertion",
+      "Transient fatigue after a poor night's sleep",
+      "Isolated palpitations without presyncope",
+      "A spinning sensation when turning in bed",
+      "Lightheadedness without loss of consciousness after standing quickly"
+    ],
+    "answer": 0,
+    "explanation": "Efor sırasında veya sırtüstü senkop ve ailede ani ölüm öyküsü kardiyak neden açısından uyarıcıdır. Diğer yakınmalar da değerlendirilir ancak bu örüntü daha yüksek kaygı yaratır."
+  },
+  {
+    "id": 132,
+    "file": "general signs and principal sypmtoms of cardiovascular diseases  -  Onarıldı.pdf",
+    "page": 30,
+    "q": "Calf discomfort reproducibly appears while walking and resolves after rest. Which term best fits?",
+    "options": [
+      "Acute arterial occlusion with persistent limb pain",
+      "Venous edema with continuous aching",
+      "Neurogenic claudication relieved mainly by spinal flexion",
+      "Intermittent claudication",
+      "Persistent ischemic rest pain"
+    ],
+    "answer": 3,
+    "explanation": "Eforla bacak ağrısı ve dinlenmeyle düzelme intermittan kladikasyon örüntüsüdür. Periferik arter hastalığı açısından değerlendirme gerektirir."
+  },
+  {
+    "id": 133,
+    "file": "perikard hastalıkları.pdf",
+    "page": 4,
+    "q": "Sharp chest pain worsens with inspiration and lying flat but improves when sitting forward. Which diagnosis best fits the slide description?",
+    "options": [
+      "Aortic dissection",
+      "Acute pulmonary embolism",
+      "Acute pericarditis",
+      "Acute coronary syndrome",
+      "Esophageal spasm"
+    ],
+    "answer": 2,
+    "explanation": "Perikardit ağrısı sıklıkla plöritik ve pozisyoneldir; oturup öne eğilmekle hafifler. Bu özellikler diğer nedenlerle birlikte klinik bağlamda değerlendirilir."
+  },
+  {
+    "id": 134,
+    "file": "perikard hastalıkları.pdf",
+    "page": 5,
+    "q": "According to the slide's acute pericarditis criteria, which pair is sufficient to satisfy the required two clinical features?",
+    "options": [
+      "Anemia and peripheral edema alone",
+      "Leukocytosis and elevated ESR alone",
+      "Typical pericardial pain and a pericardial friction rub",
+      "Fever and elevated CRP alone",
+      "Fatigue and sinus tachycardia alone"
+    ],
+    "answer": 2,
+    "explanation": "Slaytta dört ana özellikten en az ikisi gerekir: tipik ağrı, frotman, yeni yaygın ST/PR değişiklikleri ve yeni veya artan efüzyon. İnflamasyon belirteçleri destekleyicidir."
+  },
+  {
+    "id": 135,
+    "file": "perikard hastalıkları.pdf",
+    "page": 7,
+    "q": "How can an examiner improve detection of a suspected pericardial friction rub?",
+    "options": [
+      "Listen only over the right second interspace while standing",
+      "Apply the bell over the abdomen during inspiration",
+      "Use the bell over the right carotid during prolonged straining",
+      "Listen only at the apex through clothing",
+      "Use the diaphragm near the left lower sternal edge with the patient leaning forward"
+    ],
+    "answer": 4,
+    "explanation": "Slayt sol alt sternal kenarda diyaframla, hasta öne eğilmişken ve ekspirasyon sonunda dinlemeyi önerir. Frotman geçici olabildiğinden seri muayene yararlı olabilir."
+  },
+  {
+    "id": 136,
+    "file": "perikard hastalıkları.pdf",
+    "page": 23,
+    "q": "Why can a rapidly accumulating small pericardial effusion cause tamponade while a slowly accumulating larger one is tolerated?",
+    "options": [
+      "The absolute effusion volume determines pressure independently of time",
+      "Rapid accumulation lowers the pericardial pressure at a given volume",
+      "Slow fluid accumulation prevents any rise in filling pressures",
+      "Rapid fluid accumulation primarily increases myocardial contractility",
+      "The rate of accumulation affects the rise in intrapericardial pressure"
+    ],
+    "answer": 4,
+    "explanation": "Klinik etki yalnız hacme değil birikim hızına bağlıdır. Hızlı birikimde perikard uyum sağlayamaz ve basınç küçük hacimlerde bile hızla artabilir."
+  },
+  {
+    "id": 137,
+    "file": "perikard hastalıkları.pdf",
+    "page": 24,
+    "q": "Hypotension, elevated jugular venous pressure, and muffled heart sounds occur together in a patient with an effusion. Which syndrome is most concerning?",
+    "options": [
+      "Acute aortic regurgitation",
+      "Isolated acute left ventricular failure",
+      "Tension pneumothorax",
+      "Cardiac tamponade",
+      "Massive pulmonary embolism without an effusion"
+    ],
+    "answer": 3,
+    "explanation": "Hipotansiyon, JVP artışı ve kalp seslerinde azalma Beck triadıdır ve tamponadı düşündürür. Tüm hastalarda eksiksiz bulunması zorunlu değildir."
+  },
+  {
+    "id": 138,
+    "file": "perikard hastalıkları.pdf",
+    "page": 29,
+    "q": "A large pericardial effusion is accompanied by alternating QRS amplitude from beat to beat. What is this ECG finding called?",
+    "options": [
+      "Electrical alternans",
+      "Pulsus alternans",
+      "PR prolongation",
+      "Delta wave",
+      "P mitrale"
+    ],
+    "answer": 0,
+    "explanation": "QRS amplitüdünün atımdan atıma dönüşümlü değişmesi elektriksel alternanstır. Büyük efüzyonda kalbin hareketiyle ilişkili olabilir; mekanik nabız alternansından farklıdır."
+  },
+  {
+    "id": 139,
+    "file": "perikard hastalıkları.pdf",
+    "page": 34,
+    "q": "In a patient with suspected tamponade, systolic pressure falls by 16 mmHg during inspiration. Which finding is present by the slide threshold?",
+    "options": [
+      "Pulsus bisferiens",
+      "A fixed split second heart sound",
+      "Pulsus parvus et tardus",
+      "A water-hammer pulse",
+      "Pulsus paradoxus"
+    ],
+    "answer": 4,
+    "explanation": "Slayt inspirasyonda sistolik basıncın en az 10 mmHg azalmasını pulsus paradoxus olarak tanımlar. Buradaki 16 mmHg düşüş bu eşiği aşar."
+  },
+  {
+    "id": 140,
+    "file": "perikard hastalıkları.pdf",
+    "page": 36,
+    "q": "Which echocardiographic finding supports tamponade physiology in the slides?",
+    "options": [
+      "A fixed transmitral gradient throughout diastole",
+      "Early diastolic collapse of the right ventricle",
+      "Isolated left atrial enlargement",
+      "Increased LV wall thickness with a small cavity",
+      "Regional LV akinesis without right-sided chamber collapse"
+    ],
+    "answer": 1,
+    "explanation": "Erken diyastolik sağ ventrikül kollapsı artmış perikard basıncının dolumu etkilediğini düşündürür. Sağ atriyum kollapsı ve belirgin solunumsal akım değişiklikleri de destekleyebilir."
+  },
+  {
+    "id": 141,
+    "file": "perikard hastalıkları.pdf",
+    "page": 41,
+    "q": "Chronic pericardial inflammation progresses to scarring and calcification. Which mechanical problem results in constrictive pericarditis?",
+    "options": [
+      "Primary reduction in myocardial systolic contractility",
+      "Diastolic backflow across the aortic valve",
+      "Restriction of cardiac filling by a rigid pericardium",
+      "Dynamic obstruction of the LV outflow tract",
+      "A fixed obstruction at the mitral orifice"
+    ],
+    "answer": 2,
+    "explanation": "Fibrozis ve kalsifikasyon perikardı sertleştirerek diyastolik dolumu kısıtlar. Temel sorun bir kapak açıklığındaki darlık veya primer koroner tıkanma değildir."
+  },
+  {
+    "id": 142,
+    "file": "perikard hastalıkları.pdf",
+    "page": 44,
+    "q": "A patient with constrictive pericarditis has a rise in jugular venous pressure during inspiration. What is this sign called?",
+    "options": [
+      "Hill's sign",
+      "De Musset's sign",
+      "Kussmaul's sign",
+      "Quincke's sign",
+      "Corrigan's sign"
+    ],
+    "answer": 2,
+    "explanation": "İnspirasyonda venöz basıncın beklenen düşüş yerine yükselmesi Kussmaul bulgusudur. Slayt bunun konstriksiyonda görülebileceğini, tamponadın tipik bulgusu olmadığını belirtir."
+  },
+  {
+    "id": 143,
+    "file": "ınfectıve endocardıtıs 2023-2024.pdf",
+    "page": 3,
+    "q": "What constitutes the vegetation of infective endocarditis described in the slides?",
+    "options": [
+      "Myxomatous connective tissue without infection",
+      "Degenerative calcium within an intact leaflet",
+      "Platelet–fibrin deposits without microorganisms",
+      "Granulomatous myocarditis with Aschoff bodies",
+      "Thrombotic debris containing microorganisms"
+    ],
+    "answer": 4,
+    "explanation": "Enfektif vejetasyon trombotik materyal ve mikroorganizmalardan oluşur; kırılgan yapısı emboliye ve alttaki doku yıkımına yol açabilir."
+  },
+  {
+    "id": 144,
+    "file": "ınfectıve endocardıtıs 2023-2024.pdf",
+    "page": 4,
+    "q": "A fragment detaches from an infected left-sided valvular vegetation. Which process best explains a subsequent systemic embolic event?",
+    "options": [
+      "Immune-complex deposition without embolic material",
+      "Sterile embolization from an atherosclerotic plaque",
+      "Local arteritis caused by circulating antibodies alone",
+      "In-situ arterial thrombosis unrelated to the vegetation",
+      "Embolization of infected vegetation material"
+    ],
+    "answer": 4,
+    "explanation": "Vejetasyon parçaları kopup dolaşıma geçerek septik emboli oluşturabilir. Sol kalp kaynaklı emboliler sistemik arterlere ulaşır."
+  },
+  {
+    "id": 145,
+    "file": "ınfectıve endocardıtıs 2023-2024.pdf",
+    "page": 15,
+    "q": "A patient has persistent fever, positive blood cultures, and a prosthetic valve, but no peripheral stigmata of IE. Which interpretation is most appropriate?",
+    "options": [
+      "The absence of peripheral signs does not exclude IE",
+      "Fever excludes a subacute presentation of IE",
+      "Peripheral signs are required before IE can be considered",
+      "A prosthetic valve makes IE less plausible",
+      "A negative skin examination establishes a noncardiac source"
+    ],
+    "answer": 0,
+    "explanation": "Slayt klinik bulguların duyarlılık ve özgüllüğünün düşük olduğunu vurgular. Risk faktörü, ateş ve pozitif kültür varken periferik bulguların yokluğu IE'yi dışlamaz."
+  },
+  {
+    "id": 146,
+    "file": "ınfectıve endocardıtıs 2023-2024.pdf",
+    "page": 17,
+    "q": "A febrile patient has painless erythematous lesions on the palms and soles. Which finding is most likely?",
+    "options": [
+      "Osler nodes",
+      "Roth spots",
+      "Splinter hemorrhages",
+      "Erythema marginatum",
+      "Janeway lesions"
+    ],
+    "answer": 4,
+    "explanation": "Janeway lezyonları avuç içi ve tabanda ağrısız eritemli maküllerdir. Osler nodülleri ise parmak uçlarında ağrılıdır."
+  },
+  {
+    "id": 147,
+    "file": "ınfectıve endocardıtıs 2023-2024.pdf",
+    "page": 18,
+    "q": "Painful erythematous nodules develop on the finger pulps in suspected IE. Which lesion is being described?",
+    "options": [
+      "Splinter hemorrhages",
+      "Janeway lesions",
+      "Subcutaneous rheumatic nodules",
+      "Osler nodes",
+      "Roth spots"
+    ],
+    "answer": 3,
+    "explanation": "Osler nodülleri parmak uçlarında ağrılı eritemli nodüllerdir ve immün komplekslerle ilişkilendirilir. Ağrısız palmar/plantar lezyonlar Janeway'dir."
+  },
+  {
+    "id": 148,
+    "file": "ınfectıve endocardıtıs 2023-2024.pdf",
+    "page": 22,
+    "q": "A patient with suspected IE received antibiotics before blood cultures, and routine cultures remain negative. Which explanation is explicitly listed in the slides?",
+    "options": [
+      "Only viral infection can explain this result",
+      "Negative cultures exclude IE after any antibiotic exposure",
+      "Prior antibiotics can cause culture-negative IE",
+      "Prior antibiotics make echocardiography uninterpretable",
+      "Culture negativity proves a sterile rheumatic lesion"
+    ],
+    "answer": 2,
+    "explanation": "Önceden antibiyotik kullanımı kültür negatif IE'nin önemli nedenidir. Zor üreyen mikroorganizmalar ve mantarlar da standart kültürde saptanamayabilir."
+  },
+  {
+    "id": 149,
+    "file": "ınfectıve endocardıtıs 2023-2024.pdf",
+    "page": 24,
+    "q": "Which imaging method is first-line for identifying IE lesions and assessing structural and functional cardiac damage?",
+    "options": [
+      "FDG-PET/CT as the routine first study in all suspected cases",
+      "Cardiac MRI as the routine first study in all suspected cases",
+      "Cardiac CT as the routine first study in all suspected cases",
+      "Chest radiography as the definitive structural study",
+      "Echocardiography"
+    ],
+    "answer": 4,
+    "explanation": "Ekokardiyografi IE'de ilk basamak görüntülemedir. Klinik duruma ve komplikasyon şüphesine göre ek yöntemler kullanılabilir."
+  },
+  {
+    "id": 150,
+    "file": "ınfectıve endocardıtıs 2023-2024.pdf",
+    "page": 42,
+    "q": "Which complication belongs to the main surgical-indication groups for IE listed in the slides?",
+    "options": [
+      "An isolated rise in ESR despite clinical improvement",
+      "A brief fever resolving with effective antimicrobial treatment",
+      "Heart failure caused by the infected valve lesion",
+      "A small vegetation without embolic or infectious complications",
+      "A stable mild valve lesion without infection progression"
+    ],
+    "answer": 2,
+    "explanation": "Slayt cerrahinin üç ana gerekçesini kalp yetersizliği, kontrolsüz enfeksiyon ve septik embolinin önlenmesi olarak sıralar. Tek başına özgül olmayan laboratuvar değişikliği bu gruplarla aynı değildir."
+  }
+]
