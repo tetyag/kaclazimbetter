@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from "react";
+import PracticeQuestions from "./pages/PracticeQuestions.jsx";
 import QuestionsPage from "./pages/QuestionsPage.jsx";
 import MemoryWall from "./pages/MemoryWall";
 import { ref, onValue, runTransaction } from "firebase/database";
@@ -86,7 +87,7 @@ function Logo() {
 
 export default function App() {
   const [tab, setTab] = useState("hedef");
-  const [page, setPage] = useState("calculator");
+  const [page, setPage] = useState(() => window.location.hash.startsWith("#ornek-sorular") ? "practice" : "calculator");
   const [stats, setStats] = useState({
   visits: 0,
   calculations: 0,
@@ -140,6 +141,9 @@ useEffect(() => {
   };
 
   const cardStyle = { background: C.surface, border: `1px solid ${C.borderSoft}` };
+  if (page === "practice") {
+    return <PracticeQuestions onHome={() => { window.history.replaceState(null, "", window.location.pathname); setPage("calculator"); }} />;
+  }
   if (page === "questions") {
   return <QuestionsPage />;
 }
@@ -256,7 +260,7 @@ useEffect(() => {
 
         {/* Tabs */}
         <div
-          className="mb-6 flex items-center justify-between"
+          className="mb-6 flex flex-wrap gap-2 items-center justify-between"
           style={{ background: C.surface, border: `1px solid ${C.borderSoft}` }}
         >
           {[["hedef", "Hedef hesapla"], ["plan", "Final soru planı"]].map(([id, label]) => (
@@ -274,6 +278,7 @@ useEffect(() => {
             </button>
           ))}
   
+<button onClick={() => setPage("practice")} className="rounded-xl px-4 py-2 text-sm font-bold" style={{ background: C.surface2, color: C.gold }}>Örnek Sorular</button>
 <button
   onClick={() => setPage("questions")}
   className="rounded-xl px-4 py-2 text-sm font-bold"

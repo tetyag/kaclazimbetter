@@ -1,0 +1,2252 @@
+[
+  {
+    "id": 1,
+    "file": "Asthma -.pdf",
+    "page": 6,
+    "q": "A patient with severe breathlessness becomes drowsy and has almost no audible wheeze. Which interpretation best fits this change?",
+    "options": [
+      "Respiratory muscle fatigue without airflow obstruction",
+      "Critically reduced airflow",
+      "Predominantly pleural inflammation",
+      "Isolated upper airway infection",
+      "Resolution of bronchospasm"
+    ],
+    "answer": 1,
+    "explanation": "Ağır astımda sessiz göğüs, hava akımının çok azalmasına bağlıdır. Hışıltının kaybolması, özellikle uykuya eğilimle birlikteyse düzelme anlamına gelmez."
+  },
+  {
+    "id": 2,
+    "file": "Asthma -.pdf",
+    "page": 10,
+    "q": "An asymptomatic student has a positive cat skin-prick test. What additional finding most strongly links the sensitization to asthma?",
+    "options": [
+      "A normal chest radiograph",
+      "Recurrent wheeze after cat exposure",
+      "A family history of allergic rhinitis",
+      "Elevated blood eosinophils without exposure-related symptoms",
+      "An isolated elevated serum IgE"
+    ],
+    "answer": 1,
+    "explanation": "Pozitif alerji testi tek başına alerjik astımı kanıtlamaz. Maruziyet ile atak arasında klinik ilişki gerekir; diğer bulgular bu bağlantıyı kurmaz."
+  },
+  {
+    "id": 3,
+    "file": "Asthma -.pdf",
+    "page": 2,
+    "q": "A patient has episodic wheeze with normal breathing between attacks. Which combination best describes the underlying disease?",
+    "options": [
+      "Airway inflammation and reversible obstruction",
+      "Pleural fibrosis and reduced lung volumes",
+      "Vascular obstruction and increased dead space",
+      "Small-airway fibrosis and irreversible air trapping",
+      "Alveolar destruction and fixed obstruction"
+    ],
+    "answer": 0,
+    "explanation": "Astımın temel özellikleri kronik inflamasyon, bronş hiperreaktivitesi ve değişken, geri dönüşümlü obstrüksiyondur. Alveol yıkımı amfizemi, plevral fibrozis restriksiyonu düşündürür."
+  },
+  {
+    "id": 4,
+    "file": "Asthma -.pdf",
+    "page": 6,
+    "q": "A patient reports recurrent nocturnal wheeze, but examination today is normal. How should this finding affect the assessment?",
+    "options": [
+      "Asthma becomes unlikely without crackles",
+      "Asthma remains possible between episodes",
+      "Fixed airway obstruction is established",
+      "Pleural disease becomes the leading diagnosis",
+      "Normal auscultation confirms cough-variant reflux"
+    ],
+    "answer": 1,
+    "explanation": "Slayt normal muayenenin astımı dışlamadığını vurgular. Hastalık epizodik olduğundan semptomsuz dönemde bulgu olmayabilir."
+  },
+  {
+    "id": 5,
+    "file": "Asthma -.pdf",
+    "page": 14,
+    "q": "A patient develops bronchospasm after starting treatment for hypertension. Which drug class deserves particular attention?",
+    "options": [
+      "Thiazide diuretics",
+      "Nonselective alpha blockers",
+      "Beta blockers",
+      "ACE-independent vasodilators",
+      "Dihydropyridine calcium blockers"
+    ],
+    "answer": 2,
+    "explanation": "Beta blokerler slaytta bronkospazmı tetikleyen ilaçlar arasındadır. Vaka ilaç başlanmasıyla yakın ilişkiyi sorgulatır."
+  },
+  {
+    "id": 6,
+    "file": "Asthma -.pdf",
+    "page": 21,
+    "q": "Which treatment component most directly reduces the airway inflammation and hyperreactivity described in asthma?",
+    "options": [
+      "Inhaled anticholinergic",
+      "Supplemental oxygen",
+      "Long-acting beta agonist",
+      "Inhaled corticosteroid",
+      "Short-acting beta agonist"
+    ],
+    "answer": 3,
+    "explanation": "Kortikosteroidler hava yolu inflamasyonunu ve hiperreaktivitesini azaltır. Bronkodilatörlerin temel etkisi düz kas gevşemesi, oksijenin amacı hipokseminin düzeltilmesidir."
+  },
+  {
+    "id": 7,
+    "file": "Asthma -.pdf",
+    "page": 22,
+    "q": "A patient using an inhaled corticosteroid develops hoarseness and oral white plaques. Which adverse-effect pair best explains this?",
+    "options": [
+      "Vocal cord paralysis and herpes",
+      "Reflux laryngitis and bacterial stomatitis",
+      "Laryngeal candidiasis and vocal cord paresis",
+      "Dysphonia and candidiasis",
+      "Laryngeal edema and leukoplakia"
+    ],
+    "answer": 3,
+    "explanation": "Disfoni ve orofaringeal kandidiyazis inhaler steroidlerin slaytta belirtilen lokal yan etkileridir. Klinik birliktelik diğer seçeneklerden daha uyumludur."
+  },
+  {
+    "id": 8,
+    "file": "Asthma -.pdf",
+    "page": 27,
+    "q": "After bronchodilator therapy, a patient develops tremor and a reduced serum potassium level. Which medication component best explains both?",
+    "options": [
+      "Leukotriene antagonist",
+      "Beta-2 agonist",
+      "Systemic corticosteroid",
+      "Inhaled anticholinergic",
+      "Inhaled corticosteroid"
+    ],
+    "answer": 1,
+    "explanation": "Beta agonistlerle iskelet kası tremoru ve hipokalemi görülebilir. Antikolinerjiklerde ağız kuruluğu gibi farklı yan etkiler öne çıkar."
+  },
+  {
+    "id": 9,
+    "file": "Asthma -.pdf",
+    "page": 34,
+    "q": "Asthma symptoms worsen despite a prescribed controller regimen. Which issue should be reviewed before assuming treatment failure?",
+    "options": [
+      "The presence of a pleural fluid gradient",
+      "The indication for surgical lung biopsy",
+      "Adherence and ongoing trigger exposure",
+      "The need for routine allergen immunotherapy",
+      "The need for a higher controller dose immediately"
+    ],
+    "answer": 2,
+    "explanation": "Kontrolsüz astımda önce tedaviye uyum, tetikleyiciler, enfeksiyon ve reflü gibi nedenler gözden geçirilir. Reçete edilmiş olması ilacın doğru kullanıldığını göstermez."
+  },
+  {
+    "id": 10,
+    "file": "Bronchiectasis.pdf",
+    "page": 3,
+    "q": "CT shows persistent dilation of bronchi in a patient with recurrent purulent sputum. Which structural change defines this disorder?",
+    "options": [
+      "Chronic enlargement of pulmonary arterial branches",
+      "Reversible contraction of bronchial smooth muscle",
+      "Destruction of bronchial muscle and elastic tissue",
+      "Diffuse destruction limited to alveolar septa",
+      "Fibrotic thickening limited to parietal pleura"
+    ],
+    "answer": 2,
+    "explanation": "Bronşektazi bronş duvarındaki kas ve elastik yapı hasarı sonucu kalıcı genişlemedir. Geçici bronkospazm ya da yalnız alveol yıkımı değildir."
+  },
+  {
+    "id": 11,
+    "file": "Bronchiectasis.pdf",
+    "page": 13,
+    "q": "A young adult has chronic sinusitis, recurrent chest infections, and dextrocardia. Which mechanism best unifies these findings?",
+    "options": [
+      "Impaired ciliary motility",
+      "Isolated IgE-mediated bronchospasm",
+      "Defective chloride transport",
+      "Acquired pulmonary vascular thrombosis",
+      "Alpha-1 antitrypsin deficiency"
+    ],
+    "answer": 0,
+    "explanation": "Sinüzit, bronşektazi ve dekstrokardi Kartagener sendromunu düşündürür. Siliyer hareket bozukluğu mukosiliyer temizliği azaltır."
+  },
+  {
+    "id": 12,
+    "file": "Bronchiectasis.pdf",
+    "page": 17,
+    "q": "Difficult-to-control asthma is accompanied by bronchiectasis, eosinophilia, and very high IgE. Which diagnosis best fits?",
+    "options": [
+      "Eosinophilic granulomatosis with polyangiitis",
+      "Alpha-1 antitrypsin deficiency",
+      "Post-tuberculous bronchiectasis",
+      "Allergic bronchopulmonary aspergillosis",
+      "Common variable immunodeficiency"
+    ],
+    "answer": 3,
+    "explanation": "Astım, eozinofili, çok yüksek IgE ve bronşektazi birlikteliği ABPA için tipiktir. İmmün yetmezlik enfeksiyon yapabilir fakat bu alerjik örüntüyü açıklamaz."
+  },
+  {
+    "id": 13,
+    "file": "Bronchiectasis.pdf",
+    "page": 24,
+    "q": "On HRCT, an air-filled bronchus is larger than its adjacent pulmonary artery. What is this finding called?",
+    "options": [
+      "Hampton hump",
+      "Signet-ring sign",
+      "Air-crescent sign",
+      "Tree-in-bud sign",
+      "Silhouette sign"
+    ],
+    "answer": 1,
+    "explanation": "Taşlı yüzük görünümünde geniş bronş halka, komşu daha küçük arter taş kısmını oluşturur. Diğer işaretler farklı radyolojik süreçleri tanımlar."
+  },
+  {
+    "id": 14,
+    "file": "Bronchiectasis.pdf",
+    "page": 14,
+    "q": "An adult with sinusitis and bronchiectasis repeatedly grows mucoid Pseudomonas. Which test addresses the suspected inherited cause?",
+    "options": [
+      "Tuberculin skin testing",
+      "Pleural fluid triglycerides",
+      "Serum immunoglobulin measurement",
+      "Serum D-dimer measurement",
+      "Sweat chloride measurement"
+    ],
+    "answer": 4,
+    "explanation": "Mukoid Pseudomonas ve sinopulmoner hastalık kistik fibrozisi düşündürür. Ter klorürü ve gerektiğinde CFTR analizi bu nedeni araştırır."
+  },
+  {
+    "id": 15,
+    "file": "Bronchiectasis.pdf",
+    "page": 11,
+    "q": "Recurrent infection and bronchiectasis are confined to one region distal to an airway lesion. Which cause should be sought?",
+    "options": [
+      "Prior localized pulmonary infection",
+      "Endobronchial obstruction",
+      "Generalized ciliary dysfunction",
+      "Systemic hypogammaglobulinemia",
+      "Diffuse CFTR dysfunction"
+    ],
+    "answer": 1,
+    "explanation": "Lokal bronşektazi yabancı cisim veya endobronşiyal tümör gibi drenajı engelleyen bir lezyonla açıklanabilir. Sistemik savunma bozuklukları daha yaygın hastalığa yol açabilir."
+  },
+  {
+    "id": 16,
+    "file": "HISTORY AND SYMPTOMS IN PULMONARY DISEASES (1).pdf",
+    "page": 5,
+    "q": "A worker's wheeze improves on weekends and during holidays. Which history element is most informative next?",
+    "options": [
+      "Usual daily water consumption",
+      "Specific workplace inhalational exposures",
+      "Remote childhood surgical procedures",
+      "Exposure to household pets throughout the week",
+      "Family history of hypertension"
+    ],
+    "answer": 1,
+    "explanation": "İşten uzaklaşınca düzelme mesleki maruziyet için güçlü bir ipucudur. Hangi gaz, toz veya kimyasalla temas edildiği sorgulanmalıdır."
+  },
+  {
+    "id": 17,
+    "file": "HISTORY AND SYMPTOMS IN PULMONARY DISEASES (1).pdf",
+    "page": 15,
+    "q": "A patient briefly loses consciousness during a prolonged coughing bout. Which mechanism is described in the slides?",
+    "options": [
+      "Increased venous return causing cerebral congestion",
+      "Raised intrathoracic pressure reducing cardiac output",
+      "Cough-induced hyperventilation lowering cerebral blood flow",
+      "Reflex pulmonary vasodilation causing shunting",
+      "Acute erythrocytosis increasing blood viscosity"
+    ],
+    "answer": 1,
+    "explanation": "Öksürükle artan intratorasik basınç kalp debisini azaltarak senkopa yol açabilir. Bu olay akut eritrosit artışıyla açıklanmaz."
+  },
+  {
+    "id": 18,
+    "file": "HISTORY AND SYMPTOMS IN PULMONARY DISEASES (1).pdf",
+    "page": 16,
+    "q": "A patient with asthma reports green sputum. Which interpretation is most appropriate?",
+    "options": [
+      "The color excludes eosinophilic inflammation",
+      "The color alone does not establish bacterial infection",
+      "The color specifically identifies Pseudomonas colonization",
+      "The color establishes anaerobic lung abscess",
+      "The color confirms pulmonary tuberculosis"
+    ],
+    "answer": 1,
+    "explanation": "Slaytta yeşil rengin lökosit miyeloperoksidazından ve astımda eozinofillerden kaynaklanabileceği belirtilir. Renk tek başına etkeni kanıtlamaz."
+  },
+  {
+    "id": 19,
+    "file": "HISTORY AND SYMPTOMS IN PULMONARY DISEASES (1).pdf",
+    "page": 30,
+    "q": "Breathlessness occurs when a patient lies flat and improves on sitting. Which term applies?",
+    "options": [
+      "Platypnea",
+      "Trepopnea",
+      "Orthopnea",
+      "Exertional dyspnea",
+      "Paroxysmal nocturnal dyspnea"
+    ],
+    "answer": 2,
+    "explanation": "Ortopne yatınca gelişen nefes darlığıdır. Platipne otururken, trepopne yan yatarken olur; paroksismal noktürnal dispne uykudan uyandırır."
+  },
+  {
+    "id": 20,
+    "file": "HISTORY AND SYMPTOMS IN PULMONARY DISEASES (1).pdf",
+    "page": 20,
+    "q": "A patient reports coughing up blood. Which step comes first in the slide's diagnostic approach?",
+    "options": [
+      "Exclude embolism using sputum microscopy",
+      "Distinguish hemoptysis from nasal or gastrointestinal bleeding",
+      "Proceed directly to surgical lung biopsy",
+      "Obtain sputum cytology before checking the bleeding source",
+      "Diagnose malignancy from the blood volume"
+    ],
+    "answer": 1,
+    "explanation": "Önce kanın gerçekten alt solunum yolundan geldiği doğrulanır. Hematemez ve epistaksis ayrımından sonra akciğer grafisi ve nedene yönelik incelemeler gelir."
+  },
+  {
+    "id": 21,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 28,
+    "q": "Progressive exertional dyspnea is associated with low TLC, low DLCO, and a preserved FEV1/FVC ratio. Which pattern fits best?",
+    "options": [
+      "Isolated large-airway obstruction",
+      "Variable extrathoracic obstruction",
+      "Interstitial restrictive disease",
+      "Extrapulmonary restriction with preserved diffusion",
+      "Uncomplicated chronic bronchitis"
+    ],
+    "answer": 2,
+    "explanation": "İnterstisyel hastalıkta hacimler ve DLCO azalırken FEV1/FVC genellikle korunur veya artar. Obstrüksiyonda oran düşer."
+  },
+  {
+    "id": 22,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 29,
+    "q": "A patient with suspected ILD has normal resting PaO2. Which conclusion is justified?",
+    "options": [
+      "Significant exercise limitation requires resting hypercapnia",
+      "Clinically important ILD is excluded",
+      "Carbon dioxide retention must be present",
+      "Diffusion capacity must be normal",
+      "Exercise-related hypoxemia remains possible"
+    ],
+    "answer": 4,
+    "explanation": "İstirahatte normal PaO2, egzersiz veya uykuda hipoksemiyi dışlamaz. Gaz alışverişi rezervi yük altında yetersiz kalabilir."
+  },
+  {
+    "id": 23,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 11,
+    "q": "A patient with stable fibrotic lung disease develops sudden dyspnea and unilateral pleuritic pain. Which complication should be considered?",
+    "options": [
+      "Gradual interstitial remodeling",
+      "Stable pulmonary hypertension",
+      "Acute exacerbation of interstitial lung disease",
+      "Spontaneous pneumothorax",
+      "Chronic deconditioning"
+    ],
+    "answer": 3,
+    "explanation": "Ani kötüleşme ve plevral ağrı pnömotoraksı düşündürür. Fibrozis veya kondisyon kaybının ilerlemesi genellikle bu kadar ani değildir."
+  },
+  {
+    "id": 24,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 17,
+    "q": "Fine late-inspiratory sounds resembling separation of Velcro are heard bilaterally. Which disease category is most consistent?",
+    "options": [
+      "Uncomplicated pulmonary embolism",
+      "Isolated upper airway obstruction",
+      "Interstitial lung disease",
+      "Localized endobronchial foreign body",
+      "Chronic bronchitis with retained airway secretions"
+    ],
+    "answer": 2,
+    "explanation": "Velcro ralleri çoğu interstisyel hastalıkta tipiktir. Üst hava yolu tıkanıklığında stridor daha beklenir."
+  },
+  {
+    "id": 25,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 32,
+    "q": "A young adult has bilateral hilar lymphadenopathy, uveitis, and skin lesions. Which diagnosis unifies the findings?",
+    "options": [
+      "Sarcoidosis",
+      "Chronic thromboembolic disease",
+      "Idiopathic pulmonary fibrosis",
+      "Centrilobular emphysema",
+      "Pulmonary tuberculosis"
+    ],
+    "answer": 0,
+    "explanation": "Sarkoidoz çok sistemli bir hastalıktır; bilateral hiler lenfadenopati, göz ve deri tutulumu birlikte görülebilir."
+  },
+  {
+    "id": 26,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 51,
+    "q": "Biopsy in a patient with a compatible multisystem syndrome shows the histologic hallmark of sarcoidosis. What is it?",
+    "options": [
+      "Diffuse alveolar hyaline membranes",
+      "Caseating necrotic granulomas",
+      "Malignant keratinizing nests",
+      "Necrotizing vasculitis",
+      "Noncaseating granulomas"
+    ],
+    "answer": 4,
+    "explanation": "Sarkoidozun histolojik temel bulgusu nonkazeifiye granülomdur. Kazeifikasyon özellikle enfeksiyöz nedenleri düşündürür; tek başına histoloji klinik bağlamdan ayrı değerlendirilmez."
+  },
+  {
+    "id": 27,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 48,
+    "q": "Which BAL profile supports sarcoidosis in a patient with compatible imaging?",
+    "options": [
+      "Lymphocytosis with increased CD4/CD8 ratio",
+      "Neutrophilia with depleted lymphocytes",
+      "Lymphocytosis with a reduced CD4/CD8 ratio",
+      "Eosinophilia with reduced CD4/CD8 ratio",
+      "Hemorrhage with malignant epithelial cells"
+    ],
+    "answer": 0,
+    "explanation": "Slaytta BAL lenfositlerinin artması ve CD4/CD8 oranının 2'nin üzerinde olması destekleyici olarak verilir. Bu sonuç tek başına kesin tanı değildir."
+  },
+  {
+    "id": 28,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 49,
+    "q": "A patient with suspected sarcoidosis has a palpable cervical node and pulmonary infiltrates. Which tissue-sampling approach is preferred?",
+    "options": [
+      "Sample a normal distant skeletal muscle",
+      "Repeat imaging until a cavity develops",
+      "Perform transbronchial lung biopsy as the initial tissue sample",
+      "Proceed directly to open lung biopsy",
+      "Biopsy the accessible cervical node"
+    ],
+    "answer": 4,
+    "explanation": "En kolay ulaşılabilen uygun biyopsi bölgesi tercih edilir. Yüzeyel lenf nodu, daha invaziv akciğer girişiminden önce değerlendirilebilir."
+  },
+  {
+    "id": 29,
+    "file": "Interstitial Lung Diseases.pdf",
+    "page": 53,
+    "q": "Which finding most strongly supports treatment rather than observation in sarcoidosis?",
+    "options": [
+      "Myocardial involvement",
+      "An isolated historical family diagnosis",
+      "Stable imaging without symptoms",
+      "Asymptomatic incidental hilar nodes",
+      "Stable cough without functional deterioration"
+    ],
+    "answer": 0,
+    "explanation": "Miyokard tutulumu hayati organ tutulumu olduğu için tedavi endikasyonudur. Erken ve asemptomatik olgularda spontan düzelme mümkün olabilir."
+  },
+  {
+    "id": 30,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 10,
+    "q": "A patient with heart failure develops bilateral pleural effusions. Which mechanism is most directly responsible?",
+    "options": [
+      "Impaired pleural lymphatic drainage",
+      "Increased pleural oncotic clearance",
+      "Increased hydrostatic pressure",
+      "Primary bronchial cartilage loss",
+      "Reduced alveolar elastic recoil"
+    ],
+    "answer": 2,
+    "explanation": "Kalp yetersizliğinde artan hidrostatik basınç sıvı geçişini artırır. Bu mekanizma tipik transüdatif efüzyonu açıklar."
+  },
+  {
+    "id": 31,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 13,
+    "q": "A large unilateral pleural effusion is suspected. Which examination pattern is most consistent?",
+    "options": [
+      "Hyperresonance with bronchial breathing",
+      "Dullness with markedly increased fremitus",
+      "Normal resonance with reduced breath sounds",
+      "Hyperresonance with increased fremitus",
+      "Dullness with reduced tactile fremitus"
+    ],
+    "answer": 4,
+    "explanation": "Plevral sıvı perküsyonda matite yapar ve titreşim iletimini azaltır. Konsolidasyon ise fremitusu artırabilir."
+  },
+  {
+    "id": 32,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 18,
+    "q": "A small pleural opacity changes position when the patient lies on the affected side. What does this demonstrate?",
+    "options": [
+      "A solid parenchymal nodule",
+      "Dependent pulmonary consolidation",
+      "A fixed pleural tumor",
+      "Free-flowing pleural fluid",
+      "A permanently loculated collection"
+    ],
+    "answer": 3,
+    "explanation": "Lateral dekübit grafide sıvının yer değiştirmesi serbest plevral sıvıyı destekler. Loküle sıvı ve solid lezyonlar bu şekilde hareket etmez."
+  },
+  {
+    "id": 33,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 23,
+    "q": "During thoracentesis, why is the needle passed just above the upper border of a rib?",
+    "options": [
+      "To avoid puncturing the diaphragm's central tendon",
+      "To reduce the risk of pneumothorax by avoiding visceral pleura",
+      "To enter the bronchial lumen more directly",
+      "To reduce injury to the intercostal neurovascular bundle",
+      "To increase contact with the rib periosteum"
+    ],
+    "answer": 3,
+    "explanation": "İnterkostal damar ve sinirler kaburganın alt kenarında seyreder. Üst kenardan giriş bu yapıların yaralanma riskini azaltır."
+  },
+  {
+    "id": 34,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 28,
+    "q": "Pleural/serum protein is 0.60 and pleural/serum LDH is 0.72. How is the effusion classified using Light's criteria?",
+    "options": [
+      "Hemothorax",
+      "Exudate",
+      "Transudate",
+      "Chylothorax",
+      "Pseudochylothorax"
+    ],
+    "answer": 1,
+    "explanation": "Protein oranının 0,5 ve LDH oranının 0,6 üzerinde olması eksüdayı destekler. Hemotoraks için hematokrit, şilotoraks için lipid incelemesi gerekir."
+  },
+  {
+    "id": 35,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 36,
+    "q": "Pleural fluid hematocrit is 24% and blood hematocrit is 40%. Which diagnosis is supported?",
+    "options": [
+      "Hemothorax",
+      "Uncomplicated transudate",
+      "Nonhemorrhagic empyema",
+      "Pseudochylothorax",
+      "Hemorrhagic effusion below the hemothorax threshold"
+    ],
+    "answer": 0,
+    "explanation": "Plevral hematokrit kan hematokritinin %60'ıdır. %50'nin üzerindeki oran hemotoraks ölçütünü karşılar; yalnız kanlı görünüm yeterli değildir."
+  },
+  {
+    "id": 36,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 37,
+    "q": "Milky pleural fluid contains triglycerides of 180 mg/dL and chylomicrons. Which diagnosis is most likely?",
+    "options": [
+      "Pseudochylothorax",
+      "Hemothorax",
+      "Simple transudate",
+      "Empyema",
+      "Chylothorax"
+    ],
+    "answer": 4,
+    "explanation": "Trigliseridin 110 mg/dL üzerinde olması ve şilomikron varlığı şilotoraksı destekler. Psödoşilotoraksta kolesterol yüksekliği öne çıkar."
+  },
+  {
+    "id": 37,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 35,
+    "q": "A patient with pneumonia has a purulent pleural collection. Which additional intervention is indicated in the slides?",
+    "options": [
+      "Pulmonary endarterectomy",
+      "Bronchial thermoplasty",
+      "Observation without antibiotics",
+      "Pleural tube drainage",
+      "Repeat diagnostic aspiration without definitive drainage"
+    ],
+    "answer": 3,
+    "explanation": "Ampiyemde uygun antibiyotiklere ek olarak tüp drenajı gerekir. Pürülan plevral koleksiyon yalnız gözlemle yönetilecek basit efüzyon değildir."
+  },
+  {
+    "id": 38,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 41,
+    "q": "A young male smoker develops sudden unilateral chest pain and dyspnea without known lung disease. Which process is most likely?",
+    "options": [
+      "Secondary spontaneous pneumothorax",
+      "Chronic malignant pleural effusion",
+      "Primary spontaneous pneumothorax",
+      "Progressive fibrothorax",
+      "Acute pulmonary embolism"
+    ],
+    "answer": 2,
+    "explanation": "Primer spontan pnömotoraks çoğunlukla genç erkek sigara içicilerinde, belirgin altta yatan hastalık olmaksızın görülür. Sekonder tipte bilinen akciğer hastalığı vardır."
+  },
+  {
+    "id": 39,
+    "file": "PLEURAL DISEASE (1).pdf",
+    "page": 52,
+    "q": "A large pleural effusion is accompanied by nodular pleural thickening and little mediastinal shift. Which diagnosis best fits the 'frozen chest' description?",
+    "options": [
+      "Uncomplicated cardiac effusion",
+      "Metastatic pleural adenocarcinoma",
+      "Malignant mesothelioma",
+      "Primary spontaneous pneumothorax",
+      "Isolated acute bronchitis"
+    ],
+    "answer": 2,
+    "explanation": "Mezotelyomada plevral kalınlaşma hemitoraksı kısıtlayabilir; büyük sıvıya rağmen beklenen mediastinal kayma olmayabilir."
+  },
+  {
+    "id": 40,
+    "file": "Physical examination and signs in pulmonary diseases.pdf",
+    "page": 23,
+    "q": "A patient with COPD has inward movement of the lower ribs during inspiration. What explains this sign?",
+    "options": [
+      "Paradoxical movement from a fractured rib segment",
+      "Complete diaphragmatic denervation",
+      "Contraction of a flattened diaphragm",
+      "Inspiratory closure of the glottis",
+      "Expansion of a pleural fluid pocket"
+    ],
+    "answer": 2,
+    "explanation": "Hoover bulgusunda düzleşmiş fakat çalışan diyafram alt kaburgaları içe çeker. Bu bulgu doğrudan tam diyafram paralizisi anlamına gelmez."
+  },
+  {
+    "id": 41,
+    "file": "Physical examination and signs in pulmonary diseases.pdf",
+    "page": 29,
+    "q": "A febrile patient has focal dullness and increased tactile fremitus. Which process best explains both findings?",
+    "options": [
+      "Pleural effusion",
+      "Large emphysematous bulla",
+      "Pulmonary consolidation",
+      "Pneumothorax",
+      "Obstructive lobar atelectasis"
+    ],
+    "answer": 2,
+    "explanation": "Konsolide akciğer ses titreşimlerini daha iyi iletir ve matite oluşturur. Plevral sıvı matite yapsa da fremitusu azaltır."
+  },
+  {
+    "id": 42,
+    "file": "Physical examination and signs in pulmonary diseases.pdf",
+    "page": 43,
+    "q": "A loud predominantly inspiratory sound is heard over the neck. Where is obstruction most likely?",
+    "options": [
+      "Pleural recess",
+      "Distal alveolar spaces",
+      "Upper airway",
+      "Pulmonary capillaries",
+      "Intrathoracic central airway"
+    ],
+    "answer": 2,
+    "explanation": "İnspiratuvar stridor üst hava yolu obstrüksiyonunu düşündürür. Wheezing daha çok intratorasik hava yollarıyla ilişkilidir."
+  },
+  {
+    "id": 43,
+    "file": "Physical examination and signs in pulmonary diseases.pdf",
+    "page": 41,
+    "q": "A low-pitched snoring respiratory sound improves after coughing. Which sound is most likely?",
+    "options": [
+      "Fine inspiratory crackle",
+      "Inspiratory stridor",
+      "Pleural friction rub",
+      "Rhonchus",
+      "Coarse inspiratory crackle"
+    ],
+    "answer": 3,
+    "explanation": "Sekresyonlarla ilişkili ronflan ronküs öksürükle temizlenebilir. İnce ralleri veya üst hava yolu stridorunu aynı şekilde açıklamaz."
+  },
+  {
+    "id": 44,
+    "file": "Physical examination and signs in pulmonary diseases.pdf",
+    "page": 40,
+    "q": "Whispered words become unusually clear over one lung region. Which mechanism is most likely?",
+    "options": [
+      "Increased air trapping behind a bronchial obstruction",
+      "Enhanced sound transmission through consolidated lung",
+      "Reduced transmission through chest wall fat",
+      "Loss of vibration from emphysematous destruction",
+      "Reduced transmission through pleural air"
+    ],
+    "answer": 1,
+    "explanation": "Pektoriloki konsolidasyon gibi ses iletimini artıran durumlarda görülür. Plevral hava ve kalın göğüs duvarı iletimi azaltır."
+  },
+  {
+    "id": 45,
+    "file": "Physical examination and signs in pulmonary diseases.pdf",
+    "page": 11,
+    "q": "Facial swelling and distended neck veins develop in a patient with a long-term central venous catheter. Which nonmalignant cause is relevant?",
+    "options": [
+      "Bronchial cartilage deficiency",
+      "Peripheral pulmonary infarction",
+      "Isolated diaphragmatic paralysis",
+      "Catheter-related venous thrombosis",
+      "Fibrosing mediastinitis"
+    ],
+    "answer": 3,
+    "explanation": "Santral kateterle ilişkili tromboz superior vena kava sendromunun malign olmayan nedenlerinden biridir."
+  },
+  {
+    "id": 46,
+    "file": "Pulmonary Embolism.pdf",
+    "page": 3,
+    "q": "A patient is immobilized after major surgery and develops DVT. Which framework best explains the risk?",
+    "options": [
+      "Venous dilation, platelet depletion, increased fibrinolysis",
+      "Stasis, endothelial injury, hypercoagulability",
+      "Fibrosis, granulomas, diffusion impairment",
+      "Hyperinflation, recoil loss, airway collapse",
+      "Hypoxia, bronchospasm, mucus retention"
+    ],
+    "answer": 1,
+    "explanation": "Virchow üçlüsü venöz staz, endotel hasarı ve hiperkoagülabilitedir. Cerrahi ve immobilizasyon bu mekanizmaları bir araya getirir."
+  },
+  {
+    "id": 47,
+    "file": "Pulmonary Embolism.pdf",
+    "page": 6,
+    "q": "A patient with recurrent venous thrombosis has activated protein C resistance. Which inherited abnormality is most likely?",
+    "options": [
+      "Prothrombin G20210A mutation",
+      "CFTR mutation",
+      "Factor V Leiden mutation",
+      "BMPR2 mutation",
+      "Alpha-1 antitrypsin deficiency"
+    ],
+    "answer": 2,
+    "explanation": "Faktör V Leiden aktive protein C direnciyle ilişkilidir. CFTR bronşektazi, BMPR2 kalıtsal PAH ve alfa-1 antitripsin eksikliği amfizemle ilişkilidir."
+  },
+  {
+    "id": 48,
+    "file": "Pulmonary Embolism.pdf",
+    "page": 13,
+    "q": "A patient with strong clinical suspicion of PE has a normal chest radiograph. How should this be interpreted?",
+    "options": [
+      "PE is effectively excluded",
+      "PE remains possible",
+      "Massive pleural effusion is established",
+      "PE becomes less likely only if PaCO2 is elevated",
+      "Lobar pneumonia is confirmed"
+    ],
+    "answer": 1,
+    "explanation": "Normal akciğer grafisi pulmoner emboliyi dışlamaz. Grafi bulguları çoğu zaman özgül değildir."
+  },
+  {
+    "id": 49,
+    "file": "Pulmonary Embolism.pdf",
+    "page": 13,
+    "q": "A peripheral wedge-shaped opacity appears after an embolic event. Which radiographic sign is described?",
+    "options": [
+      "Fleischner sign",
+      "Air-crescent sign",
+      "Hampton hump",
+      "Signet-ring sign",
+      "Westermark sign"
+    ],
+    "answer": 2,
+    "explanation": "Hampton hörgücü periferik kama biçimli infarkt opasitesidir. Westermark işareti bölgesel oligemi anlamına gelir."
+  },
+  {
+    "id": 50,
+    "file": "Pulmonary Embolism.pdf",
+    "page": 18,
+    "q": "Which ABG pattern is most compatible with acute PE in the slides?",
+    "options": [
+      "Hypoxemia with hypocapnia and alkalemia",
+      "Hyperoxemia with hypercapnia and acidemia",
+      "Hypoxemia with hypercapnia and acidemia",
+      "Normal oxygen with high bicarbonate and acidemia",
+      "Normal PaO2 with hypercapnia and normal pH"
+    ],
+    "answer": 0,
+    "explanation": "Akut PE'de hipoksemiye hiperventilasyon sonucu hipokapni ve respiratuvar alkaloz eşlik edebilir. Normal PaO2 de tek başına dışlayıcı değildir."
+  },
+  {
+    "id": 51,
+    "file": "Pulmonary Embolism.pdf",
+    "page": 20,
+    "q": "Why is a positive D-dimer insufficient to confirm PE?",
+    "options": [
+      "Its sensitivity is always negligible",
+      "It measures bronchial reversibility",
+      "It detects platelet count rather than fibrin breakdown",
+      "Its specificity is limited",
+      "It is produced only in arterial thrombosis"
+    ],
+    "answer": 3,
+    "explanation": "D-dimer duyarlı fakat özgüllüğü düşüktür; başka nedenlerle de yükselebilir. Kullanımı klinik olasılıkla birlikte değerlendirilir."
+  },
+  {
+    "id": 52,
+    "file": "Pulmonary Embolism.pdf",
+    "page": 29,
+    "q": "A lung segment is ventilated but receives markedly reduced perfusion. Which mechanism best explains this finding?",
+    "options": [
+      "Diffuse alveolar flooding",
+      "Hypoxic vasoconstriction from an obstructed bronchus",
+      "Complete bronchial mucus plugging",
+      "Lobar airway foreign body",
+      "Pulmonary arterial embolic obstruction"
+    ],
+    "answer": 4,
+    "explanation": "PE'de segment ventilasyonu korunurken perfüzyon azalır ve V/Q uyumsuzluğu oluşur. Bronş tıkanıklığı öncelikle ventilasyonu azaltır."
+  },
+  {
+    "id": 53,
+    "file": "Pulmonary Embolism.pdf",
+    "page": 21,
+    "q": "Bedside echocardiography in suspected acute major PE shows which supportive pattern?",
+    "options": [
+      "Small hyperdynamic RV with mitral stenosis",
+      "Dilated hypokinetic RV without established hypertrophy",
+      "Large left atrium with isolated aortic regurgitation",
+      "Isolated hypertrophied LV with normal RV",
+      "Chronically hypertrophied RV with preserved chamber size"
+    ],
+    "answer": 1,
+    "explanation": "Akut sağ ventrikül yüklenmesi dilatasyon ve hipokineziye yol açar. Belirgin hipertrofi olmaması akut süreci destekler."
+  },
+  {
+    "id": 54,
+    "file": "Pulmonary Function Tests banu (1).pdf",
+    "page": 9,
+    "q": "Which volume remains in the lungs after a maximal expiration?",
+    "options": [
+      "Residual volume",
+      "Vital capacity",
+      "Expiratory reserve volume",
+      "Inspiratory reserve volume",
+      "Functional residual capacity"
+    ],
+    "answer": 0,
+    "explanation": "Rezidüel volüm maksimal ekspirasyon sonunda kalan gazdır. FRC normal tidal ekspirasyon sonunda kalan hacimdir."
+  },
+  {
+    "id": 55,
+    "file": "Pulmonary Function Tests banu (1).pdf",
+    "page": 8,
+    "q": "A patient inhales maximally from the end of a normal tidal expiration. Which capacity is measured?",
+    "options": [
+      "Expiratory capacity",
+      "Total lung capacity",
+      "Vital capacity",
+      "Functional residual capacity",
+      "Inspiratory capacity"
+    ],
+    "answer": 4,
+    "explanation": "İnspiratuvar kapasite normal ekspirasyon sonundan maksimum inspirasyona kadar alınan hacimdir. TLC ise maksimum inspirasyon sonundaki toplam akciğer gazıdır."
+  },
+  {
+    "id": 56,
+    "file": "Pulmonary Function Tests banu (1).pdf",
+    "page": 14,
+    "q": "Which measurement is the volume exhaled during the first second of a forced expiration?",
+    "options": [
+      "PEF",
+      "FEV1",
+      "FVC",
+      "FEF25–75",
+      "MVV"
+    ],
+    "answer": 1,
+    "explanation": "FEV1 ilk saniyedeki zorlu ekspirasyon hacmidir. FVC toplam zorlu vital kapasite, PEF akım hızı, MVV dakikalık ventilasyon kapasitesidir."
+  },
+  {
+    "id": 57,
+    "file": "Pulmonary Function Tests banu (1).pdf",
+    "page": 18,
+    "q": "Which parameter represents average flow through the middle half of the forced vital capacity maneuver?",
+    "options": [
+      "Maximum voluntary ventilation",
+      "Peak inspiratory flow",
+      "Residual volume",
+      "FEF25–75",
+      "FEV1/FVC"
+    ],
+    "answer": 3,
+    "explanation": "FEF25–75 FVC'nin orta yarısındaki ortalama ekspiratuvar akımdır ve küçük hava yolları obstrüksiyonunda azalabilir."
+  },
+  {
+    "id": 58,
+    "file": "Pulmonary Function Tests banu (1).pdf",
+    "page": 26,
+    "q": "Using the criterion taught in the slides, FEV1 rises from 2.00 L to 2.30 L after bronchodilator. How is this interpreted?",
+    "options": [
+      "Normal diffusion capacity established",
+      "Significant reversibility",
+      "Restriction established by the response",
+      "No reversibility because gain is below 500 mL",
+      "Borderline response because the relative gain is below 20%"
+    ],
+    "answer": 1,
+    "explanation": "Artış 300 mL ve başlangıca göre %15'tir. Slayttaki %12 ve 200 mL ölçütlerinin ikisini de karşılar; bu hesap difüzyon veya restriksiyon ölçmez."
+  },
+  {
+    "id": 59,
+    "file": "Pulmonary Function Tests banu (1).pdf",
+    "page": 28,
+    "q": "A patient has episodic symptoms suggestive of asthma but normal baseline spirometry. Which test can demonstrate airway hyperreactivity?",
+    "options": [
+      "Methacholine challenge",
+      "Pulmonary angiography",
+      "Resting serum lactate",
+      "Pleural fluid analysis",
+      "Resting inspiratory capacity measurement"
+    ],
+    "answer": 0,
+    "explanation": "Şüpheli reaktif hava yolu hastalığında normal spirometri varsa bronkoprovokasyon kullanılabilir. Metakolin hava yolu duyarlılığını değerlendirir."
+  },
+  {
+    "id": 60,
+    "file": "Pulmonary Function Tests banu (1).pdf",
+    "page": 31,
+    "q": "A clinician wants to assess gas transfer across the alveolar-capillary interface. Which test is most relevant?",
+    "options": [
+      "Peak expiratory flow",
+      "Arterial blood gas measurement at rest",
+      "DLCO measurement",
+      "Maximum voluntary ventilation",
+      "Slow vital capacity"
+    ],
+    "answer": 2,
+    "explanation": "DLCO alveol-kapiller gaz transferini değerlendirir. Diğer testler esas olarak hacim, akım veya ventilasyon kapasitesini ölçer."
+  },
+  {
+    "id": 61,
+    "file": "Pulmonary Function Tests banu (1).pdf",
+    "page": 36,
+    "q": "Which test most directly tracks change in functional walking capacity after treatment of chronic cardiopulmonary disease?",
+    "options": [
+      "Cardiopulmonary exercise testing with gas exchange measurement",
+      "Static helium dilution",
+      "Resting bronchodilator response",
+      "Methacholine challenge",
+      "Six-minute walk test"
+    ],
+    "answer": 4,
+    "explanation": "Altı dakika yürüme testi tedavi sonrası fonksiyonel kapasite değişimini ölçmek için kullanılır. Diğer seçenekler bu günlük egzersiz performansını doğrudan ölçmez."
+  },
+  {
+    "id": 62,
+    "file": "Pulmonary Hypertension.pdf",
+    "page": 12,
+    "q": "Pulmonary hypertension develops in a patient with severe mitral valve disease. Which group applies?",
+    "options": [
+      "Group 3",
+      "Group 2",
+      "Group 1",
+      "Group 4",
+      "Group 5"
+    ],
+    "answer": 1,
+    "explanation": "Sol kalp ve kapak hastalıklarına bağlı pulmoner hipertansiyon grup 2'dir. Akciğer hastalıkları grup 3, kronik tromboemboli grup 4'tür."
+  },
+  {
+    "id": 63,
+    "file": "Pulmonary Hypertension.pdf",
+    "page": 13,
+    "q": "A patient with advanced fibrotic lung disease and chronic hypoxemia develops PH. Which group is most appropriate?",
+    "options": [
+      "Group 1",
+      "Group 4",
+      "Group 3",
+      "Group 2",
+      "Group 5"
+    ],
+    "answer": 2,
+    "explanation": "Akciğer hastalığı veya hipoksemiye bağlı PH grup 3'tür. Bu sınıflama etiyolojiye dayanır."
+  },
+  {
+    "id": 64,
+    "file": "Pulmonary Hypertension.pdf",
+    "page": 7,
+    "q": "Several members of a family have PAH associated with abnormal vascular cell proliferation. Which gene is highlighted in the slides?",
+    "options": [
+      "CFTR",
+      "F5",
+      "SERPINA1",
+      "ENG",
+      "BMPR2"
+    ],
+    "answer": 4,
+    "explanation": "BMPR2 kalıtsal PAH ile ilişkilidir ve vasküler hücre proliferasyonunun kontrolünde rol oynar. Diğer genler farklı hastalıklarla bağlantılıdır."
+  },
+  {
+    "id": 65,
+    "file": "Pulmonary Hypertension.pdf",
+    "page": 11,
+    "q": "A longstanding congenital left-to-right shunt reverses after severe pulmonary vascular disease develops. Which syndrome is described?",
+    "options": [
+      "Kartagener syndrome",
+      "Lofgren syndrome",
+      "Horner syndrome",
+      "Eisenmenger syndrome",
+      "Cor pulmonale without shunt reversal"
+    ],
+    "answer": 3,
+    "explanation": "Pulmoner vasküler direnç artışıyla şantın sağdan sola dönmesi Eisenmenger sendromudur."
+  },
+  {
+    "id": 66,
+    "file": "Pulmonary Hypertension.pdf",
+    "page": 18,
+    "q": "Why can exertional syncope occur in pulmonary hypertension?",
+    "options": [
+      "Reduced systemic venous return from exertional dehydration",
+      "Reversible narrowing of the upper airway",
+      "Inability to increase cardiac output adequately",
+      "A sudden increase in pulmonary diffusion capacity",
+      "Excessive increase in left ventricular filling"
+    ],
+    "answer": 2,
+    "explanation": "Egzersizde kalp debisinin yeterince artırılamaması senkopa yol açabilir. Bu, pulmoner dolaşım ve sağ kalbin yüklenmesiyle ilişkilidir."
+  },
+  {
+    "id": 67,
+    "file": "Pulmonary Hypertension.pdf",
+    "page": 30,
+    "q": "Which investigation confirms PH and helps distinguish left-heart-related disease?",
+    "options": [
+      "Right heart catheterization",
+      "Doppler echocardiography",
+      "Peak flow monitoring",
+      "Skin-prick testing",
+      "Sputum cytology"
+    ],
+    "answer": 0,
+    "explanation": "Sağ kalp kateterizasyonu pulmoner basınçları doğrudan ölçer ve sol kalp hastalığına bağlı PH ayrımına yardım eder. Ekokardiyografi destekleyicidir fakat bu seçenekte doğrudan hemodinamik ölçüm istenir."
+  },
+  {
+    "id": 68,
+    "file": "Respiratory Failure.pdf",
+    "page": 5,
+    "q": "ABG shows pH 7.28, PaCO2 60 mmHg, and HCO3 27 mmol/L. Which primary disturbance is present?",
+    "options": [
+      "Respiratory alkalosis",
+      "Respiratory acidosis",
+      "Metabolic acidosis",
+      "Mixed metabolic acidosis and respiratory alkalosis",
+      "Metabolic alkalosis"
+    ],
+    "answer": 1,
+    "explanation": "Asidemiyle birlikte CO2 yüksekliği primer respiratuvar asidozu gösterir. Bikarbonat düşüklüğüne bağlı metabolik asidoz örüntüsü yoktur."
+  },
+  {
+    "id": 69,
+    "file": "Respiratory Failure.pdf",
+    "page": 7,
+    "q": "ABG shows pH 7.49, PaCO2 29 mmHg, and HCO3 22 mmol/L. Which primary disturbance is present?",
+    "options": [
+      "Metabolic acidosis",
+      "Mixed respiratory acidosis and metabolic alkalosis",
+      "Respiratory acidosis",
+      "Respiratory alkalosis",
+      "Metabolic alkalosis"
+    ],
+    "answer": 3,
+    "explanation": "Yüksek pH ve düşük CO2 respiratuvar alkalozla uyumludur. Metabolik alkalozda primer değişiklik bikarbonat artışıdır."
+  },
+  {
+    "id": 70,
+    "file": "Respiratory Failure.pdf",
+    "page": 12,
+    "q": "A patient has longstanding hypercapnia, raised bicarbonate, and near-normal pH. What explains the pH?",
+    "options": [
+      "Primary metabolic alkalosis unrelated to chronic hypercapnia",
+      "A primary fall in arterial CO2",
+      "Acute removal of bicarbonate by the kidneys",
+      "Complete resolution of ventilatory impairment",
+      "Renal compensation for chronic CO2 retention"
+    ],
+    "answer": 4,
+    "explanation": "Kronik hiperkapnide bikarbonat artışı pH'ı normale yaklaştırır. Normal pH, ventilasyon bozukluğunun kaybolduğu anlamına gelmez."
+  },
+  {
+    "id": 71,
+    "file": "Respiratory Failure.pdf",
+    "page": 13,
+    "q": "Room-air ABG shows PaO2 48 mmHg and PaCO2 33 mmHg. Which respiratory failure pattern is present?",
+    "options": [
+      "Hypercapnic type II",
+      "Compensated metabolic failure",
+      "Pure ventilatory alkalosis without failure",
+      "Hypoxemic type I",
+      "Mixed hypoxemic and hypercapnic failure"
+    ],
+    "answer": 3,
+    "explanation": "PaO2 belirgin düşükken CO2 normal veya düşükse tip I hipoksemik solunum yetersizliği düşünülür."
+  },
+  {
+    "id": 72,
+    "file": "Respiratory Failure.pdf",
+    "page": 16,
+    "q": "Sedative overdose causes hypoxemia and hypercapnia with a normal alveolar–arterial oxygen gradient. Which mechanism fits?",
+    "options": [
+      "Extensive right-to-left shunt",
+      "Isolated diffusion limitation",
+      "Alveolar hypoventilation",
+      "Pulmonary embolic dead space",
+      "Severe ventilation–perfusion mismatch"
+    ],
+    "answer": 2,
+    "explanation": "Saf alveoler hipoventilasyonda CO2 yükselir ve oksijen azalır, fakat A–a oksijen farkı normal kalabilir. Şant ve difüzyon kusuru farkı artırır."
+  },
+  {
+    "id": 73,
+    "file": "Respiratory Failure.pdf",
+    "page": 14,
+    "q": "Blood passes through perfused alveoli that are filled with fluid and not ventilated. Which mechanism results?",
+    "options": [
+      "Diffusion limitation across a thickened membrane",
+      "Anatomic dead space expansion",
+      "Right-to-left intrapulmonary shunt",
+      "Pure central hypoventilation",
+      "Increased membrane diffusion"
+    ],
+    "answer": 2,
+    "explanation": "Perfüze fakat ventile olmayan üniteler şant oluşturur. Ölü boşlukta bunun tersine ventilasyon vardır, perfüzyon yoktur veya azdır."
+  },
+  {
+    "id": 74,
+    "file": "Respiratory Failure.pdf",
+    "page": 19,
+    "q": "After sepsis, a patient develops acute hypoxemia and diffuse infiltrates without left-heart failure. What drives the pulmonary edema in ARDS?",
+    "options": [
+      "Reduced plasma oncotic pressure as the principal mechanism",
+      "Increased vascular permeability",
+      "Isolated elevation of left atrial pressure",
+      "Reduced bronchial cartilage support",
+      "Chronic loss of alveolar septa"
+    ],
+    "answer": 1,
+    "explanation": "ARDS ödeminde temel mekanizma artmış geçirgenliktir. Kardiyojenik ödemde hidrostatik basınç artışı ön plandadır."
+  },
+  {
+    "id": 75,
+    "file": "Respiratory Failure.pdf",
+    "page": 20,
+    "q": "Which event is an indirect rather than direct pulmonary insult associated with ARDS?",
+    "options": [
+      "Acute pancreatitis",
+      "Pulmonary infection",
+      "Pulmonary contusion",
+      "Toxic gas inhalation",
+      "Gastric aspiration"
+    ],
+    "answer": 0,
+    "explanation": "Pankreatit sistemik mediyatörler yoluyla dolaylı akciğer hasarı oluşturur. Aspirasyon, kontüzyon ve toksik inhalasyon doğrudan akciğeri etkiler."
+  },
+  {
+    "id": 76,
+    "file": "Respiratory Failure.pdf",
+    "page": 33,
+    "q": "Diffuse edema is accompanied by cardiomegaly and elevated pulmonary wedge pressure. Which diagnosis is favored?",
+    "options": [
+      "Isolated pulmonary embolism",
+      "Uncomplicated bronchial asthma",
+      "Cardiogenic pulmonary edema",
+      "Noncardiogenic ARDS",
+      "Fluid overload without primary cardiac disease"
+    ],
+    "answer": 2,
+    "explanation": "Kalp büyümesi ve yüksek kama basıncı kardiyojenik ödemi destekler. ARDS'de sol atriyal basınç artışı temel neden değildir."
+  },
+  {
+    "id": 77,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 8,
+    "q": "After submersion, a patient remains hypoxemic despite restoration of spontaneous breathing. Which lung change explains this?",
+    "options": [
+      "Increased dead-space ventilation as the only abnormality",
+      "Increased compliance with improved diffusion",
+      "Isolated reversible large-airway dilation",
+      "Intrapulmonary shunting with reduced compliance",
+      "Reduced pulmonary blood flow in every alveolus"
+    ],
+    "answer": 3,
+    "explanation": "Boğulmada sürfaktan hasarı, azalmış kompliyans ve şant hipoksemiye yol açabilir. Solunumun geri dönmesi gaz alışverişinin hemen normalleştiğini göstermez."
+  },
+  {
+    "id": 78,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 9,
+    "q": "Which pulmonary consequence of drowning contributes to alveolar instability?",
+    "options": [
+      "Surfactant inactivation",
+      "Bronchial mucus plugging without surfactant injury",
+      "Increased bronchial cartilage",
+      "Reduced pulmonary capillary permeability",
+      "Enhanced ciliary regeneration"
+    ],
+    "answer": 0,
+    "explanation": "Sürfaktan inaktivasyonu alveollerin stabilitesini bozar ve akciğer hasarına katkıda bulunur. Slayt nonkardiyojenik ödem ve ARDS'yi de sonuçlar arasında sayar."
+  },
+  {
+    "id": 79,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 18,
+    "q": "A diver ascends rapidly while holding their breath. Which injury mechanism is most likely?",
+    "options": [
+      "Gas compression causing immediate pleural fibrosis",
+      "Reduced gas volume causing alveolar overdistension",
+      "Gas expansion causing alveolar rupture",
+      "Dissolved nitrogen forming bubbles within joints",
+      "Nitrogen washout causing bronchial narrowing"
+    ],
+    "answer": 2,
+    "explanation": "Yükselirken çevre basıncı azalır ve gaz genişler. Ekshalasyon olmazsa aşırı genişleme alveol rüptürüne neden olabilir."
+  },
+  {
+    "id": 80,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 26,
+    "q": "A diver develops focal neurological deficits immediately after a rapid ascent. How can pulmonary barotrauma cause this?",
+    "options": [
+      "Air enters systemic veins and remains within the pulmonary circulation",
+      "Fluid moves from pleura to the right atrium",
+      "Air enters pulmonary veins and systemic arteries",
+      "Nitrogen increases hemoglobin production acutely",
+      "Air enters bronchi and remains in conducting airways"
+    ],
+    "answer": 2,
+    "explanation": "Alveol ve pulmoner ven yırtılması havanın sol kalbe, ardından sistemik arterlere ulaşmasını sağlayabilir. Serebral emboli fokal nörolojik bulgular yapar."
+  },
+  {
+    "id": 81,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 30,
+    "q": "Joint pain and pruritus develop after surfacing from a deep dive. What mechanism underlies decompression sickness?",
+    "options": [
+      "Direct infection from aspirated seawater",
+      "Dissolved gas forming tissue and vascular bubbles",
+      "Expansion of trapped alveolar gas causing local tissue rupture",
+      "Sustained elevation of ambient pressure",
+      "Immune destruction of bronchial cartilage"
+    ],
+    "answer": 1,
+    "explanation": "Basınç azalınca dokularda çözünmüş gaz kabarcıklar oluşturabilir. Eklem ve deri belirtileri dekompresyon hastalığıyla uyumludur."
+  },
+  {
+    "id": 82,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 34,
+    "q": "At considerable depth, a diver becomes euphoric and poorly coordinated, then improves on ascending to shallower water. Which process fits?",
+    "options": [
+      "Pleural fibrothorax",
+      "Chronic pulmonary hypertension",
+      "Oxygen toxicity",
+      "Delayed bacterial pneumonia",
+      "Nitrogen narcosis"
+    ],
+    "answer": 4,
+    "explanation": "Yüksek azot parsiyel basıncı sarhoşluğa benzer davranış ve koordinasyon bozukluğu yapabilir. Daha sığ derinliğe çıkınca hızlı düzelme ayırt ettiricidir."
+  },
+  {
+    "id": 83,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 38,
+    "q": "Why does arterial oxygen fall at high altitude despite a similar oxygen fraction in air?",
+    "options": [
+      "Hemoglobin concentration immediately collapses",
+      "Pulmonary oxygen diffusion becomes independent of pressure",
+      "Carbon dioxide production completely stops",
+      "Barometric pressure and inspired oxygen pressure fall",
+      "The atmospheric oxygen fraction falls to nearly zero"
+    ],
+    "answer": 3,
+    "explanation": "Yükseklikte temel değişiklik barometrik basıncın düşmesidir; bu nedenle inspiryum oksijen parsiyel basıncı azalır."
+  },
+  {
+    "id": 84,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 46,
+    "q": "After rapid ascent, a climber develops headache followed by ataxia and confusion. Which complication is most likely?",
+    "options": [
+      "High-altitude pulmonary edema without cerebral involvement",
+      "Isolated nitrogen narcosis",
+      "High-altitude cerebral edema",
+      "Primary spontaneous hemothorax",
+      "Uncomplicated acute bronchitis"
+    ],
+    "answer": 2,
+    "explanation": "Yükseklik maruziyetinden sonra ataksi ve bilinç değişikliği HACE için alarm bulgularıdır. Basit akut dağ hastalığından daha ağır nörolojik tutulum gösterir."
+  },
+  {
+    "id": 85,
+    "file": "Special Pulmonary Problems.pdf",
+    "page": 48,
+    "q": "Which mechanism contributes to high-altitude pulmonary edema?",
+    "options": [
+      "Isolated increase in pulmonary venous pressure from LV failure",
+      "Primary left ventricular infarction in every case",
+      "Reduced pulmonary vascular pressure with bronchospasm",
+      "Hypoxic pulmonary vasoconstriction and barrier disruption",
+      "Increased surfactant production with improved compliance"
+    ],
+    "answer": 3,
+    "explanation": "Hipobarik hipoksi pulmoner vazokonstriksiyon ve alveol-kapiller bariyer bozulmasına yol açar. HAPE'nin temel açıklaması zorunlu bir sol kalp infarktı değildir."
+  },
+  {
+    "id": 86,
+    "file": "Tracheobronchitis.pdf",
+    "page": 10,
+    "q": "An otherwise healthy adult develops acute cough after a common cold. Which etiologic group is most frequent in tracheobronchitis?",
+    "options": [
+      "Respiratory viruses",
+      "Invasive molds",
+      "Enteric parasites",
+      "Mycobacteria",
+      "Atypical respiratory bacteria"
+    ],
+    "answer": 0,
+    "explanation": "Rinovirüs ve influenza gibi solunum virüsleri en sık nedenlerdir. Bakteriler daha az sıklıkta rol oynar."
+  },
+  {
+    "id": 87,
+    "file": "Tracheobronchitis.pdf",
+    "page": 13,
+    "q": "Cough persists briefly after a viral upper respiratory infection. Which mechanism is described in the slides?",
+    "options": [
+      "Pleural fibrosis with irreversible restriction",
+      "Pulmonary artery remodeling with fixed shunting",
+      "Permanent alveolar destruction with panacinar emphysema",
+      "Postinfectious parenchymal scarring with reduced lung volumes",
+      "Epithelial injury with transient airway hyperreactivity"
+    ],
+    "answer": 4,
+    "explanation": "Viral epitel hasarı, azalmış mukosiliyer temizlenme ve geçici hiperreaktivite öksürüğü sürdürebilir. Bu tablo kalıcı alveol yıkımını gerektirmez."
+  },
+  {
+    "id": 88,
+    "file": "Tracheobronchitis.pdf",
+    "page": 22,
+    "q": "A coughing patient has transient rhonchi and a normal chest radiograph. Which finding would most favor pneumonia over uncomplicated bronchitis?",
+    "options": [
+      "A new focal consolidation",
+      "Persistent coarse sounds that clear after coughing",
+      "Cough-related substernal discomfort",
+      "Wheezing that changes after coughing",
+      "A recent upper respiratory infection"
+    ],
+    "answer": 0,
+    "explanation": "Trakeobronşitte grafi genellikle normaldir. Yeni fokal konsolidasyon parankimal tutulum ve pnömoni lehinedir."
+  },
+  {
+    "id": 89,
+    "file": "Tracheobronchitis.pdf",
+    "page": 25,
+    "q": "An otherwise well adult has uncomplicated acute tracheobronchitis. Which treatment principle is supported by the slides?",
+    "options": [
+      "Routine multidrug antituberculous therapy",
+      "Supportive care without routine antibiotics",
+      "Empirical oral antibiotics for every patient with colored sputum",
+      "Routine intravenous broad-spectrum antibiotics",
+      "Immediate long-term systemic corticosteroids"
+    ],
+    "answer": 1,
+    "explanation": "Akut trakeobronşit olgularının büyük çoğunluğunda antibiyotik gerekmez. Destek tedavisi ve hasta eğitimi temel yaklaşımdır."
+  },
+  {
+    "id": 90,
+    "file": "Tuberculosis.pdf",
+    "page": 6,
+    "q": "A person has evidence of TB infection but no clinical or radiological active disease. Which category fits?",
+    "options": [
+      "Latent TB infection",
+      "Healed pulmonary TB with proven ongoing active disease",
+      "Active cavitary pulmonary TB",
+      "Treatment failure",
+      "Miliary TB disease"
+    ],
+    "answer": 0,
+    "explanation": "Enfeksiyon ile aktif hastalık ayrılır. Klinik veya radyolojik aktivite olmadan enfeksiyon kanıtı latent enfeksiyonla uyumludur."
+  },
+  {
+    "id": 91,
+    "file": "Tuberculosis.pdf",
+    "page": 9,
+    "q": "A child has a peripheral pulmonary focus, regional lymph-node involvement, and lymphangitis after initial TB infection. Which complex is described?",
+    "options": [
+      "Pancoast complex",
+      "Eisenmenger complex",
+      "Ranke complex",
+      "Ghon complex",
+      "Kartagener complex"
+    ],
+    "answer": 3,
+    "explanation": "Primer TB'de periferik odak, lenfanjit ve hiler/mediastinal nodal tutulum Ghon kompleksini oluşturur."
+  },
+  {
+    "id": 92,
+    "file": "Tuberculosis.pdf",
+    "page": 11,
+    "q": "An immunosuppressed adult develops cavitary TB years after the initial infection. Which distribution is typical?",
+    "options": [
+      "Apical/posterior upper-lobe segments",
+      "Basal lower-lobe segments and prominent hilar lymphadenopathy",
+      "Anterior basal segments alone",
+      "Right middle lobe alone",
+      "Diffuse pleura without parenchymal disease"
+    ],
+    "answer": 0,
+    "explanation": "Reaktivasyon TB'si üst lobların apikal ve posterior, alt lobların superior segmentlerini sıklıkla tutar. Kavite primer hastalığa göre daha sıktır."
+  },
+  {
+    "id": 93,
+    "file": "Tuberculosis.pdf",
+    "page": 15,
+    "q": "An upper-lobe cavity is found in a patient with weight loss and cough. Which statement about diagnosing TB is correct?",
+    "options": [
+      "A negative tuberculin test rules out active disease",
+      "The radiograph alone establishes the organism",
+      "A positive skin test proves active cavitary disease",
+      "A normal examination excludes infectious TB",
+      "Microbiologic confirmation should be sought"
+    ],
+    "answer": 4,
+    "explanation": "Radyoloji TB'yi düşündürür ancak tek başına etkeni veya aktif hastalığı kesinleştirmez. Mikrobiyoloji tanının temelidir."
+  },
+  {
+    "id": 94,
+    "file": "Tuberculosis.pdf",
+    "page": 20,
+    "q": "Which investigation is described as the diagnostic gold standard for TB in the slides?",
+    "options": [
+      "Acid-fast sputum smear",
+      "Mycobacterial culture",
+      "Serum total IgE",
+      "Tuberculin skin test",
+      "Chest radiograph"
+    ],
+    "answer": 1,
+    "explanation": "Kültür tanıda altın standart olarak belirtilir. PPD enfeksiyona immün yanıtı gösterir; grafi özgül değildir."
+  },
+  {
+    "id": 95,
+    "file": "Tuberculosis.pdf",
+    "page": 10,
+    "q": "TB spreads through the bloodstream to multiple organs. Which form results?",
+    "options": [
+      "Postinfectious emphysema",
+      "Localized primary complex",
+      "Isolated endobronchial obstruction",
+      "Miliary tuberculosis",
+      "Bronchogenic tuberculous dissemination"
+    ],
+    "answer": 3,
+    "explanation": "Miliyer TB hematojen yayılım sonucu gelişir. Akciğer dışı birçok organ da tutulabilir."
+  },
+  {
+    "id": 96,
+    "file": "Tuberculosis.pdf",
+    "page": 32,
+    "q": "A patient previously declared cured of TB develops new culture-positive disease. Which treatment-history category applies?",
+    "options": [
+      "Return after interruption during initial treatment",
+      "New untreated case",
+      "Relapse",
+      "Treatment completion without cure",
+      "Persistent treatment failure without prior cure"
+    ],
+    "answer": 2,
+    "explanation": "Önceden kür kabul edilmiş hastada yeniden bakteriyolojik pozitif hastalık gelişmesi slayttaki relaps tanımına uyar."
+  },
+  {
+    "id": 97,
+    "file": "Tuberculosis.pdf",
+    "page": 38,
+    "q": "Why are several antituberculous drugs combined and taken regularly for an adequate duration?",
+    "options": [
+      "To replace the need for treatment adherence",
+      "To shorten treatment until respiratory symptoms disappear",
+      "To convert every skin test immediately to negative",
+      "To achieve durable treatment and reduce relapse risk",
+      "To make microbiologic testing unnecessary"
+    ],
+    "answer": 3,
+    "explanation": "Slayt kombinasyon, yeterli doz/süre ve düzenli alımı vurgular. Doğrudan gözetimli tedavi bu düzenliliği destekler; PPD'nin negatife dönmesi tedavi hedefi değildir."
+  },
+  {
+    "id": 98,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 7,
+    "q": "A patient has productive cough for at least three months in each of two consecutive years after alternative causes are excluded. Which diagnosis is defined by this history?",
+    "options": [
+      "Primary bronchiectasis",
+      "Acute bronchitis",
+      "Chronic bronchitis",
+      "Interstitial fibrosis",
+      "Chronic productive cough caused by bronchiectasis"
+    ],
+    "answer": 2,
+    "explanation": "Bu süre ve dışlama koşulları kronik bronşitin klinik tanımıdır. Bronşektazi ise yapısal kalıcı bronş genişlemesiyle tanımlanır."
+  },
+  {
+    "id": 99,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 8,
+    "q": "Pathology shows permanent enlargement of distal airspaces with wall destruction and no obvious fibrosis. Which process is present?",
+    "options": [
+      "Organizing pleuritis",
+      "Emphysema",
+      "Bronchiectasis",
+      "Cystic small-airway dilation",
+      "Granulomatous pneumonitis"
+    ],
+    "answer": 1,
+    "explanation": "Amfizem terminal bronşiollerin distalindeki hava boşluklarında kalıcı genişleme ve duvar yıkımıdır. Bronşektazide genişleyen yapı bronştur."
+  },
+  {
+    "id": 100,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 15,
+    "q": "A smoker has emphysema predominantly affecting respiratory bronchioles within the central acinus. Which subtype is this?",
+    "options": [
+      "Panacinar",
+      "Paraseptal",
+      "Centrilobular",
+      "Compensatory hyperinflation",
+      "Paracicatricial"
+    ],
+    "answer": 2,
+    "explanation": "Santral asinüs ve respiratuvar bronşiol tutulumu sentrilobüler amfizemdir. Panasiner tip tüm asinüsü tutar."
+  },
+  {
+    "id": 101,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 16,
+    "q": "A young patient with alpha-1 antitrypsin deficiency develops emphysema. Which subtype is classically associated?",
+    "options": [
+      "Panacinar",
+      "Paraseptal",
+      "Bullous emphysema without a specific acinar pattern",
+      "Focal scar-related",
+      "Centrilobular"
+    ],
+    "answer": 0,
+    "explanation": "Alfa-1 antitripsin eksikliği panasiner amfizemle ilişkilidir. Proteazlardan korunma azalır ve asinüsün tüm bölümleri zarar görebilir."
+  },
+  {
+    "id": 102,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 21,
+    "q": "What protective function is lost in alpha-1 antitrypsin deficiency?",
+    "options": [
+      "Regulation of mucociliary transport",
+      "Synthesis of airway cartilage",
+      "Inhibition of tissue-damaging proteases",
+      "Production of alveolar antibodies",
+      "Activation of platelet aggregation"
+    ],
+    "answer": 2,
+    "explanation": "Alfa-1 antitripsin elastaz gibi proteazların oluşturduğu hasarı sınırlar. Eksikliğinde proteaz-antiproteaz dengesi bozulur."
+  },
+  {
+    "id": 103,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 31,
+    "q": "A symptomatic smoker has post-bronchodilator FEV1 1.5 L and FVC 3.0 L. Which finding supports persistent airflow obstruction?",
+    "options": [
+      "FEV1 above zero",
+      "FEV1/FVC of 0.50",
+      "A pre-bronchodilator ratio alone regardless of post-bronchodilator findings",
+      "A ratio greater than 0.80",
+      "FVC of 3.0 L alone"
+    ],
+    "answer": 1,
+    "explanation": "Hesaplanan oran 1,5/3,0 = 0,50'dir ve slayttaki 0,70 eşiğinin altındadır. Tanı klinik ve maruziyetle birlikte değerlendirilir."
+  },
+  {
+    "id": 104,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 34,
+    "q": "Using the airflow grades in the slides, a COPD patient has FEV1/FVC 0.55 and FEV1 42% predicted. Which grade applies?",
+    "options": [
+      "GOLD 3",
+      "Unclassifiable without the absolute FVC",
+      "GOLD 1",
+      "GOLD 4",
+      "GOLD 2"
+    ],
+    "answer": 0,
+    "explanation": "FEV1'in beklenenin %30–50 aralığında olması GOLD 3 ağır hava akımı kısıtlanmasıdır. Bu spirometrik derece semptom grubuyla aynı kavram değildir."
+  },
+  {
+    "id": 105,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 36,
+    "q": "Which radiographic combination best supports emphysema?",
+    "options": [
+      "Flattened diaphragms and reduced peripheral vascular markings",
+      "Pleural meniscus and contralateral fluid shift",
+      "Increased perihilar markings with normal diaphragm position",
+      "Lobar consolidation and air bronchograms",
+      "Elevated diaphragms and bilateral hilar nodes"
+    ],
+    "answer": 0,
+    "explanation": "Hiperinflasyon diyaframları düzleştirir; parankim ve kapiller yatak kaybı periferik damar izlerini azaltabilir."
+  },
+  {
+    "id": 106,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 49,
+    "q": "How can bronchodilators improve exercise tolerance in COPD?",
+    "options": [
+      "Removing inherited protease defects",
+      "Reducing pulmonary capillary wedge pressure",
+      "Eliminating pulmonary venous blood flow",
+      "Regenerating destroyed alveolar walls",
+      "Improving lung emptying and reducing dynamic hyperinflation"
+    ],
+    "answer": 4,
+    "explanation": "Bronkodilatörler boşalmayı kolaylaştırır ve dinamik hiperinflasyonu azaltır. Yıkılmış alveol duvarlarını yeniden oluşturmaz."
+  },
+  {
+    "id": 107,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 58,
+    "q": "Which intervention has the greatest capacity to influence the natural history of smoking-related COPD in the slides?",
+    "options": [
+      "Smoking cessation",
+      "Repeated chest radiographs",
+      "Routine sedative use",
+      "Long-term inhaled bronchodilator treatment",
+      "Intermittent cough suppression"
+    ],
+    "answer": 0,
+    "explanation": "Sigaranın bırakılması hastalığın doğal seyrini etkilemede en güçlü girişim olarak vurgulanır. Diğer seçenekler devam eden maruziyeti ortadan kaldırmaz."
+  },
+  {
+    "id": 108,
+    "file": "copdaslam-160531103105.pdf",
+    "page": 63,
+    "q": "Which history favors asthma over typical COPD?",
+    "options": [
+      "Persistent obstruction with biomass-fuel exposure",
+      "Variable symptoms with childhood onset and atopy",
+      "Long smoking history with persistent daily limitation",
+      "Slowly progressive dyspnea beginning in midlife",
+      "Chronic exertional symptoms without variability"
+    ],
+    "answer": 1,
+    "explanation": "Çocukluk başlangıcı, değişken yakınmalar ve atopi astımı destekler. Orta yaşta yavaş ilerleyen kalıcı yakınmalar COPD lehinedir."
+  },
+  {
+    "id": 109,
+    "file": "diagnostic methods.pdf",
+    "page": 10,
+    "q": "A supine portable AP film appears to show cardiomegaly. Which technical issue should be considered?",
+    "options": [
+      "Supine imaging removes mediastinal overlap",
+      "AP projection reduces the apparent mediastinal width",
+      "AP projection directly measures chamber pressure",
+      "AP projection consistently shrinks the heart",
+      "AP projection magnifies the cardiac silhouette"
+    ],
+    "answer": 4,
+    "explanation": "AP grafi kalbi büyüterek gösterebilir ve mediasteni genişletebilir. Bu nedenle görüntü tekniği gerçek büyümeden ayrılmalıdır."
+  },
+  {
+    "id": 110,
+    "file": "diagnostic methods.pdf",
+    "page": 19,
+    "q": "Which finding suggests that a PA chest radiograph is not rotated?",
+    "options": [
+      "Symmetric diaphragmatic heights regardless of clavicular position",
+      "Clavicular heads equidistant from vertebral spinous processes",
+      "Only one costophrenic angle visible",
+      "One clavicular head overlapping the midline",
+      "Complete absence of retrocardiac vessels"
+    ],
+    "answer": 1,
+    "explanation": "Klavikula başlarının spinöz çıkıntılara eşit uzaklığı rotasyon olmadığını destekler. Asimetri yorumlamayı bozabilir."
+  },
+  {
+    "id": 111,
+    "file": "diagnostic methods.pdf",
+    "page": 38,
+    "q": "Loss of the right heart border on a chest radiograph most strongly localizes consolidation to which lobe?",
+    "options": [
+      "Right lower lobe",
+      "Right upper lobe posterior segment",
+      "Right middle lobe",
+      "Left upper lobe apex",
+      "Left lower lobe"
+    ],
+    "answer": 2,
+    "explanation": "Silüet işareti komşu yapıların aynı yoğunlukta birleşmesiyle oluşur. Sağ kalp kenarıyla komşu sağ orta lob tutulumu bu sınırı silebilir."
+  },
+  {
+    "id": 112,
+    "file": "diagnostic methods.pdf",
+    "page": 42,
+    "q": "Suspected diffuse ILD is accompanied by abnormal PFTs and a nondiagnostic chest radiograph. Which imaging study best characterizes fine parenchymal detail?",
+    "options": [
+      "Pulmonary perfusion scan alone",
+      "Standard thick-section contrast-enhanced CT",
+      "Noncontrast abdominal CT",
+      "High-resolution CT",
+      "Routine lateral skull radiograph"
+    ],
+    "answer": 3,
+    "explanation": "HRCT ince kesitlerle diffüz parankim hastalığını değerlendirir. Grafi normal veya belirsizken de yararlı olabilir."
+  },
+  {
+    "id": 113,
+    "file": "diagnostic methods.pdf",
+    "page": 44,
+    "q": "A clinician needs to identify an intraluminal pulmonary arterial filling defect. Which examination is designed for this?",
+    "options": [
+      "Skin-prick testing",
+      "Lateral decubitus radiography",
+      "Ventilation–perfusion scintigraphy",
+      "Noncontrast HRCT alone",
+      "CT pulmonary angiography"
+    ],
+    "answer": 4,
+    "explanation": "Kontrastın pulmoner damarlarda uygun zamanda görüntülenmesi BT anjiyografinin temelidir. Kontrastsız parankim incelemesi aynı damar bilgisini sağlamaz."
+  },
+  {
+    "id": 114,
+    "file": "diagnostic methods.pdf",
+    "page": 52,
+    "q": "During skin-prick testing, the histamine control fails to react. What is the main implication?",
+    "options": [
+      "All tested allergens are excluded definitively",
+      "The patient is sensitized to histamine itself",
+      "The patient has proven active tuberculosis",
+      "Every allergen reaction must be positive",
+      "Negative allergen results may be uninterpretable"
+    ],
+    "answer": 4,
+    "explanation": "Pozitif kontrolün yanıt vermemesi testin çalıştığını doğrulamayı engeller. Böyle bir testte negatif alerjen yanıtları güvenle yorumlanamaz."
+  },
+  {
+    "id": 115,
+    "file": "diagnostic methods.pdf",
+    "page": 53,
+    "q": "Which medication can produce false-negative skin-prick results?",
+    "options": [
+      "Topical emollient away from the test site",
+      "Inhaled saline",
+      "Oral iron",
+      "Antihistamine",
+      "Leukotriene receptor antagonist"
+    ],
+    "answer": 3,
+    "explanation": "Antihistaminikler histamin yanıtını baskılar ve yalancı negatif sonuca neden olabilir. Bu nedenle ilaç öyküsü test yorumunda önemlidir."
+  },
+  {
+    "id": 116,
+    "file": "diagnostic methods.pdf",
+    "page": 61,
+    "q": "Which immune response is assessed by the tuberculin skin test?",
+    "options": [
+      "Antibody-mediated type II hypersensitivity",
+      "Complement-dependent anaphylaxis",
+      "Immediate IgE-mediated hypersensitivity",
+      "Delayed type IV hypersensitivity",
+      "Immune-complex-mediated hemolysis"
+    ],
+    "answer": 3,
+    "explanation": "PPD gecikmiş tip IV aşırı duyarlılık yanıtını ölçer. Deri prik testi ise tip I yanıtla ilişkilidir."
+  },
+  {
+    "id": 117,
+    "file": "diagnostic methods.pdf",
+    "page": 63,
+    "q": "An older person has a weak initial PPD response and a stronger response when retested shortly afterward. Which phenomenon may explain this?",
+    "options": [
+      "Acute IgE sensitization",
+      "Immediate treatment failure",
+      "Booster phenomenon",
+      "New cavitary disease proved by retesting",
+      "True recent tuberculin conversion from a new exposure"
+    ],
+    "answer": 2,
+    "explanation": "Önceden oluşmuş fakat zayıflamış hücresel yanıt ilk testle uyarılabilir. Kısa aralıkta güçlenen yanıt her zaman yeni enfeksiyon anlamına gelmez."
+  },
+  {
+    "id": 118,
+    "file": "diagnostic methods.pdf",
+    "page": 80,
+    "q": "A patient has repeated pneumonia in the same lobe and a localized wheeze. Which procedure best investigates an endobronchial cause?",
+    "options": [
+      "Bronchoscopy",
+      "Six-minute walk testing",
+      "Pleural manometry",
+      "Tuberculin testing alone",
+      "CT pulmonary angiography"
+    ],
+    "answer": 0,
+    "explanation": "Tekrarlayan lokal pnömoni ve lokalize hışıltı bronş içi tıkanıklığı düşündürür. Bronkoskopi hava yolunun görülmesini ve örneklenmesini sağlar."
+  },
+  {
+    "id": 119,
+    "file": "lung cancer SA (1).pdf",
+    "page": 17,
+    "q": "A never-smoker has a peripheral lung nodule with pleural involvement. Which histologic type is most consistent?",
+    "options": [
+      "Adenocarcinoma",
+      "Large-cell carcinoma",
+      "Small-cell carcinoma",
+      "Central squamous-cell carcinoma",
+      "Typical endobronchial carcinoid"
+    ],
+    "answer": 0,
+    "explanation": "Adenokarsinom periferde daha sık yerleşir ve hiç sigara içmemiş hastalarda baskın tiptir. Küçük hücreli ve skuamöz tipler daha çok sigarayla ve santral yerleşimle ilişkilidir."
+  },
+  {
+    "id": 120,
+    "file": "lung cancer SA (1).pdf",
+    "page": 16,
+    "q": "A smoker has a cavitating central lung mass with prominent local invasion. Which type fits best?",
+    "options": [
+      "Squamous-cell carcinoma",
+      "Large-cell carcinoma",
+      "Pleural mesothelioma",
+      "Small-cell carcinoma",
+      "Peripheral adenocarcinoma"
+    ],
+    "answer": 0,
+    "explanation": "Santral yerleşim, sigara ilişkisi ve kavitasyon skuamöz hücreli karsinomu destekler. Küçük hücrelide erken uzak yayılım daha belirgindir."
+  },
+  {
+    "id": 121,
+    "file": "lung cancer SA (1).pdf",
+    "page": 16,
+    "q": "A central lung tumor has extensive adenopathy, early distant spread, and paraneoplastic manifestations. Which type is favored?",
+    "options": [
+      "Low-grade bronchial adenoma",
+      "Typical peripheral hamartoma",
+      "Localized pleural fibroma",
+      "Central squamous-cell carcinoma",
+      "Small-cell carcinoma"
+    ],
+    "answer": 4,
+    "explanation": "Küçük hücreli karsinomda erken metastaz, geniş adenopati ve paraneoplastik tablolar karakteristiktir."
+  },
+  {
+    "id": 122,
+    "file": "lung cancer SA (1).pdf",
+    "page": 22,
+    "q": "Shoulder pain, hand-muscle wasting, and Horner syndrome accompany an apical mass. Which syndrome is present?",
+    "options": [
+      "Superior vena cava syndrome",
+      "Kartagener syndrome",
+      "Pancoast syndrome",
+      "Eisenmenger syndrome",
+      "Lofgren syndrome"
+    ],
+    "answer": 2,
+    "explanation": "Superior sulkus tümörünün komşu sinir ve yapılara yayılması omuz ağrısı, el kası atrofisi ve Horner sendromuna yol açabilir."
+  },
+  {
+    "id": 123,
+    "file": "lung cancer SA (1).pdf",
+    "page": 29,
+    "q": "Which finding represents a paraneoplastic effect rather than direct tumor invasion?",
+    "options": [
+      "Hypercalcemia caused by extensive bone metastases",
+      "Bronchial obstruction by the primary mass",
+      "Ectopic hormone-mediated syndrome",
+      "Hoarseness from local nerve compression",
+      "Rib destruction next to the mass"
+    ],
+    "answer": 2,
+    "explanation": "Paraneoplastik etkiler doğrudan invazyon veya metastaza bağlı değildir; hormon benzeri maddeler ve immün mekanizmalarla oluşabilir."
+  },
+  {
+    "id": 124,
+    "file": "lung cancer SA (1).pdf",
+    "page": 31,
+    "q": "A patient with lung cancer develops a Lambert–Eaton syndrome. Which tumor type is most strongly associated in the slides?",
+    "options": [
+      "Squamous-cell carcinoma",
+      "Benign fibrous pleural tumor",
+      "Pleural lipoma",
+      "Small-cell carcinoma",
+      "Pulmonary hamartoma"
+    ],
+    "answer": 3,
+    "explanation": "Lambert–Eaton küçük hücreli karsinomla ilişkili nörolojik paraneoplastik sendromlar arasındadır."
+  },
+  {
+    "id": 125,
+    "file": "lung cancer SA (1).pdf",
+    "page": 39,
+    "q": "What is the principal basis of FDG-PET uptake in a metabolically active lung tumor?",
+    "options": [
+      "Selective measurement of bronchial airflow",
+      "Increased glucose analogue uptake",
+      "Direct binding to pleural calcium",
+      "Increased amino-acid transport measured directly by FDG",
+      "Increased airway cartilage density"
+    ],
+    "answer": 1,
+    "explanation": "FDG bir glukoz analoğudur ve metabolik aktivitesi yüksek hücrelerde birikir. PET anatomik ayrıntı için BT ile birleştirilebilir; tutulum tek başına histoloji değildir."
+  },
+  {
+    "id": 126,
+    "file": "lung cancer SA (1).pdf",
+    "page": 47,
+    "q": "A peripheral solitary pulmonary lesion requires tissue diagnosis. Which approach is specifically highlighted in the slides?",
+    "options": [
+      "Pleural fluid sampling without effusion",
+      "Image-guided transthoracic biopsy",
+      "Repeated skin-prick testing",
+      "Blind nasopharyngeal swab",
+      "Bronchoscopic transbronchial sampling"
+    ],
+    "answer": 1,
+    "explanation": "Periferik soliter lezyonlarda görüntüleme eşliğinde transtorasik biyopsi kullanılabilir. Bronkoskopik erişim her periferik lezyonda kolay değildir."
+  },
+  {
+    "id": 127,
+    "file": "lung cancer SA (1).pdf",
+    "page": 54,
+    "q": "In TNM staging, which component describes distant metastasis?",
+    "options": [
+      "N",
+      "M",
+      "Histologic grade",
+      "T",
+      "Performance status"
+    ],
+    "answer": 1,
+    "explanation": "M uzak metastazı, T primer tümörün boyut ve lokal yayılımını, N lenf nodu tutulumunu belirtir."
+  },
+  {
+    "id": 128,
+    "file": "lung cancer SA (1).pdf",
+    "page": 60,
+    "q": "A single 2-cm solid lesion lies within the pulmonary parenchyma. Which descriptive category applies?",
+    "options": [
+      "Solitary pulmonary nodule",
+      "Benign nodule confirmed by diameter alone",
+      "Miliary nodular disease",
+      "Diffuse interstitial infiltrate",
+      "Pulmonary mass by size definition"
+    ],
+    "answer": 0,
+    "explanation": "Slaytta soliter pulmoner nodül 3 cm'den küçük tek solid parankimal lezyon olarak tanımlanır. Boyut tek başına benignliği kanıtlamaz."
+  },
+  {
+    "id": 129,
+    "file": "lung cancer SA (1).pdf",
+    "page": 66,
+    "q": "A pulmonary nodule shows coarse 'popcorn' calcification. Which diagnosis is favored?",
+    "options": [
+      "Small-cell carcinoma",
+      "Calcified granuloma",
+      "Hamartoma",
+      "Lymphangitic carcinomatosis",
+      "Pulmonary embolic infarct"
+    ],
+    "answer": 2,
+    "explanation": "Popcorn kalsifikasyon hamartom lehine benign bir örüntüdür. Amorf kalsifikasyon aynı güven verici anlamı taşımaz."
+  },
+  {
+    "id": 130,
+    "file": "pneumonia (2).pdf",
+    "page": 4,
+    "q": "What is a common route by which bacteria reach the distal lung in pneumonia?",
+    "options": [
+      "Routine retrograde spread from the pleural cavity",
+      "Transcutaneous entry through intact chest skin",
+      "Hematogenous dissemination from an extrapulmonary focus",
+      "Direct spread from the urinary bladder",
+      "Microaspiration of oropharyngeal organisms"
+    ],
+    "answer": 4,
+    "explanation": "Orofaringeal mikroorganizmaların mikroaspirasyonu sık bir yoldur. Hematojen veya komşuluk yoluyla yayılım mümkündür fakat daha nadirdir."
+  },
+  {
+    "id": 131,
+    "file": "pneumonia (2).pdf",
+    "page": 10,
+    "q": "Abrupt fever with chills, rusty sputum, and lobar consolidation suggests which presentation?",
+    "options": [
+      "Chronic fibrotic ILD",
+      "Typical pneumococcal pneumonia",
+      "Atypical Mycoplasma pneumonia",
+      "Typical allergic bronchitis",
+      "Isolated viral rhinitis"
+    ],
+    "answer": 1,
+    "explanation": "Ani yüksek ateş, pürülan/paslı balgam ve lobar infiltrasyon tipik pnömoniyle, özellikle pnömokokla uyumludur."
+  },
+  {
+    "id": 132,
+    "file": "pneumonia (2).pdf",
+    "page": 13,
+    "q": "Gradual fever, dry cough, headache, and diffuse interstitial infiltrates suggest which pattern?",
+    "options": [
+      "Atypical pneumonia",
+      "Uncomplicated primary pneumothorax",
+      "Acute cardiogenic pulmonary edema",
+      "Isolated emphysema",
+      "Massive hemothorax"
+    ],
+    "answer": 0,
+    "explanation": "Atipik pnömonide daha yavaş başlangıç, kuru öksürük ve sistemik belirtiler görülebilir. Radyoloji interstisyel veya bronkopnömonik olabilir."
+  },
+  {
+    "id": 133,
+    "file": "pneumonia (2).pdf",
+    "page": 13,
+    "q": "Pneumonia is accompanied by relative bradycardia and hyponatremia. Which organism is specifically associated in the slides?",
+    "options": [
+      "Mycoplasma pneumoniae",
+      "Streptococcus pneumoniae",
+      "Moraxella catarrhalis",
+      "Legionella pneumophila",
+      "Haemophilus influenzae"
+    ],
+    "answer": 3,
+    "explanation": "Slaytta Legionella için bradikardi ve hiponatremi ipuçları verilir. Bulgular tek başına kesin etken tanısı koydurmaz."
+  },
+  {
+    "id": 134,
+    "file": "pneumonia (2).pdf",
+    "page": 12,
+    "q": "An elderly patient presents with new confusion, tachypnea, and hypothermia. What is the appropriate diagnostic consideration?",
+    "options": [
+      "Pneumonia can present this way",
+      "Hypothermia excludes infectious illness",
+      "A dry cough must precede every pneumonia",
+      "Pneumonia becomes unlikely in the absence of purulent sputum",
+      "Pneumonia requires high fever in this age group"
+    ],
+    "answer": 0,
+    "explanation": "Yaşlılarda pnömoni klasik yüksek ateş yerine konfüzyon, takipne veya hipotermiyle ortaya çıkabilir."
+  },
+  {
+    "id": 135,
+    "file": "pneumonia (2).pdf",
+    "page": 21,
+    "q": "Which sputum sample is most suitable for microbiologic assessment according to the slides?",
+    "options": [
+      "Mostly salivary epithelial cells without inflammation",
+      "Acellular saliva with no inflammatory cells",
+      "Abundant epithelial cells and abundant neutrophils",
+      "Few epithelial cells with abundant neutrophils",
+      "Many epithelial cells with few neutrophils"
+    ],
+    "answer": 3,
+    "explanation": "Slaytta 10'dan az epitel ve 25'ten fazla polimorfonükleer hücre uygun örnek lehinedir. Fazla epitel hücresi tükürük kontaminasyonunu düşündürür."
+  },
+  {
+    "id": 136,
+    "file": "pneumonia (2).pdf",
+    "page": 21,
+    "q": "Which specimen can be used to test for Legionella antigen?",
+    "options": [
+      "Serum",
+      "Nail clippings",
+      "Hair",
+      "Skin surface swab",
+      "Urine"
+    ],
+    "answer": 4,
+    "explanation": "Legionella antijeni idrarda araştırılabilir. Bu test diğer seçeneklerdeki yüzeysel örneklerle yapılacak bir inceleme değildir."
+  },
+  {
+    "id": 137,
+    "file": "pneumonia (2).pdf",
+    "page": 25,
+    "q": "Which finding most strongly indicates severe pneumonia in the slide's assessment?",
+    "options": [
+      "Respiratory rate 36/min with hypotension",
+      "Mild cough with stable vital signs",
+      "Normal oxygenation with improving symptoms",
+      "Isolated rhinorrhea without systemic findings",
+      "Fever of 38°C with a respiratory rate of 18/min"
+    ],
+    "answer": 0,
+    "explanation": "Belirgin takipne ve hipotansiyon ağır hastalık işaretleridir. Hastanın bakım düzeyi değerlendirmesinde solunum ve dolaşım bulguları önemlidir."
+  },
+  {
+    "id": 138,
+    "file": "pneumonia (2).pdf",
+    "page": 26,
+    "q": "A 72-year-old patient is confused, has BUN 28 mg/dL, RR 34/min, and BP 85/55 mmHg. What is the CURB-65 score using the slide criteria?",
+    "options": [
+      "4",
+      "1",
+      "2",
+      "5",
+      "3"
+    ],
+    "answer": 3,
+    "explanation": "Konfüzyon, yüksek üre/BUN, takipne, düşük tansiyon ve ileri yaşın her biri bir puandır; toplam 5 eder. Eşik sınırlarından uzak değerler seçilmiştir."
+  },
+  {
+    "id": 139,
+    "file": "pneumonia (2).pdf",
+    "page": 27,
+    "q": "Which background condition raises concern for Pseudomonas in pneumonia?",
+    "options": [
+      "Bronchiectasis",
+      "Isolated allergic rhinitis",
+      "Mild corrected myopia",
+      "Uncomplicated mild asthma",
+      "Remote uncomplicated appendectomy"
+    ],
+    "answer": 0,
+    "explanation": "Bronşektazi gibi yapısal akciğer hastalıkları Pseudomonas riskini artırır. Kistik fibrozis ve ağır COPD de slaytta sayılır."
+  },
+  {
+    "id": 140,
+    "file": "pneumonia (2).pdf",
+    "page": 54,
+    "q": "A child develops thin-walled air-filled cystic lesions after staphylococcal pneumonia. Which complication is most likely?",
+    "options": [
+      "Pulmonary hamartoma",
+      "Pneumatocele",
+      "Miliary tuberculosis",
+      "Lung abscess",
+      "Pleural mesothelioma"
+    ],
+    "answer": 1,
+    "explanation": "Pnömatosel özellikle S. aureus pnömonisi sonrasında görülebilir. Hava içeren ince duvarlı lezyon tanımı solid nodülden ayrılır."
+  },
+  {
+    "id": 141,
+    "file": "pneumonia (2).pdf",
+    "page": 54,
+    "q": "A pneumonia patient develops pus in the pleural space. Which complication has occurred?",
+    "options": [
+      "Empyema",
+      "Lung abscess confined to parenchyma",
+      "Complicated parapneumonic effusion without pus",
+      "Isolated bronchiectasis",
+      "Pneumatocele"
+    ],
+    "answer": 0,
+    "explanation": "Plevral boşlukta püy ampiyemdir. Akciğer apsesi parankim içinde, pnömatosel ise hava içeren bir lezyondur."
+  },
+  {
+    "id": 142,
+    "file": "sleep apnea (1).pdf",
+    "page": 11,
+    "q": "During sleep, airflow stops for 15 seconds while thoracoabdominal respiratory effort continues. Which event is present?",
+    "options": [
+      "Mixed apnea beginning with absent effort",
+      "Isolated arousal",
+      "Central apnea",
+      "Obstructive apnea",
+      "Normal sleep hypoventilation"
+    ],
+    "answer": 3,
+    "explanation": "Hava akımı kesilirken solunum çabası sürüyorsa obstrüktif apne söz konusudur. Santral apnede solunum çabası da yoktur."
+  },
+  {
+    "id": 143,
+    "file": "sleep apnea (1).pdf",
+    "page": 11,
+    "q": "Airflow and respiratory effort both cease during a sleep event. Which classification applies?",
+    "options": [
+      "Isolated snoring",
+      "Mixed apnea with continued effort throughout",
+      "Obstructive apnea",
+      "Obstructive hypopnea with preserved effort",
+      "Central apnea"
+    ],
+    "answer": 4,
+    "explanation": "Santral apnede temel özellik hava akımıyla birlikte solunum eforunun kaybolmasıdır."
+  },
+  {
+    "id": 144,
+    "file": "sleep apnea (1).pdf",
+    "page": 15,
+    "q": "A sleep study records 120 apneas and hypopneas during 6 hours of sleep. What is the AHI?",
+    "options": [
+      "60 events/hour",
+      "20 events/hour",
+      "30 events/hour",
+      "120 events/hour",
+      "12 events/hour"
+    ],
+    "answer": 1,
+    "explanation": "AHI toplam apne ve hipopne sayısının uyku saatine bölünmesidir: 120/6 = 20/saat."
+  },
+  {
+    "id": 145,
+    "file": "sleep apnea (1).pdf",
+    "page": 49,
+    "q": "Using the slide's severity bands, an AHI of 24 events/hour indicates which severity?",
+    "options": [
+      "Below the diagnostic range",
+      "Moderate",
+      "Mild",
+      "Very severe",
+      "Severe"
+    ],
+    "answer": 1,
+    "explanation": "Slaytta 15–30/saat aralığı orta derecedir. 24 sınır değerlerden uzaktır ve bu gruba girer."
+  },
+  {
+    "id": 146,
+    "file": "sleep apnea (1).pdf",
+    "page": 19,
+    "q": "Which symptom combination most strongly suggests obstructive sleep apnea?",
+    "options": [
+      "Hemoptysis, pleuritic pain, unilateral edema",
+      "Weight loss, night sweats, apical cavity",
+      "Snoring, witnessed apnea, daytime sleepiness",
+      "Morning headache, nasal congestion, and isolated insomnia",
+      "Fever, purulent sputum, focal crackles"
+    ],
+    "answer": 2,
+    "explanation": "Horlama, tanıklı apne ve gündüz aşırı uyku hali OSAS'ın temel semptom üçlüsüdür."
+  },
+  {
+    "id": 147,
+    "file": "sleep apnea (1).pdf",
+    "page": 43,
+    "q": "Which investigation is the diagnostic gold standard for sleep apnea in the slides?",
+    "options": [
+      "Home overnight pulse oximetry alone",
+      "Resting peak expiratory flow",
+      "Single daytime chest radiograph",
+      "Routine sputum culture",
+      "Overnight polysomnography"
+    ],
+    "answer": 4,
+    "explanation": "Polisomnografi uyku sırasında solunum ve diğer fizyolojik değişkenleri kaydeder. Gündüz yapılan tek ölçüm gece olaylarını göstermez."
+  },
+  {
+    "id": 148,
+    "file": "sleep apnea (1).pdf",
+    "page": 52,
+    "q": "How does CPAP primarily prevent obstructive events?",
+    "options": [
+      "Increasing central respiratory drive through oxygen enrichment",
+      "Pneumatically splinting the upper airway open",
+      "Increasing pleural fluid absorption",
+      "Suppressing central respiratory drive",
+      "Removing dissolved nitrogen from tissues"
+    ],
+    "answer": 1,
+    "explanation": "CPAP pozitif basınçla üst hava yolunu açık tutar ve kollapsı engeller. Temel etkisi solunum merkezini baskılamak değildir."
+  },
+  {
+    "id": 149,
+    "file": "sleep apnea (1).pdf",
+    "page": 63,
+    "q": "A patient with COPD also has obstructive sleep apnea and develops cor pulmonale. Which term describes this combination?",
+    "options": [
+      "Kartagener syndrome",
+      "Obesity hypoventilation syndrome",
+      "Overlap syndrome",
+      "Lofgren syndrome",
+      "Pancoast syndrome"
+    ],
+    "answer": 2,
+    "explanation": "COPD ile OSA birlikteliği overlap sendromu olarak adlandırılır. Kronik solunum yetersizliği ve kor pulmonale eşlik edebilir."
+  },
+  {
+    "id": 150,
+    "file": "sleep apnea (1).pdf",
+    "page": 65,
+    "q": "Recurrent sleep arousals and daytime sleepiness occur without apnea, hypopnea, or desaturation. Which disorder is described?",
+    "options": [
+      "Primary insomnia without respiratory arousals",
+      "Acute nocturnal pulmonary embolism",
+      "Obesity hypoventilation with daytime hypercapnia",
+      "Severe central sleep apnea",
+      "Upper airway resistance syndrome"
+    ],
+    "answer": 4,
+    "explanation": "Üst hava yolu direnç sendromunda artmış direnç uyanmalara ve uyku bölünmesine yol açar; apne, hipopne veya desatürasyon bulunmayabilir."
+  }
+]
