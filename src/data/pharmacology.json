@@ -678,11 +678,11 @@
     "id": 46,
     "q": "Why does warfarin not provide the same immediate anticoagulant effect as IV heparin?",
     "options": [
-      "Warfarin acts only after platelets complete their lifespan",
-      "Warfarin requires renal conversion to heparin-like fragments",
+      "Hepatic conversion to an active metabolite requires several days",
+      "Endothelial synthesis of antithrombin must first increase",
       "Previously synthesized functional clotting factors must decline",
-      "Warfarin must first bind circulating antithrombin",
-      "Warfarin must activate plasminogen before affecting coagulation"
+      "Platelet turnover must replace vitamin K-dependent platelet proteins",
+      "Plasminogen stores must accumulate before fibrinolysis begins"
     ],
     "answer": 2,
     "explanation": "Warfarin mevcut faktörleri doğrudan inhibe etmez; vitamin K'ya bağımlı yeni faktörlerin işlevini azaltır. Önceden sentezlenen faktörlerin azalması zaman alır.",
@@ -1218,11 +1218,11 @@
     "id": 82,
     "q": "Why is salmeterol not an adequate anti-inflammatory monotherapy for persistent asthma?",
     "options": [
-      "It has no beta2 receptor activity in bronchial muscle",
+      "Its receptor selectivity suppresses inflammation but leaves smooth-muscle tone unchanged",
       "Bronchodilation does not adequately treat the underlying chronic inflammation",
-      "It selectively inhibits mucus clearance without bronchodilation",
-      "It prevents all delivery of inhaled drugs to the airway",
-      "It irreversibly blocks inhaled corticosteroid receptors"
+      "Its main effect is on mucus viscosity rather than bronchial muscle tone",
+      "Its long duration replaces the need to suppress inflammatory cell recruitment",
+      "Its beta2 effect reverses bronchospasm but also eliminates steroid responsiveness"
     ],
     "answer": 1,
     "explanation": "LABA bronkodilatasyon sağlar fakat altta yatan inflamasyonu yeterince kontrol etmez. Slayt astımda ICS ile birlikte kullanımını vurgular.",
@@ -1428,10 +1428,10 @@
     "id": 96,
     "q": "How does reduced intracellular hepatic cholesterol translate into lower circulating LDL during statin treatment?",
     "options": [
-      "Reduced conversion of cholesterol to bile acids as the sole mechanism",
-      "Direct dissolution of circulating LDL particles",
+      "Reduced receptor-mediated LDL clearance with increased HDL uptake",
+      "Increased hepatic secretion of apolipoprotein B-containing particles",
       "Increased cell-surface LDL receptor expression",
-      "Inhibition of all intestinal fat absorption",
+      "Increased intestinal uptake of dietary cholesterol",
       "Reduced hepatic LDL receptor expression"
     ],
     "answer": 2,
@@ -1683,11 +1683,11 @@
     "id": 113,
     "q": "Why is lidocaine generally given intravenously for ventricular arrhythmias rather than orally?",
     "options": [
-      "Poor aqueous solubility preventing IV distribution",
+      "Poor gastrointestinal absorption of its predominantly ionized form",
       "Extensive first-pass metabolism and very low oral bioavailability",
-      "Dependence on hepatic activation that occurs only after IV injection",
-      "Irreversible intestinal nicotinic receptor binding",
-      "Selective renal destruction after oral administration"
+      "Extensive binding to dietary proteins in the intestinal lumen",
+      "Rapid chemical degradation in gastric acid before absorption",
+      "Poor intestinal permeability caused by permanent positive charge"
     ],
     "answer": 1,
     "explanation": "Lidokainin belirgin ilk geçiş metabolizması oral biyoyararlanımı çok düşürür. Bu, oral analog meksiletinden önemli bir farkıdır.",
@@ -1743,11 +1743,11 @@
     "id": 117,
     "q": "A patient with prior infarction and coronary disease is considered for flecainide. Which issue in the slide argues against its use?",
     "options": [
-      "Predictable irreversible renal failure at therapeutic doses",
+      "Drug-induced lupus from accumulation of an acetylated metabolite",
       "Proarrhythmic risk in coronary or structural heart disease",
-      "Loss of all sodium-channel activity in ischemic tissue",
-      "Mandatory severe hypoglycemia after the first dose",
-      "Selective blockade of platelet aggregation"
+      "Pulmonary fibrosis from high tissue iodine exposure",
+      "Torsades from selective IKr blockade as its primary action",
+      "Bronchospasm from nonselective beta-receptor blockade"
     ],
     "answer": 1,
     "explanation": "Slayt flekainid için koroner hastalıkta proaritmi/ani kardiyak olay riskini vurgular. Antiaritmik olmak her zeminde güvenli olduğu anlamına gelmez.",
@@ -1803,10 +1803,10 @@
     "id": 121,
     "q": "Why can amiodarone adverse effects and interactions persist long after discontinuation?",
     "options": [
-      "A short half-life with permanent platelet acetylation",
-      "Exclusive confinement to plasma without tissue binding",
-      "Irreversible destruction of all cardiac potassium channels",
-      "Rapid renal elimination of an active parent drug",
+      "Prolonged renal retention despite a small distribution volume",
+      "Slow release from a depot formed at the intravenous injection site",
+      "Persistent irreversible binding to circulating potassium-channel proteins",
+      "Enterohepatic recycling without significant tissue accumulation",
       "Extensive tissue distribution and a very long elimination half-life"
     ],
     "answer": 4,
@@ -1834,10 +1834,10 @@
     "q": "Hydrochlorothiazide is added to dofetilide therapy. Which concern is specifically listed in the drug-interaction table?",
     "options": [
       "Increased dofetilide levels and greater proarrhythmic risk",
-      "Complete loss of dofetilide's potassium-channel action",
-      "Selective reversal of dofetilide by vitamin K",
-      "Reduced dofetilide absorption by resin binding",
-      "Conversion of dofetilide into a class IB agent"
+      "Lower dofetilide levels from enhanced renal cation secretion",
+      "Reduced oral availability through intestinal drug binding",
+      "Increased dofetilide metabolism through hepatic enzyme induction",
+      "Reduced QT effect through direct potassium-channel activation"
     ],
     "answer": 0,
     "explanation": "Tablo hidroklorotiyazidin dofetilid düzeylerini artırdığını belirtir. QT uzatan ilaçta artmış maruziyet proaritmi açısından önemlidir; elektrolit kaybı da ek kaygıdır.",
@@ -1852,7 +1852,7 @@
       "Reduced exposure from increased first-pass metabolism",
       "Accumulation because much of digoxin is eliminated unchanged by the kidney",
       "Shortening of its half-life through increased renal secretion",
-      "Conversion of digoxin to an inactive intestinal resin"
+      "Reduced free fraction from increased albumin binding"
     ],
     "answer": 2,
     "explanation": "Digoksin büyük ölçüde değişmeden renal atılır; böbrek işlevi azalınca birikebilir. Dar terapötik aralık bu değişikliği klinik olarak önemli kılar.",
@@ -1863,11 +1863,11 @@
     "id": 125,
     "q": "In severe digoxin poisoning, what is the direct action of digoxin immune Fab?",
     "options": [
-      "Blocking muscarinic receptors at the AV node",
-      "Reactivating Na/K-ATPase through ATP donation",
-      "Chelating all circulating calcium",
+      "Blocking cardiac muscarinic receptors to restore AV conduction",
+      "Increasing renal tubular secretion of unbound digoxin",
+      "Increasing extracellular potassium to compete at the sodium pump",
       "Binding free digoxin and reducing its available concentration",
-      "Increasing digoxin absorption to redistribute it"
+      "Reducing intestinal reabsorption through intraluminal binding"
     ],
     "answer": 3,
     "explanation": "Fab digoksine bağlanır ve serbest ilacı azaltır. Atropin gibi AV nodal muskarinik antagonizma yapmaz ve pompayı ATP vererek onarmaz.",
@@ -1909,10 +1909,10 @@
     "q": "After ganglionic blockade, heart rate rises even though sympathetic ganglia are also blocked. Why?",
     "options": [
       "Resting parasympathetic restraint of the heart has been removed",
-      "The drug is a direct beta1 agonist",
-      "Cardiac M2 receptors become irreversibly activated",
-      "Catecholamine synthesis is immediately increased",
-      "The sinus node switches from calcium to sodium depolarization"
+      "A baroreflex increases sympathetic ganglionic transmission",
+      "Presynaptic alpha2 blockade increases norepinephrine release",
+      "Direct muscarinic antagonism occurs selectively at cardiac receptors",
+      "Selective beta2 blockade removes vascular dilator tone"
     ],
     "answer": 0,
     "explanation": "Kalpte istirahatte parasempatik ton baskındır. Her iki sistem bloke edilse de vagal frenin kalkması net taşikardi oluşturabilir.",
@@ -1939,10 +1939,10 @@
     "q": "Norepinephrine causes tachycardia rather than reflex bradycardia after ganglionic blockade. Which explanation is most appropriate?",
     "options": [
       "The baroreflex is interrupted while direct cardiac adrenergic effects remain",
-      "Norepinephrine no longer constricts vascular smooth muscle",
-      "The ganglion blocker directly activates cardiac M2 receptors",
-      "Alpha1 receptors have become beta2 receptors",
-      "Norepinephrine has been converted into acetylcholine"
+      "Alpha1 blockade lowers pressure and triggers compensatory tachycardia",
+      "Direct beta1 stimulation is enhanced by inhibition of norepinephrine metabolism",
+      "Vagal postganglionic transmission becomes more sensitive to acetylcholine",
+      "Presynaptic alpha2 inhibition enhances norepinephrine release"
     ],
     "answer": 0,
     "explanation": "Ganglion blokajı refleks yolu keser; efektör organdaki adrenerjik reseptörler yanıt verebilir. Bu nedenle doğrudan beta1 etkisi refleks bradikardiyle maskelenmeyebilir.",
@@ -1968,10 +1968,10 @@
     "id": 132,
     "q": "A ganglion blocker causes constipation and urinary retention. Which loss of baseline activity best explains both?",
     "options": [
-      "Renal beta1 activation of detrusor contraction",
-      "Central dopamine inhibition of all autonomic output",
-      "Somatic Nm stimulation of intestinal smooth muscle",
-      "Sympathetic alpha1 stimulation of both organs",
+      "Loss of sympathetic inhibition of sphincter relaxation",
+      "Loss of somatic motor drive to the detrusor and intestinal wall",
+      "Loss of parasympathetic inhibition of both smooth-muscle beds",
+      "Loss of sympathetic support of intestinal and detrusor contraction",
       "Parasympathetic support of gastrointestinal and bladder function"
     ],
     "answer": 4,
@@ -2629,10 +2629,10 @@
     "q": "Why is swallowed epinephrine unsuitable when a rapid, reliable systemic catecholamine effect is required?",
     "options": [
       "Extensive presystemic metabolism limits oral bioavailability",
-      "Plasma cholinesterase rapidly hydrolyzes its ester bond",
-      "Irreversible binding to intestinal alpha receptors prevents absorption",
-      "Conversion to an inactive glucuronide occurs only after brain entry",
-      "Renal excretion removes the entire dose before absorption"
+      "Rapid hydrolysis by plasma esterases removes the absorbed dose",
+      "Limited intestinal permeability is caused by a permanent quaternary charge",
+      "Extensive renal extraction occurs before distribution to systemic receptors",
+      "Plasma protein binding prevents transfer from portal to systemic blood"
     ],
     "answer": 0,
     "explanation": "Adrenalin gastrointestinal ve hepatik metabolizma nedeniyle oral yoldan güvenilir sistemik etki sağlamaz. Kolinesterazla ester hidrolizi katekolaminlerin temel eliminasyon yolu değildir.",
@@ -2943,10 +2943,10 @@
     "id": 197,
     "q": "Why is sublingual nitroglycerin suitable for rapid relief of an anginal episode compared with swallowing the same drug?",
     "options": [
-      "It acts only after enterohepatic recirculation is complete",
-      "It requires intestinal conversion into isosorbide mononitrate",
-      "It binds platelets before reaching the systemic circulation",
-      "It produces irreversible inhibition of coronary calcium channels",
+      "It increases plasma protein binding and reduces tissue distribution",
+      "It produces an active metabolite more rapidly through hepatic oxidation",
+      "It accelerates enterohepatic recycling of the absorbed nitrate",
+      "It slows absorption enough to maintain a sustained plasma plateau",
       "It provides rapid absorption while avoiding much of hepatic first-pass metabolism"
     ],
     "answer": 4,
