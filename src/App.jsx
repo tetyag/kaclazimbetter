@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from "react";
 import PracticeQuestions from "./pages/PracticeQuestions.jsx";
+import { useHashRoute, navigateHash } from "./hooks/useHashRoute.js";
 import QuestionsPage from "./pages/QuestionsPage.jsx";
 import MemoryWall from "./pages/MemoryWall";
 import { ref, onValue, runTransaction } from "firebase/database";
@@ -87,7 +88,8 @@ function Logo() {
 
 export default function App() {
   const [tab, setTab] = useState("hedef");
-  const [page, setPage] = useState(() => window.location.hash.startsWith("#ornek-sorular") ? "practice" : "calculator");
+  const route = useHashRoute();
+  const page = route.startsWith("#ornek-sorular") ? "practice" : route === "#cikmis-sorular" ? "questions" : "calculator";
   const [stats, setStats] = useState({
   visits: 0,
   calculations: 0,
@@ -142,7 +144,7 @@ useEffect(() => {
 
   const cardStyle = { background: C.surface, border: `1px solid ${C.borderSoft}` };
   if (page === "practice") {
-    return <PracticeQuestions onHome={() => { window.history.replaceState(null, "", window.location.pathname); setPage("calculator"); }} />;
+    return <PracticeQuestions route={route} onHome={() => navigateHash('')} />;
   }
   if (page === "questions") {
   return <QuestionsPage />;
@@ -278,9 +280,9 @@ useEffect(() => {
             </button>
           ))}
   
-<button onClick={() => setPage("practice")} className="rounded-xl px-4 py-2 text-sm font-bold" style={{ background: C.surface2, color: C.gold }}>Örnek Sorular</button>
+<button onClick={() => navigateHash("#ornek-sorular/donem-3")} className="rounded-xl px-4 py-2 text-sm font-bold" style={{ background: C.surface2, color: C.gold }}>Örnek Sorular</button>
 <button
-  onClick={() => setPage("questions")}
+  onClick={() => navigateHash("#cikmis-sorular")}
   className="rounded-xl px-4 py-2 text-sm font-bold"
   style={{
     background: C.gold,
