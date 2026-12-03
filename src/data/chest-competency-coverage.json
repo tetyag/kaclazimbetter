@@ -1,0 +1,331 @@
+[
+  {
+    "topics": [
+      {
+        "name": "Asthma severity tablosu ve stepwise yaklaşım",
+        "pages": [
+          18,
+          35
+        ]
+      },
+      {
+        "name": "Acute attack management ayrıntıları",
+        "pages": [
+          37,
+          38,
+          39,
+          40,
+          41,
+          42
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Semptomlar, muayene ve functional değerlendirme",
+        "pages": [
+          18,
+          19,
+          32
+        ]
+      },
+      {
+        "name": "Postinfectious ve systemic associations",
+        "pages": [
+          16
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Cough reflex ve suppressing factors",
+        "pages": [
+          10,
+          12
+        ]
+      },
+      {
+        "name": "Chest pain ayırıcı tanısı",
+        "pages": [
+          21,
+          22,
+          23,
+          24
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Exposure, smoking ve family history",
+        "pages": [
+          13,
+          15,
+          16
+        ]
+      },
+      {
+        "name": "Löfgren syndrome ve sarcoidosis seyri",
+        "pages": [
+          44,
+          52
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Pleural fluid hücre sayımı ve microbiology",
+        "pages": [
+          33,
+          34
+        ]
+      },
+      {
+        "name": "Fibrothorax ve secondary pneumothorax",
+        "pages": [
+          38,
+          47
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Clubbing ile ilişkili hastalıklar",
+        "pages": [
+          7
+        ]
+      },
+      {
+        "name": "Inspection ve palpation kapsamı",
+        "pages": [
+          16,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Acquired VTE risk faktörleri",
+        "pages": [
+          5
+        ]
+      },
+      {
+        "name": "DVT testleri ve PDF'deki treatment framework",
+        "pages": [
+          34,
+          36
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Static volume azalmasının nedenleri",
+        "pages": [
+          13
+        ]
+      },
+      {
+        "name": "DLCO single-breath uygulaması",
+        "pages": [
+          32
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "PH'nin ECG ve CXR bulguları",
+        "pages": [
+          23,
+          29
+        ]
+      },
+      {
+        "name": "Natural history ve prognosis",
+        "pages": [
+          34,
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "ARDS'de pulmonary pressure artış yolları",
+        "pages": [
+          24
+        ]
+      },
+      {
+        "name": "Acute failure infectious/noninfectious differential",
+        "pages": [
+          37,
+          38
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Diving pneumothorax ve pneumomediastinum",
+        "pages": [
+          20,
+          22
+        ]
+      },
+      {
+        "name": "HAPE risk factors ve symptom progression",
+        "pages": [
+          49,
+          50,
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Chronic ve post-extubation clinical pattern",
+        "pages": [
+          18,
+          20
+        ]
+      },
+      {
+        "name": "Bronchoscopic bulgular ve prevention",
+        "pages": [
+          23,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Hospitalization indications",
+        "pages": [
+          37
+        ]
+      },
+      {
+        "name": "Extrapulmonary TB lokalizasyonları",
+        "pages": [
+          23,
+          25
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Pulmonary vascular pathology",
+        "pages": [
+          19
+        ]
+      },
+      {
+        "name": "Complications ve comorbidities",
+        "pages": [
+          61,
+          62
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "Radiographic reticular/nodular pattern boyutları",
+        "pages": [
+          35
+        ]
+      },
+      {
+        "name": "PPD false-negative nedenleri",
+        "pages": [
+          64,
+          65
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "CNS, liver ve bone metastasis belirtileri",
+        "pages": [
+          26,
+          27,
+          28
+        ]
+      },
+      {
+        "name": "SCLC limited/extensive sınıflaması",
+        "pages": [
+          57
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "CURB-65 hesaplaması",
+        "pages": [
+          26
+        ]
+      },
+      {
+        "name": "Nosocomial prevention ve microbiologic sampling",
+        "pages": [
+          46,
+          47
+        ]
+      },
+      {
+        "name": "Fungal pneumonia sınıflaması",
+        "pages": [
+          35
+        ]
+      }
+    ]
+  },
+  {
+    "topics": [
+      {
+        "name": "OSA risk factors ve ayrıntılı physical examination",
+        "pages": [
+          21,
+          32,
+          33
+        ]
+      },
+      {
+        "name": "Sleep stage dağılımı",
+        "pages": [
+          5
+        ]
+      }
+    ]
+  }
+]

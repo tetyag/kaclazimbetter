@@ -7,6 +7,9 @@ import cardioSlideSets from '../data/cardiology-slides.json';
 import pharmaQuestions from '../data/pharmacology.json';
 import pharmaSlideSets from '../data/pharmacology-slides.json';
 import './PracticeQuestions.css';
+import CompetencyQuiz from './CompetencyQuiz.jsx';
+import competencyBank from '../data/chest-medicine-competency.json';
+import { loadCompetency } from './competencyProgress.js';
 
 // Add future courses to their committee here; keep stable IDs for saved progress.
 const curriculum = Array.from({ length: 6 }, (_, i) => ({
@@ -26,8 +29,9 @@ function readProgress(questions, storageKey) {
   } catch { return { answers: {}, index: 0 }; }
 }
 const questionCount = lesson => lesson.questions.length + (lesson.sets ?? []).reduce((sum, set) => sum + set.questions.length, 0);
-const answeredCount = lesson => Object.keys(readProgress(lesson.questions, progressKey(lesson.id)).answers).length + (lesson.sets ?? []).reduce((sum, set) => sum + Object.keys(readProgress(set.questions, progressKey(set.id)).answers).length, 0);
-const mixedSet = lesson => ({ id: lesson.id, slug: 'karma', name: 'Karma set', topic: `Mevcut ${lesson.questions.length} soru`, questions: lesson.questions });
+const mixedAnswered = lesson => lesson.id === 'chest-medicine' ? Object.keys(loadCompetency(competencyBank.questions).answers).length : Object.keys(readProgress(lesson.questions, progressKey(lesson.id)).answers).length;
+const answeredCount = lesson => mixedAnswered(lesson) + (lesson.sets ?? []).reduce((sum, set) => sum + Object.keys(readProgress(set.questions, progressKey(set.id)).answers).length, 0);
+const mixedSet = lesson => ({ id: lesson.id, slug: 'karma', name: 'Karma set', topic: lesson.id === 'chest-medicine' ? '150 soru · Yeni komite soru sistemi' : `Mevcut ${lesson.questions.length} soru`, questions: lesson.questions });
 
 export default function PracticeQuestions({ onHome, route }) {
   const parts = route.split('/');
@@ -62,9 +66,9 @@ export default function PracticeQuestions({ onHome, route }) {
       {sets && !activeSet && <section className="practice-section" aria-label={`${lesson.name} soru setleri`}>
         <h2>Karma sorular ve slayt setleri</h2>
         <p className="practice-muted">Her setin cevapları ayrı kaydedilir. Slayt setleri mevcut karma sete ek yeni sorulardan oluşur.</p>
-        <div className="practice-grid practice-set-grid">{sets.map(set => { const answered = Object.keys(readProgress(set.questions, progressKey(set.id)).answers).length; return <button className="practice-card" key={set.id} onClick={() => setSetSlug(set.slug)}><strong>{set.name}</strong><span>{set.topic}</span><span>{set.questions.length} soru · {answered} cevaplandı</span><span className="practice-gold">{answered ? 'Kaldığın yerden devam et' : 'Soruları çöz'}</span></button>; })}</div>
+        <div className="practice-grid practice-set-grid">{sets.map(set => { const answered = mixedAnswered(set); return <button className="practice-card" key={set.id} onClick={() => setSetSlug(set.slug)}><strong>{set.name}</strong><span>{set.topic}</span><span>{set.questions.length} soru · {answered} cevaplandı</span><span className="practice-gold">{answered ? 'Kaldığın yerden devam et' : 'Soruları çöz'}</span></button>; })}</div>
       </section>}
-      {quiz && <LessonQuiz key={quiz.id} lesson={quiz} />}
+      {quiz && (lesson.id === 'chest-medicine' && setSlug === 'karma' ? <CompetencyQuiz slideSets={lesson.sets} onChooseSet={setSetSlug} /> : <LessonQuiz key={quiz.id} lesson={quiz} />)}
     </div>
   </main>;
 }

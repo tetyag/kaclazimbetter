@@ -1,0 +1,46 @@
+.competency { color: #e8edf6; }
+.competency-intro { padding: 1.1rem 1.25rem; border: 1px solid #cbb98060; border-radius: 16px; background: #cbb9800b; margin: 1.5rem 0; }
+.competency-intro strong { color: #e6d29b; }
+.competency-intro p { margin: .65rem 0 0; line-height: 1.65; }
+.competency-toolbar { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin: 18px 0; }
+.competency-toolbar label { display: grid; gap: 7px; max-width: 100%; color: #b7c2d4; }
+.competency button, .competency select { font: inherit; }
+.competency-toolbar select { padding: 10px; border: 1px solid #45516b; border-radius: 9px; color: #e8edf6; background: #172238; max-width: 100%; width: min(440px, 100%); }
+.competency-toolbar button, .competency-report button { padding: 10px 15px; border: 1px solid #45516b; border-radius: 9px; background: #172238; color: #e8edf6; cursor: pointer; }
+.competency button:disabled { cursor: default; }
+.competency-toolbar button:disabled { opacity: .4; }
+.competency button:focus-visible, .competency select:focus-visible { outline: 3px solid #f3cc6b; outline-offset: 3px; }
+.competency-navigator { margin: 20px 0 26px; }
+.competency-numbers { display: grid; grid-template-columns: repeat(10, 1fr); gap: 7px; }
+.competency-numbers button { min-height: 57px; border-radius: 10px; border: 1px solid #40506a; background: #172238; color: #ced6e2; font-weight: 700; cursor: pointer; }
+.competency-numbers small { display: block; line-height: 1; margin-top: 5px; }
+.competency-numbers .number-correct { background: #174536; color: #aff0ca; border-color: #438365; }
+.competency-numbers .number-wrong { background: #572c39; color: #ffc3c3; border-color: #b66676; }
+.competency-numbers [aria-current] { box-shadow: 0 0 0 2px #edcf86; }
+.competency-navigator > p { font-size: .82rem; margin: 12px 0; }
+.competency .competency-selected { border-color: #e8ca80; background: #e8ca8015; box-shadow: 0 0 0 1px #e8ca80; }
+.competency-confirm { margin-top: 22px; width: 100%; padding: 16px; border-radius: 10px; cursor: pointer; }
+.competency-confirm:disabled { opacity: .4; }
+.competency-feedback h3 { font-size: 1.15rem; color: #e6d29b; }
+.competency-feedback h4 { margin: 24px 0 12px; }
+.competency-explanations { display: grid; gap: 12px; }
+.competency-explanations article { border: 1px solid #42506b; border-radius: 12px; padding: 15px; background: #101b2e; }
+.competency-explanations .explanation-correct { border-color: #48896b; background: #153429; }
+.competency-explanations h5 { font-size: 1rem; line-height: 1.6; margin: 0; }
+.competency-explanations h5 > span:first-child { display: block; color: #d4bd84; margin-bottom: 5px; }
+.competency-explanations p { line-height: 1.75; }
+.competency-trap { padding: 14px; background: #c6a85513; border-left: 3px solid #d1b56d; }
+.competency-mechanism { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; }
+.competency-mechanism li { padding: 10px; background: #263652; border-radius: 7px; }
+.competency-mechanism li:not(:last-child)::after { content: ' →'; color: #f3cc6b; }
+.competency-report { padding: clamp(16px, 3vw, 30px); border: 1px solid #42506b; border-radius: 16px; background: #142035; }
+.competency-score { font-size: 2.4rem; font-weight: 750; color: #e6d29b; }
+.competency-score span { font-size: 1rem; color: #c0cadb; }
+.competency-wrong-links { display: flex; flex-wrap: wrap; gap: 8px; }
+.competency-topics { padding-left: 0; list-style: none; }
+.competency-topics li { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 10px 0; }
+.competency-topics span { font-size: .85rem; color: #bcc8d8; }
+.competency-repeat { border-left: 3px solid #ed9e9e; padding-left: 12px; }
+.competency .practice-source { overflow-wrap: anywhere; }
+.competency .practice-details { line-height: 1.7; overflow-wrap: anywhere; }
+@media (max-width: 600px) { .competency-numbers { grid-template-columns: repeat(5, 1fr); } .competency-toolbar { align-items: stretch; } .competency-toolbar > label:first-child { flex: 1 1 100%; } .competency-toolbar select { width: 100%; } .competency-score span { display: block; } .competency-explanations article { padding: 12px; } }
