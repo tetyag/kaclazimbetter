@@ -10,8 +10,8 @@ export function cleanProgress(saved, questions) {
   }
   return { answers, drafts, index: Number.isInteger(saved?.index) && saved.index >= 0 && saved.index < questions.length ? saved.index : 0 };
 }
-export function loadCompetency(questions) {
-  try { return cleanProgress(JSON.parse(localStorage.getItem(competencyKey)), questions); }
+export function loadCompetency(questions, storageKey = competencyKey) {
+  try { return cleanProgress(JSON.parse(localStorage.getItem(storageKey)), questions); }
   catch { return cleanProgress(null, questions); }
 }
 export function scoreQuestions(questions, answers) {
@@ -19,3 +19,5 @@ export function scoreQuestions(questions, answers) {
   const correct = answered.filter(q => answers[q.id] === q.answer).length;
   return { answered: answered.length, correct, wrong: answered.length - correct, remaining: questions.length - answered.length };
 }
+
+export function setCompetencyKey(setId) { return setId === 'chest-medicine' ? competencyKey : `kaclazim:practice:term3:committee2:${setId}:committee-all-2026-12-03-v1`; }

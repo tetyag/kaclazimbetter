@@ -44,3 +44,5 @@
 .competency .practice-source { overflow-wrap: anywhere; }
 .competency .practice-details { line-height: 1.7; overflow-wrap: anywhere; }
 @media (max-width: 600px) { .competency-numbers { grid-template-columns: repeat(5, 1fr); } .competency-toolbar { align-items: stretch; } .competency-toolbar > label:first-child { flex: 1 1 100%; } .competency-toolbar select { width: 100%; } .competency-score span { display: block; } .competency-explanations article { padding: 12px; } }
+
+.competency .practice-question h2 { white-space: pre-line; }

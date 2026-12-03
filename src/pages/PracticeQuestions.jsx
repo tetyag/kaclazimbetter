@@ -1,37 +1,20 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { navigateHash } from '../hooks/useHashRoute.js';
-import chestQuestions from '../data/chest-medicine.json';
-import chestSlideSets from '../data/chest-medicine-slides.json';
-import cardioQuestions from '../data/cardiology.json';
-import cardioSlideSets from '../data/cardiology-slides.json';
-import pharmaQuestions from '../data/pharmacology.json';
-import pharmaSlideSets from '../data/pharmacology-slides.json';
+import curriculumCourses from '../data/competency-manifest.json';
 import './PracticeQuestions.css';
 import CompetencyQuiz from './CompetencyQuiz.jsx';
-import competencyBank from '../data/chest-medicine-competency.json';
-import { loadCompetency } from './competencyProgress.js';
-
-// Add future courses to their committee here; keep stable IDs for saved progress.
-const curriculum = Array.from({ length: 6 }, (_, i) => ({
-  number: i + 1,
-  courses: i === 1 ? [{ id: 'chest-medicine', name: 'Chest Medicine', questions: chestQuestions, sets: chestSlideSets }, { id: 'cardiology', name: 'Cardiology', questions: cardioQuestions, sets: cardioSlideSets }, { id: 'pharmacology', name: 'Pharmacology', questions: pharmaQuestions, sets: pharmaSlideSets }] : [],
-}));
-const progressKey = courseId => `kaclazim:practice:term3:committee2:${courseId}:v2`;
-function readProgress(questions, storageKey) {
+import { setCompetencyKey } from './competencyProgress.js';
+const bankLoaders = import.meta.glob('../data/competency-sets/*.json');
+const curriculum = Array.from({ length: 6 }, (_, i) => ({ number: i + 1, courses: i === 1 ? curriculumCourses : [] }));
+function mixedAnswered(set) {
   try {
-    const saved = JSON.parse(localStorage.getItem(storageKey));
-    const answers = {};
-    for (const q of questions) {
-      const value = saved?.answers?.[q.id];
-      if (Number.isInteger(value) && value >= 0 && value < q.options.length) answers[q.id] = value;
-    }
-    return { answers, index: Number.isInteger(saved?.index) && saved.index >= 0 && saved.index < questions.length ? saved.index : 0 };
-  } catch { return { answers: {}, index: 0 }; }
+    const answers = JSON.parse(localStorage.getItem(setCompetencyKey(set.id)))?.answers ?? {};
+    return set.questions.filter(q => Number.isInteger(answers[q.id]) && answers[q.id] >= 0 && answers[q.id] < 5).length;
+  } catch { return 0; }
 }
 const questionCount = lesson => lesson.questions.length + (lesson.sets ?? []).reduce((sum, set) => sum + set.questions.length, 0);
-const mixedAnswered = lesson => lesson.id === 'chest-medicine' ? Object.keys(loadCompetency(competencyBank.questions).answers).length : Object.keys(readProgress(lesson.questions, progressKey(lesson.id)).answers).length;
-const answeredCount = lesson => mixedAnswered(lesson) + (lesson.sets ?? []).reduce((sum, set) => sum + Object.keys(readProgress(set.questions, progressKey(set.id)).answers).length, 0);
-const mixedSet = lesson => ({ id: lesson.id, slug: 'karma', name: 'Karma set', topic: lesson.id === 'chest-medicine' ? '150 soru · Yeni komite soru sistemi' : `Mevcut ${lesson.questions.length} soru`, questions: lesson.questions });
+const answeredCount = lesson => mixedAnswered(lesson) + (lesson.sets ?? []).reduce((sum, set) => sum + mixedAnswered(set), 0);
+const mixedSet = lesson => ({ id: lesson.id, slug: 'karma', name: 'Karma set', topic: `${lesson.questions.length} soru · Komite soru sistemi`, questions: lesson.questions });
 
 export default function PracticeQuestions({ onHome, route }) {
   const parts = route.split('/');
@@ -68,44 +51,26 @@ export default function PracticeQuestions({ onHome, route }) {
         <p className="practice-muted">Her setin cevapları ayrı kaydedilir. Slayt setleri mevcut karma sete ek yeni sorulardan oluşur.</p>
         <div className="practice-grid practice-set-grid">{sets.map(set => { const answered = mixedAnswered(set); return <button className="practice-card" key={set.id} onClick={() => setSetSlug(set.slug)}><strong>{set.name}</strong><span>{set.topic}</span><span>{set.questions.length} soru · {answered} cevaplandı</span><span className="practice-gold">{answered ? 'Kaldığın yerden devam et' : 'Soruları çöz'}</span></button>; })}</div>
       </section>}
-      {quiz && (lesson.id === 'chest-medicine' && setSlug === 'karma' ? <CompetencyQuiz slideSets={lesson.sets} onChooseSet={setSetSlug} /> : <LessonQuiz key={quiz.id} lesson={quiz} />)}
+      {quiz && <QuizLoader key={quiz.id} setId={quiz.id} slideSets={lesson.sets} activeSlug={setSlug} onChooseSet={setSetSlug} />}
     </div>
   </main>;
 }
 
-function LessonQuiz({ lesson }) {
-  const questions = lesson.questions;
-  const storageKey = progressKey(lesson.id);
-  const [progress, setProgress] = useState(() => readProgress(questions, storageKey));
-  const [storageError, setStorageError] = useState(false);
-  const [confirmReset, setConfirmReset] = useState(false);
-  function updateProgress(update) {
-    const next = typeof update === 'function' ? update(progress) : update;
-    try { localStorage.setItem(storageKey, JSON.stringify(next)); setStorageError(false); }
-    catch { setStorageError(true); }
-    setProgress(next);
-  }
-  const q = questions[progress.index];
-  const answered = Object.keys(progress.answers).length;
-  const correct = questions.filter(item => progress.answers[item.id] === item.answer).length;
-  const choice = q && progress.answers[q.id];
-  const hasAnswer = choice !== undefined;
-  const choose = answer => updateProgress(previous => previous.answers[q.id] !== undefined ? previous : { ...previous, answers: { ...previous.answers, [q.id]: answer } });
-  return (
-    <>
-        <div className="practice-stats" aria-live="polite"><span>{answered}/{questions.length} cevaplandı</span><span>{correct} doğru</span><span>{answered - correct} yanlış</span></div>
-        <progress max={questions.length} value={answered} aria-label="Cevaplanan sorular" />
-        <p className="practice-muted practice-save">{storageError ? 'Bu tarayıcı ilerlemeyi kaydedemiyor. Sayfayı kapatırsan cevapların kaybolabilir.' : 'İlerlemen bu cihazdaki tarayıcıda otomatik kaydedilir.'}</p>
-        <div className="practice-controls"><label>Soruya git <select value={progress.index} onChange={e => updateProgress(p => ({ ...p, index: Number(e.target.value) }))}>{questions.map((item, i) => <option key={item.id} value={i}>Soru {item.id}{progress.answers[item.id] === undefined ? '' : progress.answers[item.id] === item.answer ? ' · Doğru' : ' · Yanlış'}</option>)}</select></label><span>Soru {q.id} / {questions.length}</span></div>
-        <section className="practice-question" aria-label={`Soru ${q.id}`}>
-          <h2 lang="en">{q.q}</h2>
-          <div className="practice-options" lang="en">{q.options.map((text, i) => <button key={`${q.id}-${i}`} disabled={hasAnswer} aria-pressed={choice === i} className={`practice-option ${hasAnswer && i === q.answer ? 'is-correct' : hasAnswer && choice === i ? 'is-wrong' : ''}`} onClick={() => choose(i)}><span className="practice-letter">{'ABCDE'[i]}</span><span>{text}{hasAnswer && i === q.answer && <small lang="tr">Doğru cevap</small>}{hasAnswer && choice === i && i !== q.answer && <small lang="tr">Senin seçimin</small>}</span></button>)}</div>
-          <div aria-live="polite">{hasAnswer && <div className="practice-feedback"><strong>{choice === q.answer ? 'Doğru!' : `Yanlış. Doğru cevap: ${'ABCDE'[q.answer]}`}</strong><p>{q.explanation}</p><p className="practice-source">Kaynak: {q.file} · PDF sayfa {q.page}</p></div>}</div>
-        </section>
-        <div className="practice-controls"><button disabled={progress.index === 0} onClick={() => updateProgress(p => ({ ...p, index: p.index - 1 }))}>Önceki soru</button><button className="practice-primary" disabled={progress.index === questions.length - 1} onClick={() => updateProgress(p => ({ ...p, index: p.index + 1 }))}>Sonraki soru</button></div>
-        {answered === questions.length && <div className="practice-feedback" role="status">Çalışma tamamlandı: {correct} doğru, {answered - correct} yanlış. Sorulara geri dönerek açıklamaları tekrar okuyabilirsin.</div>}
-        <details className="practice-details"><summary>Kaynaklar ve soru dağılımı</summary><ul>{[...new Set(questions.map(item => item.file))].map(file => <li key={file}>{file} · {questions.filter(item => item.file === file).length} soru</li>)}</ul><p>Sayfa numaraları PDF'nin ilk sayfasından başlar. Sorular verilen ders slaytlarına dayanır.</p></details>
-        <div className="practice-reset">{confirmReset ? <div role="group" aria-label="Cevapları sıfırlama onayı"><p>Bu soru setinin tüm cevapları silinsin mi?</p><button onClick={() => { updateProgress({ answers: {}, index: 0 }); setConfirmReset(false); }}>Evet, yeniden başlat</button><button onClick={() => setConfirmReset(false)}>Vazgeç</button></div> : <button onClick={() => setConfirmReset(true)}>Bu soru setini yeniden başlat</button>}</div>
-    </>
-  );
+function QuizLoader({ setId, ...props }) {
+  const [bank, setBank] = useState(null);
+  const [error, setError] = useState(false);
+  const [retry, setRetry] = useState(0);
+  useEffect(() => {
+    let active = true;
+    const load = bankLoaders[`../data/competency-sets/${setId}.json`];
+    Promise.resolve().then(() => {
+      if (!load) throw new Error('Set unavailable');
+      return load();
+    }).then(module => { if (active) setBank(module.default); })
+      .catch(() => { if (active) setError(true); });
+    return () => { active = false; };
+  }, [setId, retry]);
+  if (error) return <div role="alert"><p>Sorular yüklenemedi. Bağlantını kontrol edip tekrar deneyebilirsin.</p><button onClick={() => { setError(false); setRetry(value => value + 1); }}>Tekrar dene</button></div>;
+  if (!bank) return <p role="status">Sorular hazırlanıyor…</p>;
+  return <CompetencyQuiz bank={bank} storageKey={setCompetencyKey(setId)} {...props} />;
 }
